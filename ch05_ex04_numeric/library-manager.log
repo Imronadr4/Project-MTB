@@ -1,0 +1,255 @@
+Loading the ModusToolbox Technology Packs and Early Access Packs
+Finished loading the ModusToolbox Technology Packs and Early Access Packs (14 ms)
+Loading the tools information
+Finished loading the tools information (221 ms)
+Loading the application in directory 'C:/Users/andriansyah/Documents/Lev3/Type2/ch05_ex04_numeric'
+using cached data from file 'C:/Users/andriansyah/Documents/Lev3/Type2/ch05_ex04_numeric/.mtbqueryapi'
+creating application information from 'get_app_info' data
+finished creating application information from 'get_app_info' data (46 ms)
+Finished loading the application data (362 ms total, 0 make)
+Loading asset repository references
+Finished loading the asset repository references (184 ms)
+Loading the manifest data
+Online Content mode has been enabled by default.
+Loading super manifest files from all sources
+Getting manifests from remote and/or local sources
+Processing system manifest 'https://modustoolbox.infineon.com/manifests/mtb-super-manifest/v2.X/mtb-super-manifest-fv2.xml'
+Downloading super manifest file 'https://modustoolbox.infineon.com/manifests/mtb-super-manifest/v2.X/mtb-super-manifest-fv2.xml'
+Finished loading super manifest files from all sources
+Finished download of file 'https://modustoolbox.infineon.com/manifests/mtb-super-manifest/v2.X/mtb-super-manifest-fv2.xml'
+Starting to parse super manifest with URL 'https://modustoolbox.infineon.com/manifests/mtb-super-manifest/v2.X/mtb-super-manifest-fv2.xml'
+Finished parsing super manifest with URL 'https://modustoolbox.infineon.com/manifests/mtb-super-manifest/v2.X/mtb-super-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-sdk-list-manifest/raw/main/mtb-sdk-list-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-ce-manifest/raw/v2.X/mtb-ce-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-ce-manifest/raw/v2.X/mtb-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-t2g-ce-manifest/raw/main/mtb-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-app-manifest/raw/v2.X/mtb-bt-app-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-app-manifest/raw/v2.X/mtb-bt-app-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/cce-app-manifest/raw/v2.X/cce-app-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Altia-Marketing/altia-ce-manifest/raw/main/altia-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/avnet-iotconnect/avnet-iotc-mtb-ce-manifest/raw/main/avnet-iotc-mtb-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/CyberonEBU/cyberon-mtb-ce-manifest/raw/main/cyberon-mtb-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/golioth/mtb-golioth-ce-manifest/raw/main/mtb-golioth-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/rtlabs-com/mtb-rtlabs-manifest/raw/main/mtb-ce-manifest-fv2-rtlabs.xml'
+Downloading manifest file 'https://github.com/RutronikSystemSolutions/rutronik-ce-manifest/raw/main/rutronik-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-capabilities-manifest.json'
+Downloading manifest file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/Inventek/inventek-bsp-manifest/raw/main/inventek-bsp-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Inventek/inventek-bsp-manifest/raw/main/inventek-bsp-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/RutronikSystemSolutions/rutronik-bsp-manifest/raw/main/rutronik-bsp-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/RutronikSystemSolutions/rutronik-bsp-manifest/raw/main/rutronik-bsp-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-t2g-mw-manifest/raw/main/mtb-t2g-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-t2g-mw-manifest/raw/main/mtb-t2g-mw-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/avnet-iotconnect/avnet-iotc-mtb-mw-manifest/raw/main/avnet-iotc-mtb-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/CyberonEBU/cyberon-mtb-mw-manifest/raw/main/cyberon-mtb-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/golioth/mtb-golioth-mw-manifest/raw/main/mtb-golioth-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/rtlabs-com/mtb-rtlabs-manifest/raw/main/rtlabs-mtb-mw-manifest-fw2-rtlabs.xml'
+Finished download of file 'https://github.com/Infineon/mtb-sdk-list-manifest/raw/main/mtb-sdk-list-manifest.xml'
+Starting to parse SDK list manifest with URL 'https://github.com/Infineon/mtb-sdk-list-manifest/raw/main/mtb-sdk-list-manifest.xml'
+Finished parsing SDK list manifest with URL 'https://github.com/Infineon/mtb-sdk-list-manifest/raw/main/mtb-sdk-list-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-sdk-20829-json/raw/main/mtb-sdk-manifest-20829b1.json'
+Downloading manifest file 'https://github.com/Infineon/mtb-sdk-55513EVK-json/raw/main/mtb-sdk-manifest-55513.json'
+Finished download of file 'https://github.com/Infineon/mtb-ce-manifest/raw/v2.X/mtb-ce-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-ce-manifest/raw/v2.X/mtb-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-t2g-ce-manifest/raw/main/mtb-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-app-manifest/raw/v2.X/mtb-bt-app-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-app-manifest/raw/v2.X/mtb-bt-app-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/cce-app-manifest/raw/v2.X/cce-app-manifest-fv2.xml'
+Finished download of file 'https://github.com/Altia-Marketing/altia-ce-manifest/raw/main/altia-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/avnet-iotconnect/avnet-iotc-mtb-ce-manifest/raw/main/avnet-iotc-mtb-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/CyberonEBU/cyberon-mtb-ce-manifest/raw/main/cyberon-mtb-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/golioth/mtb-golioth-ce-manifest/raw/main/mtb-golioth-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/rtlabs-com/mtb-rtlabs-manifest/raw/main/mtb-ce-manifest-fv2-rtlabs.xml'
+Finished download of file 'https://github.com/RutronikSystemSolutions/rutronik-ce-manifest/raw/main/rutronik-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-capabilities-manifest.json'
+Finished download of file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-dependencies-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-dependencies-manifest.xml'
+Finished download of file 'https://github.com/Inventek/inventek-bsp-manifest/raw/main/inventek-bsp-manifest-fv2.xml'
+Finished download of file 'https://github.com/Inventek/inventek-bsp-manifest/raw/main/inventek-bsp-dependencies-manifest.xml'
+Finished download of file 'https://github.com/RutronikSystemSolutions/rutronik-bsp-manifest/raw/main/rutronik-bsp-manifest-fv2.xml'
+Finished download of file 'https://github.com/RutronikSystemSolutions/rutronik-bsp-manifest/raw/main/rutronik-bsp-dependencies-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-dependencies-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-t2g-mw-manifest/raw/main/mtb-t2g-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-t2g-mw-manifest/raw/main/mtb-t2g-mw-dependencies-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-dependencies-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-dependencies-manifest.xml'
+Finished download of file 'https://github.com/avnet-iotconnect/avnet-iotc-mtb-mw-manifest/raw/main/avnet-iotc-mtb-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/CyberonEBU/cyberon-mtb-mw-manifest/raw/main/cyberon-mtb-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/golioth/mtb-golioth-mw-manifest/raw/main/mtb-golioth-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/rtlabs-com/mtb-rtlabs-manifest/raw/main/rtlabs-mtb-mw-manifest-fw2-rtlabs.xml'
+Finished download of file 'https://github.com/Infineon/mtb-sdk-20829-json/raw/main/mtb-sdk-manifest-20829b1.json'
+Starting to parse SDK manifest with URL 'https://github.com/Infineon/mtb-sdk-20829-json/raw/main/mtb-sdk-manifest-20829b1.json'
+Finished parsing SDK manifest with URL 'https://github.com/Infineon/mtb-sdk-20829-json/raw/main/mtb-sdk-manifest-20829b1.json'
+Finished download of file 'https://github.com/Infineon/mtb-sdk-55513EVK-json/raw/main/mtb-sdk-manifest-55513.json'
+Starting to parse SDK manifest with URL 'https://github.com/Infineon/mtb-sdk-55513EVK-json/raw/main/mtb-sdk-manifest-55513.json'
+Finished parsing SDK manifest with URL 'https://github.com/Infineon/mtb-sdk-55513EVK-json/raw/main/mtb-sdk-manifest-55513.json'
+Finished loading the manifest data (6496 ms)
+No SDK-based filtering is applied to the manifest database contents.
+For dependency records within the same domain, with the same depender ID, version, and dependee ID, the dependee with the highest version takes precedence. Discarded record(s): "ml-middleware(release-v2.0.1) depends on ml-tflite-micro(release-v2.0.0)[SYSTEM]". Retained record: "ml-middleware(release-v2.0.1) depends on ml-tflite-micro(release-v2.0.1)[SYSTEM]".
+
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+0 error(s), 0 warning(s)
+Successfully acquired the information.
+Note: This application uses the ModusToolbox 2.x application structure and so incompatible 3.x content is not displayed. See KBA 236134 for instructions on modifying the application to be compatible with 3.x content.
+Requested to add the asset 'Firmware Upgrade'.
+Requested to add the asset 'BTSDK Peer Apps for OTA'.
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+
+Changelog for project "ch05_ex04_numeric":
+Firmware Upgrade version release-v4.5.1 added
+BTSDK Peer Apps for OTA version release-v3.3.0 added
+
+Click "Update" to commit the changesUpdating application "ch05_ex04_numeric" ...
+Starting to commit changes to the filesystem and project 'app'.
+Writing mtb file for asset 'Firmware Upgrade' to the folder 'C:/Users/andriansyah/Documents/Lev3/Type2/ch05_ex04_numeric/deps'.
+Writing mtb file for asset 'BTSDK Peer Apps for OTA' to the folder 'C:/Users/andriansyah/Documents/Lev3/Type2/ch05_ex04_numeric/deps'.
+Git#0>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYW920819M2EVB-01/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Git#1>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/libraries/btsdk-ota/release-v4.5.1 -c advice.detachedHead=false checkout --progress release-v4.5.1
+Git#2>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/tools/btsdk-peer-apps-ota/release-v3.3.0 -c advice.detachedHead=false checkout --progress release-v3.3.0
+Git#3>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20819A1/release-v4.8.0 -c advice.detachedHead=false checkout --progress release-v4.8.0
+Git#0>HEAD is now at 0119705 Upload TARGET_CYW920819M2EVB-01 4.6.2.10810 [2256]
+M	COMPONENT_bsp_design_modus/design.modus
+Git#0>
+Git#0>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYW920819M2EVB-01/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Finished processing TARGET_CYW920819M2EVB-01
+Git#4>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/libraries/btsdk-common/release-v4.7.0 -c advice.detachedHead=false checkout --progress release-v4.7.0
+Git#1>HEAD is now at 08e71f7 Upload btsdk-ota 4.5.1.22646 [2118]
+Git#1>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/libraries/btsdk-ota/release-v4.5.1 -c advice.detachedHead=false checkout --progress release-v4.5.1
+Finished processing btsdk-ota
+Git#5>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-include/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Git#2>HEAD is now at 9c267c4 Upload btsdk-peer-apps-ota 3.3.0.23146
+Git#2>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/tools/btsdk-peer-apps-ota/release-v3.3.0 -c advice.detachedHead=false checkout --progress release-v3.3.0
+Finished processing btsdk-peer-apps-ota
+Git#6>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-tools/release-v3.3.0 -c advice.detachedHead=false checkout --progress release-v3.3.0
+Git#3>HEAD is now at d52b57c Upload 20819A1 4.8.0.5022 [2750]
+Git#3>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20819A1/release-v4.8.0 -c advice.detachedHead=false checkout --progress release-v4.8.0
+Finished processing 20819A1
+Git#7>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/tools/btsdk-utils/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Git#4>HEAD is now at a53dc6f Upload btsdk-common 4.7.0.23736 [2546]
+Git#4>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/libraries/btsdk-common/release-v4.7.0 -c advice.detachedHead=false checkout --progress release-v4.7.0
+Finished processing btsdk-common
+Git#8>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/core-make/release-v1.9.1 -c advice.detachedHead=false checkout --progress release-v1.9.1
+Git#5>HEAD is now at 839d847 Upload btsdk-include 4.9.3.9720 [3662]
+Git#5>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-include/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Finished processing btsdk-include
+Git#6>HEAD is now at 0943e94 Upload btsdk-tools 3.3.0.23146
+D	Linux64/CGS/cgs
+D	Linux64/ChipLoad/ChipLoad
+D	Linux64/DetectAndId/DetAndId
+D	Linux64/IntelHexToBin/AlterIntelHex
+D	Linux64/IntelHexToBin/AppendToIntelHex
+D	Linux64/IntelHexToBin/ConcatIntelHex
+D	Linux64/IntelHexToBin/HeadOrTail
+D	Linux64/IntelHexToBin/IntelHexMerge
+D	Linux64/IntelHexToBin/IntelHexToBin
+D	Linux64/IntelHexToBin/IntelHexToHCD
+D	Linux64/IntelHexToBin/ShiftIntelHex
+D	Linux64/MbtP/MbtP
+D	Linux64/hexgen/hexgen2
+D	Linux64/lzss/lzss
+D	OSX/CGS/cgs
+D	OSX/CGS/libboost_program_options.dylib
+D	OSX/CGS/libboost_system.dylib
+D	OSX/CGS/libcgs.so
+D	OSX/ChipLoad/ChipLoad
+D	OSX/DetectAndId/DetAndId
+D	OSX/IntelHexToBin/AlterIntelHex
+D	OSX/IntelHexToBin/AppendToIntelHex
+D	OSX/IntelHexToBin/ConcatIntelHex
+D	OSX/IntelHexToBin/HeadOrTail
+D	OSX/IntelHexToBin/IntelHexMerge
+D	OSX/IntelHexToBin/IntelHexToBin
+D	OSX/IntelHexToBin/IntelHexToHCD
+D	OSX/IntelHexToBin/ShiftIntelHex
+D	OSX/MbtP/MbtP
+D	OSX/hexgen/hexgen2
+D	OSX/lzss/lzss
+D	factory_config/README.txt
+D	factory_config/factory_config.py
+D	get_com_port/get_com_port.pl
+Git#6>
+Git#6>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-tools/release-v3.3.0 -c advice.detachedHead=false checkout --progress release-v3.3.0
+Finished processing btsdk-tools
+Git#7>HEAD is now at 16ffdf9 Upload btsdk-utils 4.9.3.9720 [3662]
+Git#7>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/tools/btsdk-utils/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Finished processing btsdk-utils
+Git#8>HEAD is now at 251ade9 Upload core-make 1.9.1.3159
+Git#8>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/core-make/release-v1.9.1 -c advice.detachedHead=false checkout --progress release-v1.9.1
+Finished processing core-make
+Successfully committed changes to the project 'app'.
+0 error(s), 0 warning(s)
+Successfully updated application "ch05_ex04_numeric"
+Updating Launch Configurations ...
+Calling "make eclipse" ...
+Searching installed tools in progress...
+Searching installed tools complete
+CYW920819M2EVB-01.mk: ../mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYW920819M2EVB-01/release-v4.6.2/CYW920819M2EVB-01.mk
+INFO: The build support (base-library such as psoc6make) is referencing a deprecated tools variable. Tools update/patch feature will not work with this version. Update it to a newer version to use this feature.
+C:/Users/andriansyah/Documents/Lev3/Type2/ch05_ex04_numeric/build/CYW920819M2EVB-01/Debug/app.ld already present, use clean if it needs updating
+Prebuild operations complete
+Commencing build operations...
+CYW920819M2EVB-01.mk: ../mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYW920819M2EVB-01/release-v4.6.2/CYW920819M2EVB-01.mk
+Initializing build: app Debug CYW920819M2EVB-01 GCC_ARM
+Auto-discovery in progress...
+-> Found 23 .c file(s)
+-> Found 0 .S file(s)
+-> Found 0 .s file(s)
+-> Found 0 .cpp file(s)
+-> Found 1 .o file(s)
+-> Found 32 .a file(s)
+-> Found 152 .h file(s)
+-> Found 0 .hpp file(s)
+-> Found 0 resource file(s)
+Applying filters...
+Auto-discovery complete
+Constructing build rules...
+Build rules construction complete
+INFO: Eclipse project files ".cproject" and ".project" already exist. Skipping project generation...
+INFO: The build support (base-library such as psoc6make) is referencing a deprecated tools variable. Tools update/patch feature will not work with this version. Update it to a newer version to use this feature.
+==============================================================================
+= Generating IDE files =
+==============================================================================
+Generated Eclipse launch config files:  "ch05_ex04_numeric Attach_JLink.launch" "ch05_ex04_numeric Attach_KitProg3_MiniProg4.launch" "ch05_ex04_numeric Program.launch"
+============================================================================== 
+= INFO message(s) = 
+============================================================================== 
+ INFO: Eclipse project files ".cproject" and ".project" already exist. Skipping project generation... 
+ 
+"make eclipse" succeeded
+
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+
+Summary:
+Successfully updated application "ch05_ex04_numeric"
+Successfully refreshed dependencies.
+Done.
