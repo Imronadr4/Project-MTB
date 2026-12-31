@@ -1,0 +1,16 @@
+﻿;Test CYW20819 current in different connection intervals;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;
+No;Connection interval;ePDS enabled VDDIO;ePDS enabled VBAT;ePDS disabled VDDIO;ePDS disabled VBAT;;;;;;;;;State;ePDS low power enabled VDDIO;ePDS low power enabled VBAT;Low power disabled VDDIO;ePDS low power disabled VBAT
+1;7.5 ms;13,5 uA;1.19 mA;13.5 uA;1.18 mA;;;;;;;;;No Bluetooth® activity;2.5 uA;9.0 uA;47.9 uA mostly this value even sometimes around 30 uA - 340 Ua;8.7 uA
+2;10 ms;14.3 uA;0.26 mA;13.6 uA;1.18 mA;;;;;;;;;ADV (2.56 seconds interval);2.5 uA;9.0 uA;47.9 uA mostly this value even sometimes around 250 uA - 331.5 Ua;8.7 uA
+3;;;;;;;;;;;;;;Connection (100 ms connection interval);4.2 uA;82.6 uA;47.9 uA mostly this value even sometimes around 25.3 uA - 4.2 Ua;0.16 mA
+4;;;;;;;;;;;;;;Notifications (5 s interval);4.1 uA;180.5 uA;4.2 Ua;0.17 mA
+5;;;;;;;;;;;;;;;;;;
+6;;;;;;;;;;;;;;;;;;
+7;;;;;;;;;;;;;;State;VDDIO;VBAT;;
+8;;;;;;;;;;;;;;HID-Off;1.3 uA;0.6 uA;;
+9;;;;;;;;;;;;;;;;;;
+10;;;;;;;;;;;;;;;;;;
+11;;;;;;;;;;;;;;;;;;
+12;;;;;;;;;;;;;;;;;;
+13;;;;;;;;;;;;;;;;;;
