@@ -1,0 +1,1849 @@
+Loading the ModusToolbox Technology Packs and Early Access Packs
+Finished loading the ModusToolbox Technology Packs and Early Access Packs (40 ms)
+Loading the tools information
+Finished loading the tools information (446 ms)
+Loading the application in directory 'C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral'
+using cached data from file 'C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral/.mtbqueryapi'
+creating application information from 'get_app_info' data
+finished creating application information from 'get_app_info' data (79 ms)
+Finished loading the application data (781 ms total, 0 make)
+Loading asset repository references
+Finished loading the asset repository references (197 ms)
+Loading the manifest data
+Online Content mode has been enabled by default.
+Loading super manifest files from all sources
+Getting manifests from remote and/or local sources
+Processing system manifest 'https://modustoolbox.infineon.com/manifests/mtb-super-manifest/v2.X/mtb-super-manifest-fv2.xml'
+Downloading super manifest file 'https://modustoolbox.infineon.com/manifests/mtb-super-manifest/v2.X/mtb-super-manifest-fv2.xml'
+Finished loading super manifest files from all sources
+Finished download of file 'https://modustoolbox.infineon.com/manifests/mtb-super-manifest/v2.X/mtb-super-manifest-fv2.xml'
+Starting to parse super manifest with URL 'https://modustoolbox.infineon.com/manifests/mtb-super-manifest/v2.X/mtb-super-manifest-fv2.xml'
+Finished parsing super manifest with URL 'https://modustoolbox.infineon.com/manifests/mtb-super-manifest/v2.X/mtb-super-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-sdk-list-manifest/raw/main/mtb-sdk-list-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-ce-manifest/raw/v2.X/mtb-ce-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-ce-manifest/raw/v2.X/mtb-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-t2g-ce-manifest/raw/main/mtb-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-app-manifest/raw/v2.X/mtb-bt-app-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-app-manifest/raw/v2.X/mtb-bt-app-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/cce-app-manifest/raw/v2.X/cce-app-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Altia-Marketing/altia-ce-manifest/raw/main/altia-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/avnet-iotconnect/avnet-iotc-mtb-ce-manifest/raw/main/avnet-iotc-mtb-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/CyberonEBU/cyberon-mtb-ce-manifest/raw/main/cyberon-mtb-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/golioth/mtb-golioth-ce-manifest/raw/main/mtb-golioth-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/rtlabs-com/mtb-rtlabs-manifest/raw/main/mtb-ce-manifest-fv2-rtlabs.xml'
+Downloading manifest file 'https://github.com/RutronikSystemSolutions/rutronik-ce-manifest/raw/main/rutronik-ce-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-capabilities-manifest.json'
+Downloading manifest file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/Inventek/inventek-bsp-manifest/raw/main/inventek-bsp-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Inventek/inventek-bsp-manifest/raw/main/inventek-bsp-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/RutronikSystemSolutions/rutronik-bsp-manifest/raw/main/rutronik-bsp-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/RutronikSystemSolutions/rutronik-bsp-manifest/raw/main/rutronik-bsp-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-t2g-mw-manifest/raw/main/mtb-t2g-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-t2g-mw-manifest/raw/main/mtb-t2g-mw-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-dependencies-manifest.xml'
+Downloading manifest file 'https://github.com/avnet-iotconnect/avnet-iotc-mtb-mw-manifest/raw/main/avnet-iotc-mtb-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/CyberonEBU/cyberon-mtb-mw-manifest/raw/main/cyberon-mtb-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/golioth/mtb-golioth-mw-manifest/raw/main/mtb-golioth-mw-manifest-fv2.xml'
+Downloading manifest file 'https://github.com/rtlabs-com/mtb-rtlabs-manifest/raw/main/rtlabs-mtb-mw-manifest-fw2-rtlabs.xml'
+Finished download of file 'https://github.com/Infineon/mtb-sdk-list-manifest/raw/main/mtb-sdk-list-manifest.xml'
+Starting to parse SDK list manifest with URL 'https://github.com/Infineon/mtb-sdk-list-manifest/raw/main/mtb-sdk-list-manifest.xml'
+Finished parsing SDK list manifest with URL 'https://github.com/Infineon/mtb-sdk-list-manifest/raw/main/mtb-sdk-list-manifest.xml'
+Downloading manifest file 'https://github.com/Infineon/mtb-sdk-20829-json/raw/main/mtb-sdk-manifest-20829b1.json'
+Downloading manifest file 'https://github.com/Infineon/mtb-sdk-55513EVK-json/raw/main/mtb-sdk-manifest-55513.json'
+Finished download of file 'https://github.com/Infineon/mtb-ce-manifest/raw/v2.X/mtb-ce-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-ce-manifest/raw/v2.X/mtb-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-t2g-ce-manifest/raw/main/mtb-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-app-manifest/raw/v2.X/mtb-bt-app-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-app-manifest/raw/v2.X/mtb-bt-app-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/cce-app-manifest/raw/v2.X/cce-app-manifest-fv2.xml'
+Finished download of file 'https://github.com/Altia-Marketing/altia-ce-manifest/raw/main/altia-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/avnet-iotconnect/avnet-iotc-mtb-ce-manifest/raw/main/avnet-iotc-mtb-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/CyberonEBU/cyberon-mtb-ce-manifest/raw/main/cyberon-mtb-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/golioth/mtb-golioth-ce-manifest/raw/main/mtb-golioth-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/rtlabs-com/mtb-rtlabs-manifest/raw/main/mtb-ce-manifest-fv2-rtlabs.xml'
+Finished download of file 'https://github.com/RutronikSystemSolutions/rutronik-ce-manifest/raw/main/rutronik-ce-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-capabilities-manifest.json'
+Finished download of file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bsp-manifest/raw/v2.X/mtb-bsp-dependencies-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-bsp-manifest/raw/v2.X/mtb-bt-bsp-dependencies-manifest.xml'
+Finished download of file 'https://github.com/Inventek/inventek-bsp-manifest/raw/main/inventek-bsp-manifest-fv2.xml'
+Finished download of file 'https://github.com/Inventek/inventek-bsp-manifest/raw/main/inventek-bsp-dependencies-manifest.xml'
+Finished download of file 'https://github.com/RutronikSystemSolutions/rutronik-bsp-manifest/raw/main/rutronik-bsp-manifest-fv2.xml'
+Finished download of file 'https://github.com/RutronikSystemSolutions/rutronik-bsp-manifest/raw/main/rutronik-bsp-dependencies-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-mw-manifest/raw/v2.X/mtb-mw-dependencies-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-t2g-mw-manifest/raw/main/mtb-t2g-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-t2g-mw-manifest/raw/main/mtb-t2g-mw-dependencies-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-bt-mw-manifest/raw/v2.X/mtb-bt-mw-dependencies-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-manifest.xml'
+Finished download of file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/Infineon/mtb-wifi-mw-manifest/raw/v2.X/mtb-wifi-mw-dependencies-manifest.xml'
+Finished download of file 'https://github.com/avnet-iotconnect/avnet-iotc-mtb-mw-manifest/raw/main/avnet-iotc-mtb-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/CyberonEBU/cyberon-mtb-mw-manifest/raw/main/cyberon-mtb-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/golioth/mtb-golioth-mw-manifest/raw/main/mtb-golioth-mw-manifest-fv2.xml'
+Finished download of file 'https://github.com/rtlabs-com/mtb-rtlabs-manifest/raw/main/rtlabs-mtb-mw-manifest-fw2-rtlabs.xml'
+Finished download of file 'https://github.com/Infineon/mtb-sdk-20829-json/raw/main/mtb-sdk-manifest-20829b1.json'
+Starting to parse SDK manifest with URL 'https://github.com/Infineon/mtb-sdk-20829-json/raw/main/mtb-sdk-manifest-20829b1.json'
+Finished parsing SDK manifest with URL 'https://github.com/Infineon/mtb-sdk-20829-json/raw/main/mtb-sdk-manifest-20829b1.json'
+Finished download of file 'https://github.com/Infineon/mtb-sdk-55513EVK-json/raw/main/mtb-sdk-manifest-55513.json'
+Starting to parse SDK manifest with URL 'https://github.com/Infineon/mtb-sdk-55513EVK-json/raw/main/mtb-sdk-manifest-55513.json'
+Finished parsing SDK manifest with URL 'https://github.com/Infineon/mtb-sdk-55513EVK-json/raw/main/mtb-sdk-manifest-55513.json'
+Finished loading the manifest data (6561 ms)
+No SDK-based filtering is applied to the manifest database contents.
+For dependency records within the same domain, with the same depender ID, version, and dependee ID, the dependee with the highest version takes precedence. Discarded record(s): "ml-middleware(release-v2.0.1) depends on ml-tflite-micro(release-v2.0.0)[SYSTEM]". Retained record: "ml-middleware(release-v2.0.1) depends on ml-tflite-micro(release-v2.0.1)[SYSTEM]".
+
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+0 error(s), 0 warning(s)
+Successfully acquired the information.
+Note: This application uses the ModusToolbox 2.x application structure and so incompatible 3.x content is not displayed. See KBA 236134 for instructions on modifying the application to be compatible with 3.x content.
+Requested to add the BSP asset 'CYBT-243053-EVAL'.
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+Requested to change the active target to 'CYBT-243053-EVAL'.
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+
+Changelog for project "ch06_ex01_peripheral":
+Active BSP changed to CYBT-243053-EVAL
+CYBT-243053-EVAL version release-v4.6.2 added (CYBT-243053-EVAL)
+CYW20820A1 version release-v4.8.0 added
+20819A1 version release-v4.8.0 removed
+
+Click "Update" to commit the changesUpdating application "ch06_ex01_peripheral" ...
+Starting to commit changes to the filesystem and project 'app'.
+Removed the file 'C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral/libs/20819A1.mtb'.
+Writing mtb file for asset 'CYBT-243053-EVAL' to the folder 'C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral/deps'.
+Writing mtb file for asset 'CYW20820A1' to the folder 'C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral/libs'.
+Git#0>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-213043-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Git#1>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-243053-EVAL clone --progress --origin cypress --no-checkout --filter=blob:none https://github.com/cypresssemiconductorco/TARGET_CYBT-243053-EVAL release-v4.6.2
+Git#2>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/libraries/btsdk-common/release-v4.7.0 -c advice.detachedHead=false checkout --progress release-v4.7.0
+Git#3>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-include/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Git#0>HEAD is now at 2b52765 Upload TARGET_CYBT-213043-EVAL 4.6.2.10810 [2256]
+Git#0>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-213043-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Finished processing TARGET_CYBT-213043-EVAL
+Git#4>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-tools/release-v3.3.0 -c advice.detachedHead=false checkout --progress release-v3.3.0
+Git#1>Cloning into 'release-v4.6.2'...
+Git#2>HEAD is now at a53dc6f Upload btsdk-common 4.7.0.23736 [2546]
+Git#2>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/libraries/btsdk-common/release-v4.7.0 -c advice.detachedHead=false checkout --progress release-v4.7.0
+Finished processing btsdk-common
+Git#5>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/tools/btsdk-utils/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Git#3>HEAD is now at 839d847 Upload btsdk-include 4.9.3.9720 [3662]
+Git#3>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-include/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Finished processing btsdk-include
+Git#6>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/core-make/release-v1.9.1 -c advice.detachedHead=false checkout --progress release-v1.9.1
+Git#4>HEAD is now at 0943e94 Upload btsdk-tools 3.3.0.23146
+D	Linux64/CGS/cgs
+D	Linux64/ChipLoad/ChipLoad
+D	Linux64/DetectAndId/DetAndId
+D	Linux64/IntelHexToBin/AlterIntelHex
+D	Linux64/IntelHexToBin/AppendToIntelHex
+D	Linux64/IntelHexToBin/ConcatIntelHex
+D	Linux64/IntelHexToBin/HeadOrTail
+D	Linux64/IntelHexToBin/IntelHexMerge
+D	Linux64/IntelHexToBin/IntelHexToBin
+D	Linux64/IntelHexToBin/IntelHexToHCD
+D	Linux64/IntelHexToBin/ShiftIntelHex
+D	Linux64/MbtP/MbtP
+D	Linux64/hexgen/hexgen2
+D	Linux64/lzss/lzss
+D	OSX/CGS/cgs
+D	OSX/CGS/libboost_program_options.dylib
+D	OSX/CGS/libboost_system.dylib
+D	OSX/CGS/libcgs.so
+D	OSX/ChipLoad/ChipLoad
+D	OSX/DetectAndId/DetAndId
+D	OSX/IntelHexToBin/AlterIntelHex
+D	OSX/IntelHexToBin/AppendToIntelHex
+D	OSX/IntelHexToBin/ConcatIntelHex
+D	OSX/IntelHexToBin/HeadOrTail
+D	OSX/IntelHexToBin/IntelHexMerge
+D	OSX/IntelHexToBin/IntelHexToBin
+D	OSX/IntelHexToBin/IntelHexToHCD
+D	OSX/IntelHexToBin/ShiftIntelHex
+D	OSX/MbtP/MbtP
+D	OSX/hexgen/hexgen2
+D	OSX/lzss/lzss
+D	factory_config/README.txt
+D	factory_config/factory_config.py
+D	get_com_port/get_com_port.pl
+Git#4>
+Git#4>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-tools/release-v3.3.0 -c advice.detachedHead=false checkout --progress release-v3.3.0
+Finished processing btsdk-tools
+Git#7>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20820A1 clone --progress --origin cypress --no-checkout --filter=blob:none https://github.com/cypresssemiconductorco/20820A1 release-v4.8.0
+Git#5>HEAD is now at 16ffdf9 Upload btsdk-utils 4.9.3.9720 [3662]
+Git#5>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/tools/btsdk-utils/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Finished processing btsdk-utils
+Git#6>HEAD is now at 251ade9 Upload core-make 1.9.1.3159
+Git#6>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/core-make/release-v1.9.1 -c advice.detachedHead=false checkout --progress release-v1.9.1
+Finished processing core-make
+Git#7>Cloning into 'release-v4.8.0'...
+Git#1>remote: Enumerating objects: 17, done.        
+Git#1>remote: Counting objects:   5% (1/17)        
+Git#1>remote: Counting objects:  11% (2/17)        
+Git#1>remote: Counting objects:  17% (3/17)        
+Git#1>remote: Counting objects:  23% (4/17)        
+Git#1>remote: Counting objects:  29% (5/17)        
+Git#1>remote: Counting objects:  35% (6/17)        
+Git#1>remote: Counting objects:  41% (7/17)        
+Git#1>remote: Counting objects:  47% (8/17)        
+Git#1>remote: Counting objects:  52% (9/17)        
+Git#1>remote: Counting objects:  58% (10/17)        
+Git#1>remote: Counting objects:  64% (11/17)        
+Git#1>remote: Counting objects:  70% (12/17)        
+Git#1>remote: Counting objects:  76% (13/17)        
+Git#1>remote: Counting objects:  82% (14/17)        
+Git#1>remote: Counting objects:  88% (15/17)        
+Git#1>remote: Counting objects:  94% (16/17)        
+Git#1>remote: Counting objects: 100% (17/17)        
+Git#1>remote: Counting objects: 100% (17/17), done.        
+Git#1>remote: Compressing objects:   9% (1/11)        
+Git#1>remote: Compressing objects:  18% (2/11)        
+Git#1>remote: Compressing objects:  27% (3/11)        
+Git#1>remote: Compressing objects:  36% (4/11)        
+Git#1>remote: Compressing objects:  45% (5/11)        
+Git#1>remote: Compressing objects:  54% (6/11)        
+Git#1>remote: Compressing objects:  63% (7/11)        
+Git#1>remote: Compressing objects:  72% (8/11)        
+Git#1>remote: Compressing objects:  81% (9/11)        
+Git#1>remote: Compressing objects:  90% (10/11)        
+Git#1>remote: Compressing objects: 100% (11/11)        
+Git#1>remote: Compressing objects: 100% (11/11), done.        
+Git#1>remote: Total 17 (delta 2), reused 15 (delta 2), pack-reused 0 (from 0)        
+Git#1>Receiving objects:   5% (1/17)
+Git#1>Receiving objects:  11% (2/17)
+Git#1>Receiving objects:  17% (3/17)
+Git#1>Receiving objects:  23% (4/17)
+Git#1>Receiving objects:  29% (5/17)
+Git#1>Receiving objects:  35% (6/17)
+Git#1>Receiving objects:  41% (7/17)
+Git#1>Receiving objects:  47% (8/17)
+Git#1>Receiving objects:  52% (9/17)
+Git#1>Receiving objects:  58% (10/17)
+Git#1>Receiving objects:  64% (11/17)
+Git#1>Receiving objects:  70% (12/17)
+Git#1>Receiving objects:  76% (13/17)
+Git#1>Receiving objects:  82% (14/17)
+Git#1>Receiving objects:  88% (15/17)
+Git#1>Receiving objects:  94% (16/17)
+Git#1>Receiving objects: 100% (17/17)
+Git#1>Receiving objects: 100% (17/17), done.
+Git#1>Resolving deltas:   0% (0/2)
+Git#1>Resolving deltas:  50% (1/2)
+Git#1>Resolving deltas: 100% (2/2)
+Git#1>Resolving deltas: 100% (2/2), done.
+Git#1>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-243053-EVAL clone --progress --origin cypress --no-checkout --filter=blob:none https://github.com/cypresssemiconductorco/TARGET_CYBT-243053-EVAL release-v4.6.2
+Git#8>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-243053-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Git#7>remote: Enumerating objects: 625, done.        
+Git#7>remote: Counting objects:   0% (1/180)        
+Git#7>remote: Counting objects:   1% (2/180)        
+Git#7>remote: Counting objects:   2% (4/180)        
+Git#7>remote: Counting objects:   3% (6/180)        
+Git#7>remote: Counting objects:   4% (8/180)        
+Git#7>remote: Counting objects:   5% (9/180)        
+Git#7>remote: Counting objects:   6% (11/180)        
+Git#7>remote: Counting objects:   7% (13/180)        
+Git#7>remote: Counting objects:   8% (15/180)        
+Git#7>remote: Counting objects:   9% (17/180)        
+Git#7>remote: Counting objects:  10% (18/180)        
+Git#7>remote: Counting objects:  11% (20/180)        
+Git#7>remote: Counting objects:  12% (22/180)        
+Git#7>remote: Counting objects:  13% (24/180)        
+Git#7>remote: Counting objects:  14% (26/180)        
+Git#7>remote: Counting objects:  15% (27/180)        
+Git#7>remote: Counting objects:  16% (29/180)        
+Git#7>remote: Counting objects:  17% (31/180)        
+Git#7>remote: Counting objects:  18% (33/180)        
+Git#7>remote: Counting objects:  19% (35/180)        
+Git#7>remote: Counting objects:  20% (36/180)        
+Git#7>remote: Counting objects:  21% (38/180)        
+Git#7>remote: Counting objects:  22% (40/180)        
+Git#7>remote: Counting objects:  23% (42/180)        
+Git#7>remote: Counting objects:  24% (44/180)        
+Git#7>remote: Counting objects:  25% (45/180)        
+Git#7>remote: Counting objects:  26% (47/180)        
+Git#7>remote: Counting objects:  27% (49/180)        
+Git#7>remote: Counting objects:  28% (51/180)        
+Git#7>remote: Counting objects:  29% (53/180)        
+Git#7>remote: Counting objects:  30% (54/180)        
+Git#7>remote: Counting objects:  31% (56/180)        
+Git#7>remote: Counting objects:  32% (58/180)        
+Git#7>remote: Counting objects:  33% (60/180)        
+Git#7>remote: Counting objects:  34% (62/180)        
+Git#7>remote: Counting objects:  35% (63/180)        
+Git#7>remote: Counting objects:  36% (65/180)        
+Git#7>remote: Counting objects:  37% (67/180)        
+Git#7>remote: Counting objects:  38% (69/180)        
+Git#7>remote: Counting objects:  39% (71/180)        
+Git#7>remote: Counting objects:  40% (72/180)        
+Git#7>remote: Counting objects:  41% (74/180)        
+Git#7>remote: Counting objects:  42% (76/180)        
+Git#7>remote: Counting objects:  43% (78/180)        
+Git#7>remote: Counting objects:  44% (80/180)        
+Git#7>remote: Counting objects:  45% (81/180)        
+Git#7>remote: Counting objects:  46% (83/180)        
+Git#7>remote: Counting objects:  47% (85/180)        
+Git#7>remote: Counting objects:  48% (87/180)        
+Git#7>remote: Counting objects:  49% (89/180)        
+Git#7>remote: Counting objects:  50% (90/180)        
+Git#7>remote: Counting objects:  51% (92/180)        
+Git#7>remote: Counting objects:  52% (94/180)        
+Git#7>remote: Counting objects:  53% (96/180)        
+Git#7>remote: Counting objects:  54% (98/180)        
+Git#7>remote: Counting objects:  55% (99/180)        
+Git#7>remote: Counting objects:  56% (101/180)        
+Git#7>remote: Counting objects:  57% (103/180)        
+Git#7>remote: Counting objects:  58% (105/180)        
+Git#7>remote: Counting objects:  59% (107/180)        
+Git#7>remote: Counting objects:  60% (108/180)        
+Git#7>remote: Counting objects:  61% (110/180)        
+Git#7>remote: Counting objects:  62% (112/180)        
+Git#7>remote: Counting objects:  63% (114/180)        
+Git#7>remote: Counting objects:  64% (116/180)        
+Git#7>remote: Counting objects:  65% (117/180)        
+Git#7>remote: Counting objects:  66% (119/180)        
+Git#7>remote: Counting objects:  67% (121/180)        
+Git#7>remote: Counting objects:  68% (123/180)        
+Git#7>remote: Counting objects:  69% (125/180)        
+Git#7>remote: Counting objects:  70% (126/180)        
+Git#7>remote: Counting objects:  71% (128/180)        
+Git#7>remote: Counting objects:  72% (130/180)        
+Git#7>remote: Counting objects:  73% (132/180)        
+Git#7>remote: Counting objects:  74% (134/180)        
+Git#7>remote: Counting objects:  75% (135/180)        
+Git#7>remote: Counting objects:  76% (137/180)        
+Git#7>remote: Counting objects:  77% (139/180)        
+Git#7>remote: Counting objects:  78% (141/180)        
+Git#7>remote: Counting objects:  79% (143/180)        
+Git#7>remote: Counting objects:  80% (144/180)        
+Git#7>remote: Counting objects:  81% (146/180)        
+Git#7>remote: Counting objects:  82% (148/180)        
+Git#7>remote: Counting objects:  83% (150/180)        
+Git#7>remote: Counting objects:  84% (152/180)        
+Git#7>remote: Counting objects:  85% (153/180)        
+Git#7>remote: Counting objects:  86% (155/180)        
+Git#7>remote: Counting objects:  87% (157/180)        
+Git#7>remote: Counting objects:  88% (159/180)        
+Git#7>remote: Counting objects:  89% (161/180)        
+Git#7>remote: Counting objects:  90% (162/180)        
+Git#7>remote: Counting objects:  91% (164/180)        
+Git#7>remote: Counting objects:  92% (166/180)        
+Git#7>remote: Counting objects:  93% (168/180)        
+Git#7>remote: Counting objects:  94% (170/180)        
+Git#7>remote: Counting objects:  95% (171/180)        
+Git#7>remote: Counting objects:  96% (173/180)        
+Git#7>remote: Counting objects:  97% (175/180)        
+Git#7>remote: Counting objects:  98% (177/180)        
+Git#7>remote: Counting objects:  99% (179/180)        
+Git#7>remote: Counting objects: 100% (180/180)        
+Git#7>remote: Counting objects: 100% (180/180), done.        
+Git#7>remote: Compressing objects:   0% (1/129)        
+Git#7>remote: Compressing objects:   1% (2/129)        
+Git#7>remote: Compressing objects:   2% (3/129)        
+Git#7>remote: Compressing objects:   3% (4/129)        
+Git#7>remote: Compressing objects:   4% (6/129)        
+Git#7>remote: Compressing objects:   5% (7/129)        
+Git#7>remote: Compressing objects:   6% (8/129)        
+Git#7>remote: Compressing objects:   7% (10/129)        
+Git#7>remote: Compressing objects:   8% (11/129)        
+Git#7>remote: Compressing objects:   9% (12/129)        
+Git#7>remote: Compressing objects:  10% (13/129)        
+Git#7>remote: Compressing objects:  11% (15/129)        
+Git#7>remote: Compressing objects:  12% (16/129)        
+Git#7>remote: Compressing objects:  13% (17/129)        
+Git#7>remote: Compressing objects:  14% (19/129)        
+Git#7>remote: Compressing objects:  15% (20/129)        
+Git#7>remote: Compressing objects:  16% (21/129)        
+Git#7>remote: Compressing objects:  17% (22/129)        
+Git#7>remote: Compressing objects:  18% (24/129)        
+Git#7>remote: Compressing objects:  19% (25/129)        
+Git#7>remote: Compressing objects:  20% (26/129)        
+Git#7>remote: Compressing objects:  21% (28/129)        
+Git#7>remote: Compressing objects:  22% (29/129)        
+Git#7>remote: Compressing objects:  23% (30/129)        
+Git#7>remote: Compressing objects:  24% (31/129)        
+Git#7>remote: Compressing objects:  25% (33/129)        
+Git#7>remote: Compressing objects:  26% (34/129)        
+Git#7>remote: Compressing objects:  27% (35/129)        
+Git#7>remote: Compressing objects:  28% (37/129)        
+Git#7>remote: Compressing objects:  29% (38/129)        
+Git#7>remote: Compressing objects:  30% (39/129)        
+Git#7>remote: Compressing objects:  31% (40/129)        
+Git#7>remote: Compressing objects:  32% (42/129)        
+Git#7>remote: Compressing objects:  33% (43/129)        
+Git#7>remote: Compressing objects:  34% (44/129)        
+Git#7>remote: Compressing objects:  35% (46/129)        
+Git#7>remote: Compressing objects:  36% (47/129)        
+Git#7>remote: Compressing objects:  37% (48/129)        
+Git#7>remote: Compressing objects:  38% (50/129)        
+Git#7>remote: Compressing objects:  39% (51/129)        
+Git#7>remote: Compressing objects:  40% (52/129)        
+Git#7>remote: Compressing objects:  41% (53/129)        
+Git#7>remote: Compressing objects:  42% (55/129)        
+Git#7>remote: Compressing objects:  43% (56/129)        
+Git#7>remote: Compressing objects:  44% (57/129)        
+Git#7>remote: Compressing objects:  45% (59/129)        
+Git#7>remote: Compressing objects:  46% (60/129)        
+Git#7>remote: Compressing objects:  47% (61/129)        
+Git#7>remote: Compressing objects:  48% (62/129)        
+Git#7>remote: Compressing objects:  49% (64/129)        
+Git#7>remote: Compressing objects:  50% (65/129)        
+Git#7>remote: Compressing objects:  51% (66/129)        
+Git#7>remote: Compressing objects:  52% (68/129)        
+Git#7>remote: Compressing objects:  53% (69/129)        
+Git#7>remote: Compressing objects:  54% (70/129)        
+Git#7>remote: Compressing objects:  55% (71/129)        
+Git#7>remote: Compressing objects:  56% (73/129)        
+Git#7>remote: Compressing objects:  57% (74/129)        
+Git#7>remote: Compressing objects:  58% (75/129)        
+Git#7>remote: Compressing objects:  59% (77/129)        
+Git#7>remote: Compressing objects:  60% (78/129)        
+Git#7>remote: Compressing objects:  61% (79/129)        
+Git#7>remote: Compressing objects:  62% (80/129)        
+Git#7>remote: Compressing objects:  63% (82/129)        
+Git#7>remote: Compressing objects:  64% (83/129)        
+Git#7>remote: Compressing objects:  65% (84/129)        
+Git#7>remote: Compressing objects:  66% (86/129)        
+Git#7>remote: Compressing objects:  67% (87/129)        
+Git#7>remote: Compressing objects:  68% (88/129)        
+Git#7>remote: Compressing objects:  69% (90/129)        
+Git#7>remote: Compressing objects:  70% (91/129)        
+Git#7>remote: Compressing objects:  71% (92/129)        
+Git#7>remote: Compressing objects:  72% (93/129)        
+Git#7>remote: Compressing objects:  73% (95/129)        
+Git#7>remote: Compressing objects:  74% (96/129)        
+Git#7>remote: Compressing objects:  75% (97/129)        
+Git#7>remote: Compressing objects:  76% (99/129)        
+Git#7>remote: Compressing objects:  77% (100/129)        
+Git#7>remote: Compressing objects:  78% (101/129)        
+Git#7>remote: Compressing objects:  79% (102/129)        
+Git#7>remote: Compressing objects:  80% (104/129)        
+Git#7>remote: Compressing objects:  81% (105/129)        
+Git#7>remote: Compressing objects:  82% (106/129)        
+Git#7>remote: Compressing objects:  83% (108/129)        
+Git#7>remote: Compressing objects:  84% (109/129)        
+Git#7>remote: Compressing objects:  85% (110/129)        
+Git#7>remote: Compressing objects:  86% (111/129)        
+Git#7>remote: Compressing objects:  87% (113/129)        
+Git#7>remote: Compressing objects:  88% (114/129)        
+Git#7>remote: Compressing objects:  89% (115/129)        
+Git#7>remote: Compressing objects:  90% (117/129)        
+Git#7>remote: Compressing objects:  91% (118/129)        
+Git#7>remote: Compressing objects:  92% (119/129)        
+Git#7>remote: Compressing objects:  93% (120/129)        
+Git#7>remote: Compressing objects:  94% (122/129)        
+Git#7>remote: Compressing objects:  95% (123/129)        
+Git#7>remote: Compressing objects:  96% (124/129)        
+Git#7>remote: Compressing objects:  97% (126/129)        
+Git#7>remote: Compressing objects:  98% (127/129)        
+Git#7>remote: Compressing objects:  99% (128/129)        
+Git#7>remote: Compressing objects: 100% (129/129)        
+Git#7>remote: Compressing objects: 100% (129/129), done.        
+Git#7>Receiving objects:   0% (1/625)
+Git#7>Receiving objects:   1% (7/625)
+Git#7>Receiving objects:   2% (13/625)
+Git#7>Receiving objects:   3% (19/625)
+Git#7>Receiving objects:   4% (25/625)
+Git#7>Receiving objects:   5% (32/625)
+Git#7>Receiving objects:   6% (38/625)
+Git#7>Receiving objects:   7% (44/625)
+Git#7>Receiving objects:   8% (50/625)
+Git#7>Receiving objects:   9% (57/625)
+Git#7>Receiving objects:  10% (63/625)
+Git#7>Receiving objects:  11% (69/625)
+Git#7>Receiving objects:  12% (75/625)
+Git#7>Receiving objects:  13% (82/625)
+Git#7>Receiving objects:  14% (88/625)
+Git#7>Receiving objects:  15% (94/625)
+Git#7>Receiving objects:  16% (100/625)
+Git#7>Receiving objects:  17% (107/625)
+Git#7>Receiving objects:  18% (113/625)
+Git#7>Receiving objects:  19% (119/625)
+Git#7>Receiving objects:  20% (125/625)
+Git#7>Receiving objects:  21% (132/625)
+Git#7>Receiving objects:  22% (138/625)
+Git#7>Receiving objects:  23% (144/625)
+Git#7>Receiving objects:  24% (150/625)
+Git#7>Receiving objects:  25% (157/625)
+Git#7>Receiving objects:  26% (163/625)
+Git#7>Receiving objects:  27% (169/625)
+Git#7>Receiving objects:  28% (175/625)
+Git#7>Receiving objects:  29% (182/625)
+Git#7>Receiving objects:  30% (188/625)
+Git#7>Receiving objects:  31% (194/625)
+Git#7>Receiving objects:  32% (200/625)
+Git#7>Receiving objects:  33% (207/625)
+Git#7>Receiving objects:  34% (213/625)
+Git#7>Receiving objects:  35% (219/625)
+Git#7>Receiving objects:  36% (225/625)
+Git#7>Receiving objects:  37% (232/625)
+Git#7>Receiving objects:  38% (238/625)
+Git#7>Receiving objects:  39% (244/625)
+Git#7>Receiving objects:  40% (250/625)
+Git#7>Receiving objects:  41% (257/625)
+Git#7>Receiving objects:  42% (263/625)
+Git#7>Receiving objects:  43% (269/625)
+Git#7>Receiving objects:  44% (275/625)
+Git#7>Receiving objects:  45% (282/625)
+Git#7>Receiving objects:  46% (288/625)
+Git#7>Receiving objects:  47% (294/625)
+Git#7>Receiving objects:  48% (300/625)
+Git#7>Receiving objects:  49% (307/625)
+Git#7>Receiving objects:  50% (313/625)
+Git#7>Receiving objects:  51% (319/625)
+Git#7>Receiving objects:  52% (325/625)
+Git#7>Receiving objects:  53% (332/625)
+Git#7>Receiving objects:  54% (338/625)
+Git#7>Receiving objects:  55% (344/625)
+Git#7>Receiving objects:  56% (350/625)
+Git#7>Receiving objects:  57% (357/625)
+Git#7>Receiving objects:  58% (363/625)
+Git#7>Receiving objects:  59% (369/625)
+Git#7>Receiving objects:  60% (375/625)
+Git#7>Receiving objects:  61% (382/625)
+Git#7>Receiving objects:  62% (388/625)
+Git#7>Receiving objects:  63% (394/625)
+Git#7>Receiving objects:  64% (400/625)
+Git#7>Receiving objects:  65% (407/625)
+Git#7>Receiving objects:  66% (413/625)
+Git#7>Receiving objects:  67% (419/625)
+Git#7>Receiving objects:  68% (425/625)
+Git#7>Receiving objects:  69% (432/625)
+Git#7>Receiving objects:  70% (438/625)
+Git#7>Receiving objects:  71% (444/625)
+Git#7>Receiving objects:  72% (450/625)
+Git#7>Receiving objects:  73% (457/625)
+Git#7>Receiving objects:  74% (463/625)
+Git#7>Receiving objects:  75% (469/625)
+Git#7>Receiving objects:  76% (475/625)
+Git#7>Receiving objects:  77% (482/625)
+Git#7>remote: Total 625 (delta 29), reused 171 (delta 23), pack-reused 445 (from 1)        
+Git#7>Receiving objects:  78% (488/625)
+Git#7>Receiving objects:  79% (494/625)
+Git#7>Receiving objects:  80% (500/625)
+Git#7>Receiving objects:  81% (507/625)
+Git#7>Receiving objects:  82% (513/625)
+Git#7>Receiving objects:  83% (519/625)
+Git#7>Receiving objects:  84% (525/625)
+Git#7>Receiving objects:  85% (532/625)
+Git#7>Receiving objects:  86% (538/625)
+Git#7>Receiving objects:  87% (544/625)
+Git#7>Receiving objects:  88% (550/625)
+Git#7>Receiving objects:  89% (557/625)
+Git#7>Receiving objects:  90% (563/625)
+Git#7>Receiving objects:  91% (569/625)
+Git#7>Receiving objects:  92% (575/625)
+Git#7>Receiving objects:  93% (582/625)
+Git#7>Receiving objects:  94% (588/625)
+Git#7>Receiving objects:  95% (594/625)
+Git#7>Receiving objects:  96% (600/625)
+Git#7>Receiving objects:  97% (607/625)
+Git#7>Receiving objects:  98% (613/625)
+Git#7>Receiving objects:  99% (619/625)
+Git#7>Receiving objects: 100% (625/625)
+Git#7>Receiving objects: 100% (625/625), 109.88 KiB | 360.00 KiB/s, done.
+Git#7>Resolving deltas:   0% (0/111)
+Git#7>Resolving deltas:   1% (2/111)
+Git#7>Resolving deltas:   2% (3/111)
+Git#7>Resolving deltas:   3% (4/111)
+Git#7>Resolving deltas:   4% (5/111)
+Git#7>Resolving deltas:   5% (6/111)
+Git#7>Resolving deltas:   7% (8/111)
+Git#7>Resolving deltas:   8% (9/111)
+Git#7>Resolving deltas:   9% (11/111)
+Git#7>Resolving deltas:  10% (12/111)
+Git#7>Resolving deltas:  14% (16/111)
+Git#7>Resolving deltas:  15% (17/111)
+Git#7>Resolving deltas:  16% (18/111)
+Git#7>Resolving deltas:  17% (19/111)
+Git#7>Resolving deltas:  20% (23/111)
+Git#7>Resolving deltas:  21% (24/111)
+Git#7>Resolving deltas:  22% (25/111)
+Git#7>Resolving deltas:  27% (30/111)
+Git#7>Resolving deltas:  28% (32/111)
+Git#7>Resolving deltas:  29% (33/111)
+Git#7>Resolving deltas:  30% (34/111)
+Git#7>Resolving deltas:  33% (37/111)
+Git#7>Resolving deltas:  35% (39/111)
+Git#7>Resolving deltas:  36% (40/111)
+Git#7>Resolving deltas:  37% (42/111)
+Git#7>Resolving deltas:  38% (43/111)
+Git#7>Resolving deltas:  40% (45/111)
+Git#7>Resolving deltas:  43% (48/111)
+Git#7>Resolving deltas:  44% (49/111)
+Git#7>Resolving deltas:  45% (51/111)
+Git#7>Resolving deltas:  47% (53/111)
+Git#7>Resolving deltas:  48% (54/111)
+Git#7>Resolving deltas:  49% (55/111)
+Git#7>Resolving deltas:  50% (56/111)
+Git#7>Resolving deltas:  51% (57/111)
+Git#7>Resolving deltas:  52% (58/111)
+Git#7>Resolving deltas:  53% (59/111)
+Git#7>Resolving deltas:  54% (60/111)
+Git#7>Resolving deltas:  57% (64/111)
+Git#7>Resolving deltas:  58% (65/111)
+Git#7>Resolving deltas:  61% (68/111)
+Git#7>Resolving deltas:  62% (69/111)
+Git#7>Resolving deltas:  63% (70/111)
+Git#7>Resolving deltas:  65% (73/111)
+Git#7>Resolving deltas:  67% (75/111)
+Git#7>Resolving deltas:  68% (76/111)
+Git#7>Resolving deltas:  69% (77/111)
+Git#7>Resolving deltas:  70% (78/111)
+Git#7>Resolving deltas:  71% (79/111)
+Git#7>Resolving deltas:  72% (80/111)
+Git#7>Resolving deltas:  73% (82/111)
+Git#7>Resolving deltas:  74% (83/111)
+Git#7>Resolving deltas:  75% (84/111)
+Git#7>Resolving deltas:  79% (88/111)
+Git#7>Resolving deltas:  80% (89/111)
+Git#7>Resolving deltas:  81% (90/111)
+Git#7>Resolving deltas:  83% (93/111)
+Git#7>Resolving deltas:  84% (94/111)
+Git#7>Resolving deltas:  85% (95/111)
+Git#7>Resolving deltas:  86% (96/111)
+Git#7>Resolving deltas:  87% (97/111)
+Git#7>Resolving deltas:  90% (101/111)
+Git#7>Resolving deltas:  91% (102/111)
+Git#7>Resolving deltas:  92% (103/111)
+Git#7>Resolving deltas:  93% (104/111)
+Git#7>Resolving deltas:  94% (105/111)
+Git#7>Resolving deltas:  95% (106/111)
+Git#7>Resolving deltas:  97% (108/111)
+Git#7>Resolving deltas:  98% (109/111)
+Git#7>Resolving deltas:  99% (110/111)
+Git#7>Resolving deltas: 100% (111/111)
+Git#7>Resolving deltas: 100% (111/111), done.
+Git#7>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20820A1 clone --progress --origin cypress --no-checkout --filter=blob:none https://github.com/cypresssemiconductorco/20820A1 release-v4.8.0
+Git#9>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20820A1/release-v4.8.0 -c advice.detachedHead=false checkout --progress release-v4.8.0
+Git#8>Updating files:  28% (2/7)
+Git#8>Updating files:  42% (3/7)
+Git#8>Updating files:  57% (4/7)
+Git#8>Updating files:  71% (5/7)
+Git#8>Updating files:  85% (6/7)
+Git#8>Updating files: 100% (7/7)
+Git#8>Updating files: 100% (7/7), done.
+Git#8>HEAD is now at 692e37d Upload TARGET_CYBT-243053-EVAL 4.6.2.10810 [2256]
+Git#8>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-243053-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Finished processing TARGET_CYBT-243053-EVAL
+Git#9>Updating files:   0% (2/329)
+Git#9>Updating files:   1% (4/329)
+Git#9>Updating files:   2% (7/329)
+Git#9>Updating files:   3% (10/329)
+Git#9>Updating files:   4% (14/329)
+Git#9>Updating files:   5% (17/329)
+Git#9>Updating files:   6% (20/329)
+Git#9>Updating files:   7% (24/329)
+Git#9>Updating files:   8% (27/329)
+Git#9>Updating files:   9% (30/329)
+Git#9>Updating files:  10% (33/329)
+Git#9>Updating files:  11% (37/329)
+Git#9>Updating files:  12% (40/329)
+Git#9>Updating files:  13% (43/329)
+Git#9>Updating files:  14% (47/329)
+Git#9>Updating files:  15% (50/329)
+Git#9>Updating files:  16% (53/329)
+Git#9>Updating files:  17% (56/329)
+Git#9>Updating files:  18% (60/329)
+Git#9>Updating files:  19% (63/329)
+Git#9>Updating files:  20% (66/329)
+Git#9>Updating files:  21% (70/329)
+Git#9>Updating files:  22% (73/329)
+Git#9>Updating files:  23% (76/329)
+Git#9>Updating files:  24% (79/329)
+Git#9>Updating files:  25% (83/329)
+Git#9>Updating files:  26% (86/329)
+Git#9>Updating files:  27% (89/329)
+Git#9>Updating files:  28% (93/329)
+Git#9>Updating files:  29% (96/329)
+Git#9>Updating files:  30% (99/329)
+Git#9>Updating files:  31% (102/329)
+Git#9>Updating files:  31% (105/329)
+Git#9>Updating files:  32% (106/329)
+Git#9>Updating files:  33% (109/329)
+Git#9>Updating files:  34% (112/329)
+Git#9>Updating files:  35% (116/329)
+Git#9>Updating files:  36% (119/329)
+Git#9>Updating files:  37% (122/329)
+Git#9>Updating files:  38% (126/329)
+Git#9>Updating files:  39% (129/329)
+Git#9>Updating files:  40% (132/329)
+Git#9>Updating files:  41% (135/329)
+Git#9>Updating files:  42% (139/329)
+Git#9>Updating files:  43% (142/329)
+Git#9>Updating files:  44% (145/329)
+Git#9>Updating files:  45% (149/329)
+Git#9>Updating files:  46% (152/329)
+Git#9>Updating files:  47% (155/329)
+Git#9>Updating files:  48% (158/329)
+Git#9>Updating files:  49% (162/329)
+Git#9>Updating files:  50% (165/329)
+Git#9>Updating files:  51% (168/329)
+Git#9>Updating files:  52% (172/329)
+Git#9>Updating files:  53% (175/329)
+Git#9>Updating files:  54% (178/329)
+Git#9>Updating files:  55% (181/329)
+Git#9>Updating files:  56% (185/329)
+Git#9>Updating files:  57% (188/329)
+Git#9>Updating files:  58% (191/329)
+Git#9>Updating files:  59% (195/329)
+Git#9>Updating files:  60% (198/329)
+Git#9>Updating files:  61% (201/329)
+Git#9>Updating files:  62% (204/329)
+Git#9>Updating files:  63% (208/329)
+Git#9>Updating files:  64% (211/329)
+Git#9>Updating files:  65% (214/329)
+Git#9>Updating files:  66% (218/329)
+Git#9>Updating files:  67% (221/329)
+Git#9>Updating files:  68% (224/329)
+Git#9>Updating files:  69% (228/329)
+Git#9>Updating files:  70% (231/329)
+Git#9>Updating files:  71% (234/329)
+Git#9>Updating files:  72% (237/329)
+Git#9>Updating files:  73% (241/329)
+Git#9>Updating files:  74% (244/329)
+Git#9>Updating files:  75% (247/329)
+Git#9>Updating files:  76% (251/329)
+Git#9>Updating files:  77% (254/329)
+Git#9>Updating files:  78% (257/329)
+Git#9>Updating files:  79% (260/329)
+Git#9>Updating files:  80% (264/329)
+Git#9>Updating files:  81% (267/329)
+Git#9>Updating files:  82% (270/329)
+Git#9>Updating files:  83% (274/329)
+Git#9>Updating files:  84% (277/329)
+Git#9>Updating files:  85% (280/329)
+Git#9>Updating files:  86% (283/329)
+Git#9>Updating files:  87% (287/329)
+Git#9>Updating files:  88% (290/329)
+Git#9>Updating files:  89% (293/329)
+Git#9>Updating files:  90% (297/329)
+Git#9>Updating files:  91% (300/329)
+Git#9>Updating files:  92% (303/329)
+Git#9>Updating files:  93% (306/329)
+Git#9>Updating files:  94% (310/329)
+Git#9>Updating files:  95% (313/329)
+Git#9>Updating files:  96% (316/329)
+Git#9>Updating files:  97% (320/329)
+Git#9>Updating files:  98% (323/329)
+Git#9>Updating files:  99% (326/329)
+Git#9>Updating files: 100% (329/329)
+Git#9>Updating files: 100% (329/329), done.
+Git#9>HEAD is now at ec8dc86 Upload 20820A1 4.8.0.5022 [2750]
+Git#9>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20820A1/release-v4.8.0 -c advice.detachedHead=false checkout --progress release-v4.8.0
+Finished processing 20820A1
+Failed to commit changes to the project 'app'.
+ERROR:makefile:164: *** TARGET CYBT-243053-EVAL not supported for this code example.  Stop.
+
+
+1 error(s), 0 warning(s)
+ERROR:Failed to update application "ch06_ex01_peripheral"
+
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+
+Summary:
+ERROR:Failed to update application "ch06_ex01_peripheral"
+Successfully refreshed dependencies.
+WARNING: Not done.
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+
+Changelog for project "ch06_ex01_peripheral":
+Active BSP changed to CYBT-243053-EVAL
+CYBT-243053-EVAL version release-v4.6.2 added (CYBT-243053-EVAL)
+CYW20820A1 version release-v4.8.0 added
+20819A1 version release-v4.8.0 removed
+
+Click "Update" to commit the changes
+
+Updating application "ch06_ex01_peripheral" ...
+Starting to commit changes to the filesystem and project 'app'.
+Removed the file 'C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral/libs/20819A1.mtb'.
+Writing mtb file for asset 'CYBT-243053-EVAL' to the folder 'C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral/deps'.
+Writing mtb file for asset 'CYW20820A1' to the folder 'C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral/libs'.
+Git#0>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-213043-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Git#1>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-243053-EVAL clone --progress --origin cypress --no-checkout --filter=blob:none https://github.com/cypresssemiconductorco/TARGET_CYBT-243053-EVAL release-v4.6.2
+Git#2>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/libraries/btsdk-common/release-v4.7.0 -c advice.detachedHead=false checkout --progress release-v4.7.0
+Git#3>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-include/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Git#0>HEAD is now at 2b52765 Upload TARGET_CYBT-213043-EVAL 4.6.2.10810 [2256]
+Git#0>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-213043-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Finished processing TARGET_CYBT-213043-EVAL
+Git#4>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-tools/release-v3.3.0 -c advice.detachedHead=false checkout --progress release-v3.3.0
+Git#1>Cloning into 'release-v4.6.2'...
+Git#2>HEAD is now at a53dc6f Upload btsdk-common 4.7.0.23736 [2546]
+Git#2>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/libraries/btsdk-common/release-v4.7.0 -c advice.detachedHead=false checkout --progress release-v4.7.0
+Finished processing btsdk-common
+Git#5>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/tools/btsdk-utils/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Git#3>HEAD is now at 839d847 Upload btsdk-include 4.9.3.9720 [3662]
+Git#3>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-include/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Finished processing btsdk-include
+Git#6>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/core-make/release-v1.9.1 -c advice.detachedHead=false checkout --progress release-v1.9.1
+Git#4>HEAD is now at 0943e94 Upload btsdk-tools 3.3.0.23146
+D	Linux64/CGS/cgs
+D	Linux64/ChipLoad/ChipLoad
+D	Linux64/DetectAndId/DetAndId
+D	Linux64/IntelHexToBin/AlterIntelHex
+D	Linux64/IntelHexToBin/AppendToIntelHex
+D	Linux64/IntelHexToBin/ConcatIntelHex
+D	Linux64/IntelHexToBin/HeadOrTail
+D	Linux64/IntelHexToBin/IntelHexMerge
+D	Linux64/IntelHexToBin/IntelHexToBin
+D	Linux64/IntelHexToBin/IntelHexToHCD
+D	Linux64/IntelHexToBin/ShiftIntelHex
+D	Linux64/MbtP/MbtP
+D	Linux64/hexgen/hexgen2
+D	Linux64/lzss/lzss
+D	OSX/CGS/cgs
+D	OSX/CGS/libboost_program_options.dylib
+D	OSX/CGS/libboost_system.dylib
+D	OSX/CGS/libcgs.so
+D	OSX/ChipLoad/ChipLoad
+D	OSX/DetectAndId/DetAndId
+D	OSX/IntelHexToBin/AlterIntelHex
+D	OSX/IntelHexToBin/AppendToIntelHex
+D	OSX/IntelHexToBin/ConcatIntelHex
+D	OSX/IntelHexToBin/HeadOrTail
+D	OSX/IntelHexToBin/IntelHexMerge
+D	OSX/IntelHexToBin/IntelHexToBin
+D	OSX/IntelHexToBin/IntelHexToHCD
+D	OSX/IntelHexToBin/ShiftIntelHex
+D	OSX/MbtP/MbtP
+D	OSX/hexgen/hexgen2
+D	OSX/lzss/lzss
+D	factory_config/README.txt
+D	factory_config/factory_config.py
+D	get_com_port/get_com_port.pl
+Git#4>
+Git#4>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-tools/release-v3.3.0 -c advice.detachedHead=false checkout --progress release-v3.3.0
+Finished processing btsdk-tools
+Git#7>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20820A1 clone --progress --origin cypress --no-checkout --filter=blob:none https://github.com/cypresssemiconductorco/20820A1 release-v4.8.0
+Git#5>HEAD is now at 16ffdf9 Upload btsdk-utils 4.9.3.9720 [3662]
+Git#5>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/tools/btsdk-utils/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Finished processing btsdk-utils
+Git#6>HEAD is now at 251ade9 Upload core-make 1.9.1.3159
+Git#6>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/core-make/release-v1.9.1 -c advice.detachedHead=false checkout --progress release-v1.9.1
+Finished processing core-make
+Git#7>Cloning into 'release-v4.8.0'...
+Git#1>remote: Enumerating objects: 17, done.        
+Git#1>remote: Counting objects:   5% (1/17)        
+Git#1>remote: Counting objects:  11% (2/17)        
+Git#1>remote: Counting objects:  17% (3/17)        
+Git#1>remote: Counting objects:  23% (4/17)        
+Git#1>remote: Counting objects:  29% (5/17)        
+Git#1>remote: Counting objects:  35% (6/17)        
+Git#1>remote: Counting objects:  41% (7/17)        
+Git#1>remote: Counting objects:  47% (8/17)        
+Git#1>remote: Counting objects:  52% (9/17)        
+Git#1>remote: Counting objects:  58% (10/17)        
+Git#1>remote: Counting objects:  64% (11/17)        
+Git#1>remote: Counting objects:  70% (12/17)        
+Git#1>remote: Counting objects:  76% (13/17)        
+Git#1>remote: Counting objects:  82% (14/17)        
+Git#1>remote: Counting objects:  88% (15/17)        
+Git#1>remote: Counting objects:  94% (16/17)        
+Git#1>remote: Counting objects: 100% (17/17)        
+Git#1>remote: Counting objects: 100% (17/17), done.        
+Git#1>remote: Compressing objects:   9% (1/11)        
+Git#1>remote: Compressing objects:  18% (2/11)        
+Git#1>remote: Compressing objects:  27% (3/11)        
+Git#1>remote: Compressing objects:  36% (4/11)        
+Git#1>remote: Compressing objects:  45% (5/11)        
+Git#1>remote: Compressing objects:  54% (6/11)        
+Git#1>remote: Compressing objects:  63% (7/11)        
+Git#1>remote: Compressing objects:  72% (8/11)        
+Git#1>remote: Compressing objects:  81% (9/11)        
+Git#1>remote: Compressing objects:  90% (10/11)        
+Git#1>remote: Compressing objects: 100% (11/11)        
+Git#1>remote: Compressing objects: 100% (11/11), done.        
+Git#1>remote: Total 17 (delta 2), reused 15 (delta 2), pack-reused 0 (from 0)        
+Git#1>Receiving objects:   5% (1/17)
+Git#1>Receiving objects:  11% (2/17)
+Git#1>Receiving objects:  17% (3/17)
+Git#1>Receiving objects:  23% (4/17)
+Git#1>Receiving objects:  29% (5/17)
+Git#1>Receiving objects:  35% (6/17)
+Git#1>Receiving objects:  41% (7/17)
+Git#1>Receiving objects:  47% (8/17)
+Git#1>Receiving objects:  52% (9/17)
+Git#1>Receiving objects:  58% (10/17)
+Git#1>Receiving objects:  64% (11/17)
+Git#1>Receiving objects:  70% (12/17)
+Git#1>Receiving objects:  76% (13/17)
+Git#1>Receiving objects:  82% (14/17)
+Git#1>Receiving objects:  88% (15/17)
+Git#1>Receiving objects:  94% (16/17)
+Git#1>Receiving objects: 100% (17/17)
+Git#1>Receiving objects: 100% (17/17), done.
+Git#1>Resolving deltas:   0% (0/2)
+Git#1>Resolving deltas:  50% (1/2)
+Git#1>Resolving deltas: 100% (2/2)
+Git#1>Resolving deltas: 100% (2/2), done.
+Git#1>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-243053-EVAL clone --progress --origin cypress --no-checkout --filter=blob:none https://github.com/cypresssemiconductorco/TARGET_CYBT-243053-EVAL release-v4.6.2
+Git#8>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-243053-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Git#7>remote: Enumerating objects: 625, done.        
+Git#7>remote: Counting objects:   0% (1/180)        
+Git#7>remote: Counting objects:   1% (2/180)        
+Git#7>remote: Counting objects:   2% (4/180)        
+Git#7>remote: Counting objects:   3% (6/180)        
+Git#7>remote: Counting objects:   4% (8/180)        
+Git#7>remote: Counting objects:   5% (9/180)        
+Git#7>remote: Counting objects:   6% (11/180)        
+Git#7>remote: Counting objects:   7% (13/180)        
+Git#7>remote: Counting objects:   8% (15/180)        
+Git#7>remote: Counting objects:   9% (17/180)        
+Git#7>remote: Counting objects:  10% (18/180)        
+Git#7>remote: Counting objects:  11% (20/180)        
+Git#7>remote: Counting objects:  12% (22/180)        
+Git#7>remote: Counting objects:  13% (24/180)        
+Git#7>remote: Counting objects:  14% (26/180)        
+Git#7>remote: Counting objects:  15% (27/180)        
+Git#7>remote: Counting objects:  16% (29/180)        
+Git#7>remote: Counting objects:  17% (31/180)        
+Git#7>remote: Counting objects:  18% (33/180)        
+Git#7>remote: Counting objects:  19% (35/180)        
+Git#7>remote: Counting objects:  20% (36/180)        
+Git#7>remote: Counting objects:  21% (38/180)        
+Git#7>remote: Counting objects:  22% (40/180)        
+Git#7>remote: Counting objects:  23% (42/180)        
+Git#7>remote: Counting objects:  24% (44/180)        
+Git#7>remote: Counting objects:  25% (45/180)        
+Git#7>remote: Counting objects:  26% (47/180)        
+Git#7>remote: Counting objects:  27% (49/180)        
+Git#7>remote: Counting objects:  28% (51/180)        
+Git#7>remote: Counting objects:  29% (53/180)        
+Git#7>remote: Counting objects:  30% (54/180)        
+Git#7>remote: Counting objects:  31% (56/180)        
+Git#7>remote: Counting objects:  32% (58/180)        
+Git#7>remote: Counting objects:  33% (60/180)        
+Git#7>remote: Counting objects:  34% (62/180)        
+Git#7>remote: Counting objects:  35% (63/180)        
+Git#7>remote: Counting objects:  36% (65/180)        
+Git#7>remote: Counting objects:  37% (67/180)        
+Git#7>remote: Counting objects:  38% (69/180)        
+Git#7>remote: Counting objects:  39% (71/180)        
+Git#7>remote: Counting objects:  40% (72/180)        
+Git#7>remote: Counting objects:  41% (74/180)        
+Git#7>remote: Counting objects:  42% (76/180)        
+Git#7>remote: Counting objects:  43% (78/180)        
+Git#7>remote: Counting objects:  44% (80/180)        
+Git#7>remote: Counting objects:  45% (81/180)        
+Git#7>remote: Counting objects:  46% (83/180)        
+Git#7>remote: Counting objects:  47% (85/180)        
+Git#7>remote: Counting objects:  48% (87/180)        
+Git#7>remote: Counting objects:  49% (89/180)        
+Git#7>remote: Counting objects:  50% (90/180)        
+Git#7>remote: Counting objects:  51% (92/180)        
+Git#7>remote: Counting objects:  52% (94/180)        
+Git#7>remote: Counting objects:  53% (96/180)        
+Git#7>remote: Counting objects:  54% (98/180)        
+Git#7>remote: Counting objects:  55% (99/180)        
+Git#7>remote: Counting objects:  56% (101/180)        
+Git#7>remote: Counting objects:  57% (103/180)        
+Git#7>remote: Counting objects:  58% (105/180)        
+Git#7>remote: Counting objects:  59% (107/180)        
+Git#7>remote: Counting objects:  60% (108/180)        
+Git#7>remote: Counting objects:  61% (110/180)        
+Git#7>remote: Counting objects:  62% (112/180)        
+Git#7>remote: Counting objects:  63% (114/180)        
+Git#7>remote: Counting objects:  64% (116/180)        
+Git#7>remote: Counting objects:  65% (117/180)        
+Git#7>remote: Counting objects:  66% (119/180)        
+Git#7>remote: Counting objects:  67% (121/180)        
+Git#7>remote: Counting objects:  68% (123/180)        
+Git#7>remote: Counting objects:  69% (125/180)        
+Git#7>remote: Counting objects:  70% (126/180)        
+Git#7>remote: Counting objects:  71% (128/180)        
+Git#7>remote: Counting objects:  72% (130/180)        
+Git#7>remote: Counting objects:  73% (132/180)        
+Git#7>remote: Counting objects:  74% (134/180)        
+Git#7>remote: Counting objects:  75% (135/180)        
+Git#7>remote: Counting objects:  76% (137/180)        
+Git#7>remote: Counting objects:  77% (139/180)        
+Git#7>remote: Counting objects:  78% (141/180)        
+Git#7>remote: Counting objects:  79% (143/180)        
+Git#7>remote: Counting objects:  80% (144/180)        
+Git#7>remote: Counting objects:  81% (146/180)        
+Git#7>remote: Counting objects:  82% (148/180)        
+Git#7>remote: Counting objects:  83% (150/180)        
+Git#7>remote: Counting objects:  84% (152/180)        
+Git#7>remote: Counting objects:  85% (153/180)        
+Git#7>remote: Counting objects:  86% (155/180)        
+Git#7>remote: Counting objects:  87% (157/180)        
+Git#7>remote: Counting objects:  88% (159/180)        
+Git#7>remote: Counting objects:  89% (161/180)        
+Git#7>remote: Counting objects:  90% (162/180)        
+Git#7>remote: Counting objects:  91% (164/180)        
+Git#7>remote: Counting objects:  92% (166/180)        
+Git#7>remote: Counting objects:  93% (168/180)        
+Git#7>remote: Counting objects:  94% (170/180)        
+Git#7>remote: Counting objects:  95% (171/180)        
+Git#7>remote: Counting objects:  96% (173/180)        
+Git#7>remote: Counting objects:  97% (175/180)        
+Git#7>remote: Counting objects:  98% (177/180)        
+Git#7>remote: Counting objects:  99% (179/180)        
+Git#7>remote: Counting objects: 100% (180/180)        
+Git#7>remote: Counting objects: 100% (180/180), done.        
+Git#7>remote: Compressing objects:   0% (1/129)        
+Git#7>remote: Compressing objects:   1% (2/129)        
+Git#7>remote: Compressing objects:   2% (3/129)        
+Git#7>remote: Compressing objects:   3% (4/129)        
+Git#7>remote: Compressing objects:   4% (6/129)        
+Git#7>remote: Compressing objects:   5% (7/129)        
+Git#7>remote: Compressing objects:   6% (8/129)        
+Git#7>remote: Compressing objects:   7% (10/129)        
+Git#7>remote: Compressing objects:   8% (11/129)        
+Git#7>remote: Compressing objects:   9% (12/129)        
+Git#7>remote: Compressing objects:  10% (13/129)        
+Git#7>remote: Compressing objects:  11% (15/129)        
+Git#7>remote: Compressing objects:  12% (16/129)        
+Git#7>remote: Compressing objects:  13% (17/129)        
+Git#7>remote: Compressing objects:  14% (19/129)        
+Git#7>remote: Compressing objects:  15% (20/129)        
+Git#7>remote: Compressing objects:  16% (21/129)        
+Git#7>remote: Compressing objects:  17% (22/129)        
+Git#7>remote: Compressing objects:  18% (24/129)        
+Git#7>remote: Compressing objects:  19% (25/129)        
+Git#7>remote: Compressing objects:  20% (26/129)        
+Git#7>remote: Compressing objects:  21% (28/129)        
+Git#7>remote: Compressing objects:  22% (29/129)        
+Git#7>remote: Compressing objects:  23% (30/129)        
+Git#7>remote: Compressing objects:  24% (31/129)        
+Git#7>remote: Compressing objects:  25% (33/129)        
+Git#7>remote: Compressing objects:  26% (34/129)        
+Git#7>remote: Compressing objects:  27% (35/129)        
+Git#7>remote: Compressing objects:  28% (37/129)        
+Git#7>remote: Compressing objects:  29% (38/129)        
+Git#7>remote: Compressing objects:  30% (39/129)        
+Git#7>remote: Compressing objects:  31% (40/129)        
+Git#7>remote: Compressing objects:  32% (42/129)        
+Git#7>remote: Compressing objects:  33% (43/129)        
+Git#7>remote: Compressing objects:  34% (44/129)        
+Git#7>remote: Compressing objects:  35% (46/129)        
+Git#7>remote: Compressing objects:  36% (47/129)        
+Git#7>remote: Compressing objects:  37% (48/129)        
+Git#7>remote: Compressing objects:  38% (50/129)        
+Git#7>remote: Compressing objects:  39% (51/129)        
+Git#7>remote: Compressing objects:  40% (52/129)        
+Git#7>remote: Compressing objects:  41% (53/129)        
+Git#7>remote: Compressing objects:  42% (55/129)        
+Git#7>remote: Compressing objects:  43% (56/129)        
+Git#7>remote: Compressing objects:  44% (57/129)        
+Git#7>remote: Compressing objects:  45% (59/129)        
+Git#7>remote: Compressing objects:  46% (60/129)        
+Git#7>remote: Compressing objects:  47% (61/129)        
+Git#7>remote: Compressing objects:  48% (62/129)        
+Git#7>remote: Compressing objects:  49% (64/129)        
+Git#7>remote: Compressing objects:  50% (65/129)        
+Git#7>remote: Compressing objects:  51% (66/129)        
+Git#7>remote: Compressing objects:  52% (68/129)        
+Git#7>remote: Compressing objects:  53% (69/129)        
+Git#7>remote: Compressing objects:  54% (70/129)        
+Git#7>remote: Compressing objects:  55% (71/129)        
+Git#7>remote: Compressing objects:  56% (73/129)        
+Git#7>remote: Compressing objects:  57% (74/129)        
+Git#7>remote: Compressing objects:  58% (75/129)        
+Git#7>remote: Compressing objects:  59% (77/129)        
+Git#7>remote: Compressing objects:  60% (78/129)        
+Git#7>remote: Compressing objects:  61% (79/129)        
+Git#7>remote: Compressing objects:  62% (80/129)        
+Git#7>remote: Compressing objects:  63% (82/129)        
+Git#7>remote: Compressing objects:  64% (83/129)        
+Git#7>remote: Compressing objects:  65% (84/129)        
+Git#7>remote: Compressing objects:  66% (86/129)        
+Git#7>remote: Compressing objects:  67% (87/129)        
+Git#7>remote: Compressing objects:  68% (88/129)        
+Git#7>remote: Compressing objects:  69% (90/129)        
+Git#7>remote: Compressing objects:  70% (91/129)        
+Git#7>remote: Compressing objects:  71% (92/129)        
+Git#7>remote: Compressing objects:  72% (93/129)        
+Git#7>remote: Compressing objects:  73% (95/129)        
+Git#7>remote: Compressing objects:  74% (96/129)        
+Git#7>remote: Compressing objects:  75% (97/129)        
+Git#7>remote: Compressing objects:  76% (99/129)        
+Git#7>remote: Compressing objects:  77% (100/129)        
+Git#7>remote: Compressing objects:  78% (101/129)        
+Git#7>remote: Compressing objects:  79% (102/129)        
+Git#7>remote: Compressing objects:  80% (104/129)        
+Git#7>remote: Compressing objects:  81% (105/129)        
+Git#7>remote: Compressing objects:  82% (106/129)        
+Git#7>remote: Compressing objects:  83% (108/129)        
+Git#7>remote: Compressing objects:  84% (109/129)        
+Git#7>remote: Compressing objects:  85% (110/129)        
+Git#7>remote: Compressing objects:  86% (111/129)        
+Git#7>remote: Compressing objects:  87% (113/129)        
+Git#7>remote: Compressing objects:  88% (114/129)        
+Git#7>remote: Compressing objects:  89% (115/129)        
+Git#7>remote: Compressing objects:  90% (117/129)        
+Git#7>remote: Compressing objects:  91% (118/129)        
+Git#7>remote: Compressing objects:  92% (119/129)        
+Git#7>remote: Compressing objects:  93% (120/129)        
+Git#7>remote: Compressing objects:  94% (122/129)        
+Git#7>remote: Compressing objects:  95% (123/129)        
+Git#7>remote: Compressing objects:  96% (124/129)        
+Git#7>remote: Compressing objects:  97% (126/129)        
+Git#7>remote: Compressing objects:  98% (127/129)        
+Git#7>remote: Compressing objects:  99% (128/129)        
+Git#7>remote: Compressing objects: 100% (129/129)        
+Git#7>remote: Compressing objects: 100% (129/129), done.        
+Git#7>Receiving objects:   0% (1/625)
+Git#7>Receiving objects:   1% (7/625)
+Git#7>Receiving objects:   2% (13/625)
+Git#7>Receiving objects:   3% (19/625)
+Git#7>Receiving objects:   4% (25/625)
+Git#7>Receiving objects:   5% (32/625)
+Git#7>Receiving objects:   6% (38/625)
+Git#7>Receiving objects:   7% (44/625)
+Git#7>Receiving objects:   8% (50/625)
+Git#7>Receiving objects:   9% (57/625)
+Git#7>Receiving objects:  10% (63/625)
+Git#7>Receiving objects:  11% (69/625)
+Git#7>Receiving objects:  12% (75/625)
+Git#7>Receiving objects:  13% (82/625)
+Git#7>Receiving objects:  14% (88/625)
+Git#7>Receiving objects:  15% (94/625)
+Git#7>Receiving objects:  16% (100/625)
+Git#7>Receiving objects:  17% (107/625)
+Git#7>Receiving objects:  18% (113/625)
+Git#7>Receiving objects:  19% (119/625)
+Git#7>Receiving objects:  20% (125/625)
+Git#7>Receiving objects:  21% (132/625)
+Git#7>Receiving objects:  22% (138/625)
+Git#7>Receiving objects:  23% (144/625)
+Git#7>Receiving objects:  24% (150/625)
+Git#7>Receiving objects:  25% (157/625)
+Git#7>Receiving objects:  26% (163/625)
+Git#7>Receiving objects:  27% (169/625)
+Git#7>Receiving objects:  28% (175/625)
+Git#7>Receiving objects:  29% (182/625)
+Git#7>Receiving objects:  30% (188/625)
+Git#7>Receiving objects:  31% (194/625)
+Git#7>Receiving objects:  32% (200/625)
+Git#7>Receiving objects:  33% (207/625)
+Git#7>Receiving objects:  34% (213/625)
+Git#7>Receiving objects:  35% (219/625)
+Git#7>Receiving objects:  36% (225/625)
+Git#7>Receiving objects:  37% (232/625)
+Git#7>Receiving objects:  38% (238/625)
+Git#7>Receiving objects:  39% (244/625)
+Git#7>Receiving objects:  40% (250/625)
+Git#7>Receiving objects:  41% (257/625)
+Git#7>Receiving objects:  42% (263/625)
+Git#7>Receiving objects:  43% (269/625)
+Git#7>Receiving objects:  44% (275/625)
+Git#7>Receiving objects:  45% (282/625)
+Git#7>Receiving objects:  46% (288/625)
+Git#7>Receiving objects:  47% (294/625)
+Git#7>Receiving objects:  48% (300/625)
+Git#7>Receiving objects:  49% (307/625)
+Git#7>Receiving objects:  50% (313/625)
+Git#7>Receiving objects:  51% (319/625)
+Git#7>Receiving objects:  52% (325/625)
+Git#7>Receiving objects:  53% (332/625)
+Git#7>Receiving objects:  54% (338/625)
+Git#7>Receiving objects:  55% (344/625)
+Git#7>Receiving objects:  56% (350/625)
+Git#7>Receiving objects:  57% (357/625)
+Git#7>Receiving objects:  58% (363/625)
+Git#7>Receiving objects:  59% (369/625)
+Git#7>Receiving objects:  60% (375/625)
+Git#7>Receiving objects:  61% (382/625)
+Git#7>Receiving objects:  62% (388/625)
+Git#7>Receiving objects:  63% (394/625)
+Git#7>Receiving objects:  64% (400/625)
+Git#7>Receiving objects:  65% (407/625)
+Git#7>Receiving objects:  66% (413/625)
+Git#7>Receiving objects:  67% (419/625)
+Git#7>Receiving objects:  68% (425/625)
+Git#7>Receiving objects:  69% (432/625)
+Git#7>Receiving objects:  70% (438/625)
+Git#7>Receiving objects:  71% (444/625)
+Git#7>Receiving objects:  72% (450/625)
+Git#7>Receiving objects:  73% (457/625)
+Git#7>Receiving objects:  74% (463/625)
+Git#7>Receiving objects:  75% (469/625)
+Git#7>Receiving objects:  76% (475/625)
+Git#7>Receiving objects:  77% (482/625)
+Git#7>remote: Total 625 (delta 29), reused 171 (delta 23), pack-reused 445 (from 1)        
+Git#7>Receiving objects:  78% (488/625)
+Git#7>Receiving objects:  79% (494/625)
+Git#7>Receiving objects:  80% (500/625)
+Git#7>Receiving objects:  81% (507/625)
+Git#7>Receiving objects:  82% (513/625)
+Git#7>Receiving objects:  83% (519/625)
+Git#7>Receiving objects:  84% (525/625)
+Git#7>Receiving objects:  85% (532/625)
+Git#7>Receiving objects:  86% (538/625)
+Git#7>Receiving objects:  87% (544/625)
+Git#7>Receiving objects:  88% (550/625)
+Git#7>Receiving objects:  89% (557/625)
+Git#7>Receiving objects:  90% (563/625)
+Git#7>Receiving objects:  91% (569/625)
+Git#7>Receiving objects:  92% (575/625)
+Git#7>Receiving objects:  93% (582/625)
+Git#7>Receiving objects:  94% (588/625)
+Git#7>Receiving objects:  95% (594/625)
+Git#7>Receiving objects:  96% (600/625)
+Git#7>Receiving objects:  97% (607/625)
+Git#7>Receiving objects:  98% (613/625)
+Git#7>Receiving objects:  99% (619/625)
+Git#7>Receiving objects: 100% (625/625)
+Git#7>Receiving objects: 100% (625/625), 109.88 KiB | 360.00 KiB/s, done.
+Git#7>Resolving deltas:   0% (0/111)
+Git#7>Resolving deltas:   1% (2/111)
+Git#7>Resolving deltas:   2% (3/111)
+Git#7>Resolving deltas:   3% (4/111)
+Git#7>Resolving deltas:   4% (5/111)
+Git#7>Resolving deltas:   5% (6/111)
+Git#7>Resolving deltas:   7% (8/111)
+Git#7>Resolving deltas:   8% (9/111)
+Git#7>Resolving deltas:   9% (11/111)
+Git#7>Resolving deltas:  10% (12/111)
+Git#7>Resolving deltas:  14% (16/111)
+Git#7>Resolving deltas:  15% (17/111)
+Git#7>Resolving deltas:  16% (18/111)
+Git#7>Resolving deltas:  17% (19/111)
+Git#7>Resolving deltas:  20% (23/111)
+Git#7>Resolving deltas:  21% (24/111)
+Git#7>Resolving deltas:  22% (25/111)
+Git#7>Resolving deltas:  27% (30/111)
+Git#7>Resolving deltas:  28% (32/111)
+Git#7>Resolving deltas:  29% (33/111)
+Git#7>Resolving deltas:  30% (34/111)
+Git#7>Resolving deltas:  33% (37/111)
+Git#7>Resolving deltas:  35% (39/111)
+Git#7>Resolving deltas:  36% (40/111)
+Git#7>Resolving deltas:  37% (42/111)
+Git#7>Resolving deltas:  38% (43/111)
+Git#7>Resolving deltas:  40% (45/111)
+Git#7>Resolving deltas:  43% (48/111)
+Git#7>Resolving deltas:  44% (49/111)
+Git#7>Resolving deltas:  45% (51/111)
+Git#7>Resolving deltas:  47% (53/111)
+Git#7>Resolving deltas:  48% (54/111)
+Git#7>Resolving deltas:  49% (55/111)
+Git#7>Resolving deltas:  50% (56/111)
+Git#7>Resolving deltas:  51% (57/111)
+Git#7>Resolving deltas:  52% (58/111)
+Git#7>Resolving deltas:  53% (59/111)
+Git#7>Resolving deltas:  54% (60/111)
+Git#7>Resolving deltas:  57% (64/111)
+Git#7>Resolving deltas:  58% (65/111)
+Git#7>Resolving deltas:  61% (68/111)
+Git#7>Resolving deltas:  62% (69/111)
+Git#7>Resolving deltas:  63% (70/111)
+Git#7>Resolving deltas:  65% (73/111)
+Git#7>Resolving deltas:  67% (75/111)
+Git#7>Resolving deltas:  68% (76/111)
+Git#7>Resolving deltas:  69% (77/111)
+Git#7>Resolving deltas:  70% (78/111)
+Git#7>Resolving deltas:  71% (79/111)
+Git#7>Resolving deltas:  72% (80/111)
+Git#7>Resolving deltas:  73% (82/111)
+Git#7>Resolving deltas:  74% (83/111)
+Git#7>Resolving deltas:  75% (84/111)
+Git#7>Resolving deltas:  79% (88/111)
+Git#7>Resolving deltas:  80% (89/111)
+Git#7>Resolving deltas:  81% (90/111)
+Git#7>Resolving deltas:  83% (93/111)
+Git#7>Resolving deltas:  84% (94/111)
+Git#7>Resolving deltas:  85% (95/111)
+Git#7>Resolving deltas:  86% (96/111)
+Git#7>Resolving deltas:  87% (97/111)
+Git#7>Resolving deltas:  90% (101/111)
+Git#7>Resolving deltas:  91% (102/111)
+Git#7>Resolving deltas:  92% (103/111)
+Git#7>Resolving deltas:  93% (104/111)
+Git#7>Resolving deltas:  94% (105/111)
+Git#7>Resolving deltas:  95% (106/111)
+Git#7>Resolving deltas:  97% (108/111)
+Git#7>Resolving deltas:  98% (109/111)
+Git#7>Resolving deltas:  99% (110/111)
+Git#7>Resolving deltas: 100% (111/111)
+Git#7>Resolving deltas: 100% (111/111), done.
+Git#7>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20820A1 clone --progress --origin cypress --no-checkout --filter=blob:none https://github.com/cypresssemiconductorco/20820A1 release-v4.8.0
+Git#9>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20820A1/release-v4.8.0 -c advice.detachedHead=false checkout --progress release-v4.8.0
+Git#8>Updating files:  28% (2/7)
+Git#8>Updating files:  42% (3/7)
+Git#8>Updating files:  57% (4/7)
+Git#8>Updating files:  71% (5/7)
+Git#8>Updating files:  85% (6/7)
+Git#8>Updating files: 100% (7/7)
+Git#8>Updating files: 100% (7/7), done.
+Git#8>HEAD is now at 692e37d Upload TARGET_CYBT-243053-EVAL 4.6.2.10810 [2256]
+Git#8>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-243053-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Finished processing TARGET_CYBT-243053-EVAL
+Git#9>Updating files:   0% (2/329)
+Git#9>Updating files:   1% (4/329)
+Git#9>Updating files:   2% (7/329)
+Git#9>Updating files:   3% (10/329)
+Git#9>Updating files:   4% (14/329)
+Git#9>Updating files:   5% (17/329)
+Git#9>Updating files:   6% (20/329)
+Git#9>Updating files:   7% (24/329)
+Git#9>Updating files:   8% (27/329)
+Git#9>Updating files:   9% (30/329)
+Git#9>Updating files:  10% (33/329)
+Git#9>Updating files:  11% (37/329)
+Git#9>Updating files:  12% (40/329)
+Git#9>Updating files:  13% (43/329)
+Git#9>Updating files:  14% (47/329)
+Git#9>Updating files:  15% (50/329)
+Git#9>Updating files:  16% (53/329)
+Git#9>Updating files:  17% (56/329)
+Git#9>Updating files:  18% (60/329)
+Git#9>Updating files:  19% (63/329)
+Git#9>Updating files:  20% (66/329)
+Git#9>Updating files:  21% (70/329)
+Git#9>Updating files:  22% (73/329)
+Git#9>Updating files:  23% (76/329)
+Git#9>Updating files:  24% (79/329)
+Git#9>Updating files:  25% (83/329)
+Git#9>Updating files:  26% (86/329)
+Git#9>Updating files:  27% (89/329)
+Git#9>Updating files:  28% (93/329)
+Git#9>Updating files:  29% (96/329)
+Git#9>Updating files:  30% (99/329)
+Git#9>Updating files:  31% (102/329)
+Git#9>Updating files:  31% (105/329)
+Git#9>Updating files:  32% (106/329)
+Git#9>Updating files:  33% (109/329)
+Git#9>Updating files:  34% (112/329)
+Git#9>Updating files:  35% (116/329)
+Git#9>Updating files:  36% (119/329)
+Git#9>Updating files:  37% (122/329)
+Git#9>Updating files:  38% (126/329)
+Git#9>Updating files:  39% (129/329)
+Git#9>Updating files:  40% (132/329)
+Git#9>Updating files:  41% (135/329)
+Git#9>Updating files:  42% (139/329)
+Git#9>Updating files:  43% (142/329)
+Git#9>Updating files:  44% (145/329)
+Git#9>Updating files:  45% (149/329)
+Git#9>Updating files:  46% (152/329)
+Git#9>Updating files:  47% (155/329)
+Git#9>Updating files:  48% (158/329)
+Git#9>Updating files:  49% (162/329)
+Git#9>Updating files:  50% (165/329)
+Git#9>Updating files:  51% (168/329)
+Git#9>Updating files:  52% (172/329)
+Git#9>Updating files:  53% (175/329)
+Git#9>Updating files:  54% (178/329)
+Git#9>Updating files:  55% (181/329)
+Git#9>Updating files:  56% (185/329)
+Git#9>Updating files:  57% (188/329)
+Git#9>Updating files:  58% (191/329)
+Git#9>Updating files:  59% (195/329)
+Git#9>Updating files:  60% (198/329)
+Git#9>Updating files:  61% (201/329)
+Git#9>Updating files:  62% (204/329)
+Git#9>Updating files:  63% (208/329)
+Git#9>Updating files:  64% (211/329)
+Git#9>Updating files:  65% (214/329)
+Git#9>Updating files:  66% (218/329)
+Git#9>Updating files:  67% (221/329)
+Git#9>Updating files:  68% (224/329)
+Git#9>Updating files:  69% (228/329)
+Git#9>Updating files:  70% (231/329)
+Git#9>Updating files:  71% (234/329)
+Git#9>Updating files:  72% (237/329)
+Git#9>Updating files:  73% (241/329)
+Git#9>Updating files:  74% (244/329)
+Git#9>Updating files:  75% (247/329)
+Git#9>Updating files:  76% (251/329)
+Git#9>Updating files:  77% (254/329)
+Git#9>Updating files:  78% (257/329)
+Git#9>Updating files:  79% (260/329)
+Git#9>Updating files:  80% (264/329)
+Git#9>Updating files:  81% (267/329)
+Git#9>Updating files:  82% (270/329)
+Git#9>Updating files:  83% (274/329)
+Git#9>Updating files:  84% (277/329)
+Git#9>Updating files:  85% (280/329)
+Git#9>Updating files:  86% (283/329)
+Git#9>Updating files:  87% (287/329)
+Git#9>Updating files:  88% (290/329)
+Git#9>Updating files:  89% (293/329)
+Git#9>Updating files:  90% (297/329)
+Git#9>Updating files:  91% (300/329)
+Git#9>Updating files:  92% (303/329)
+Git#9>Updating files:  93% (306/329)
+Git#9>Updating files:  94% (310/329)
+Git#9>Updating files:  95% (313/329)
+Git#9>Updating files:  96% (316/329)
+Git#9>Updating files:  97% (320/329)
+Git#9>Updating files:  98% (323/329)
+Git#9>Updating files:  99% (326/329)
+Git#9>Updating files: 100% (329/329)
+Git#9>Updating files: 100% (329/329), done.
+Git#9>HEAD is now at ec8dc86 Upload 20820A1 4.8.0.5022 [2750]
+Git#9>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20820A1/release-v4.8.0 -c advice.detachedHead=false checkout --progress release-v4.8.0
+Finished processing 20820A1
+Failed to commit changes to the project 'app'.
+ERROR:makefile:164: *** TARGET CYBT-243053-EVAL not supported for this code example.  Stop.
+
+
+1 error(s), 0 warning(s)
+ERROR:Failed to update application "ch06_ex01_peripheral"
+
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+
+Changelog for project "ch06_ex01_peripheral":
+CYBT-243053-EVAL version release-v4.6.2 added (CYBT-243053-EVAL)
+CYW20820A1 version release-v4.8.0 added
+20819A1 version release-v4.8.0 removed
+
+Click "Update" to commit the changes
+
+Summary:
+ERROR:Failed to update application "ch06_ex01_peripheral"
+Successfully refreshed dependencies.
+WARNING: Not done.Updating application "ch06_ex01_peripheral" ...
+Starting to commit changes to the filesystem and project 'app'.
+Writing mtb file for asset 'CYBT-243053-EVAL' to the folder 'C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral/deps'.
+Writing mtb file for asset 'CYW20820A1' to the folder 'C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral/libs'.
+Git#10>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-213043-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Git#11>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-243053-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Git#12>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/libraries/btsdk-common/release-v4.7.0 -c advice.detachedHead=false checkout --progress release-v4.7.0
+Git#13>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-include/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Git#10>HEAD is now at 2b52765 Upload TARGET_CYBT-213043-EVAL 4.6.2.10810 [2256]
+Git#10>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-213043-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Finished processing TARGET_CYBT-213043-EVAL
+Git#14>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-tools/release-v3.3.0 -c advice.detachedHead=false checkout --progress release-v3.3.0
+Git#11>HEAD is now at 692e37d Upload TARGET_CYBT-243053-EVAL 4.6.2.10810 [2256]
+Git#11>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-243053-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Finished processing TARGET_CYBT-243053-EVAL
+Git#15>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/tools/btsdk-utils/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Git#12>HEAD is now at a53dc6f Upload btsdk-common 4.7.0.23736 [2546]
+Git#13>HEAD is now at 839d847 Upload btsdk-include 4.9.3.9720 [3662]
+Git#12>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/libraries/btsdk-common/release-v4.7.0 -c advice.detachedHead=false checkout --progress release-v4.7.0
+Finished processing btsdk-common
+Git#16>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/core-make/release-v1.9.1 -c advice.detachedHead=false checkout --progress release-v1.9.1
+Git#13>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-include/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Finished processing btsdk-include
+Git#17>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20820A1/release-v4.8.0 -c advice.detachedHead=false checkout --progress release-v4.8.0
+Git#14>HEAD is now at 0943e94 Upload btsdk-tools 3.3.0.23146
+D	Linux64/CGS/cgs
+D	Linux64/ChipLoad/ChipLoad
+D	Linux64/DetectAndId/DetAndId
+D	Linux64/IntelHexToBin/AlterIntelHex
+D	Linux64/IntelHexToBin/AppendToIntelHex
+D	Linux64/IntelHexToBin/ConcatIntelHex
+D	Linux64/IntelHexToBin/HeadOrTail
+D	Linux64/IntelHexToBin/IntelHexMerge
+D	Linux64/IntelHexToBin/IntelHexToBin
+D	Linux64/IntelHexToBin/IntelHexToHCD
+D	Linux64/IntelHexToBin/ShiftIntelHex
+D	Linux64/MbtP/MbtP
+D	Linux64/hexgen/hexgen2
+D	Linux64/lzss/lzss
+D	OSX/CGS/cgs
+D	OSX/CGS/libboost_program_options.dylib
+D	OSX/CGS/libboost_system.dylib
+D	OSX/CGS/libcgs.so
+D	OSX/ChipLoad/ChipLoad
+D	OSX/DetectAndId/DetAndId
+D	OSX/IntelHexToBin/AlterIntelHex
+D	OSX/IntelHexToBin/AppendToIntelHex
+D	OSX/IntelHexToBin/ConcatIntelHex
+D	OSX/IntelHexToBin/HeadOrTail
+D	OSX/IntelHexToBin/IntelHexMerge
+D	OSX/IntelHexToBin/IntelHexToBin
+D	OSX/IntelHexToBin/IntelHexToHCD
+D	OSX/IntelHexToBin/ShiftIntelHex
+D	OSX/MbtP/MbtP
+D	OSX/hexgen/hexgen2
+D	OSX/lzss/lzss
+D	factory_config/README.txt
+D	factory_config/factory_config.py
+D	get_com_port/get_com_port.pl
+Git#14>
+Git#14>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-tools/release-v3.3.0 -c advice.detachedHead=false checkout --progress release-v3.3.0
+Finished processing btsdk-tools
+Git#15>HEAD is now at 16ffdf9 Upload btsdk-utils 4.9.3.9720 [3662]
+Git#15>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/tools/btsdk-utils/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Finished processing btsdk-utils
+Git#16>HEAD is now at 251ade9 Upload core-make 1.9.1.3159
+Git#16>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/core-make/release-v1.9.1 -c advice.detachedHead=false checkout --progress release-v1.9.1
+Finished processing core-make
+Git#17>HEAD is now at ec8dc86 Upload 20820A1 4.8.0.5022 [2750]
+Git#17>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20820A1/release-v4.8.0 -c advice.detachedHead=false checkout --progress release-v4.8.0
+Finished processing 20820A1
+Failed to commit changes to the project 'app'.
+ERROR:makefile:164: *** TARGET CYBT-243053-EVAL not supported for this code example.  Stop.
+
+
+1 error(s), 0 warning(s)
+ERROR:Failed to update application "ch06_ex01_peripheral"
+
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+
+Summary:
+ERROR:Failed to update application "ch06_ex01_peripheral"
+Successfully refreshed dependencies.
+WARNING: Not done.
+Requested to change the active target to 'CYBT-213043-EVAL'.
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+
+Changelog for project "ch06_ex01_peripheral":
+Active BSP changed to CYBT-213043-EVAL
+CYBT-243053-EVAL version release-v4.6.2 added (CYBT-243053-EVAL)
+
+Click "Update" to commit the changesUpdating application "ch06_ex01_peripheral" ...
+Starting to commit changes to the filesystem and project 'app'.
+Writing mtb file for asset 'CYBT-243053-EVAL' to the folder 'C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral/deps'.
+Git#18>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-213043-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Git#19>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-243053-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Git#20>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20819A1/release-v4.8.0 -c advice.detachedHead=false checkout --progress release-v4.8.0
+Git#21>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/libraries/btsdk-common/release-v4.7.0 -c advice.detachedHead=false checkout --progress release-v4.7.0
+Git#18>HEAD is now at 2b52765 Upload TARGET_CYBT-213043-EVAL 4.6.2.10810 [2256]
+Git#18>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-213043-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Finished processing TARGET_CYBT-213043-EVAL
+Git#22>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-include/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Git#19>HEAD is now at 692e37d Upload TARGET_CYBT-243053-EVAL 4.6.2.10810 [2256]
+Git#21>HEAD is now at a53dc6f Upload btsdk-common 4.7.0.23736 [2546]
+Git#19>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-243053-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Finished processing TARGET_CYBT-243053-EVAL
+Git#23>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-tools/release-v3.3.0 -c advice.detachedHead=false checkout --progress release-v3.3.0
+Git#21>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/libraries/btsdk-common/release-v4.7.0 -c advice.detachedHead=false checkout --progress release-v4.7.0
+Finished processing btsdk-common
+Git#24>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/tools/btsdk-utils/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Git#22>HEAD is now at 839d847 Upload btsdk-include 4.9.3.9720 [3662]
+Git#22>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-include/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Finished processing btsdk-include
+Git#25>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/core-make/release-v1.9.1 -c advice.detachedHead=false checkout --progress release-v1.9.1
+Git#20>HEAD is now at d52b57c Upload 20819A1 4.8.0.5022 [2750]
+Git#20>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20819A1/release-v4.8.0 -c advice.detachedHead=false checkout --progress release-v4.8.0
+Finished processing 20819A1
+Git#23>HEAD is now at 0943e94 Upload btsdk-tools 3.3.0.23146
+D	Linux64/CGS/cgs
+D	Linux64/ChipLoad/ChipLoad
+D	Linux64/DetectAndId/DetAndId
+D	Linux64/IntelHexToBin/AlterIntelHex
+D	Linux64/IntelHexToBin/AppendToIntelHex
+D	Linux64/IntelHexToBin/ConcatIntelHex
+D	Linux64/IntelHexToBin/HeadOrTail
+D	Linux64/IntelHexToBin/IntelHexMerge
+D	Linux64/IntelHexToBin/IntelHexToBin
+D	Linux64/IntelHexToBin/IntelHexToHCD
+D	Linux64/IntelHexToBin/ShiftIntelHex
+D	Linux64/MbtP/MbtP
+D	Linux64/hexgen/hexgen2
+D	Linux64/lzss/lzss
+D	OSX/CGS/cgs
+D	OSX/CGS/libboost_program_options.dylib
+D	OSX/CGS/libboost_system.dylib
+D	OSX/CGS/libcgs.so
+D	OSX/ChipLoad/ChipLoad
+D	OSX/DetectAndId/DetAndId
+D	OSX/IntelHexToBin/AlterIntelHex
+D	OSX/IntelHexToBin/AppendToIntelHex
+D	OSX/IntelHexToBin/ConcatIntelHex
+D	OSX/IntelHexToBin/HeadOrTail
+D	OSX/IntelHexToBin/IntelHexMerge
+D	OSX/IntelHexToBin/IntelHexToBin
+D	OSX/IntelHexToBin/IntelHexToHCD
+D	OSX/IntelHexToBin/ShiftIntelHex
+D	OSX/MbtP/MbtP
+D	OSX/hexgen/hexgen2
+D	OSX/lzss/lzss
+D	factory_config/README.txt
+D	factory_config/factory_config.py
+D	get_com_port/get_com_port.pl
+Git#23>
+Git#23>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-tools/release-v3.3.0 -c advice.detachedHead=false checkout --progress release-v3.3.0
+Finished processing btsdk-tools
+Git#24>HEAD is now at 16ffdf9 Upload btsdk-utils 4.9.3.9720 [3662]
+Git#24>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/tools/btsdk-utils/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Finished processing btsdk-utils
+Git#25>HEAD is now at 251ade9 Upload core-make 1.9.1.3159
+Git#25>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/core-make/release-v1.9.1 -c advice.detachedHead=false checkout --progress release-v1.9.1
+Finished processing core-make
+Successfully committed changes to the project 'app'.
+0 error(s), 0 warning(s)
+Successfully updated application "ch06_ex01_peripheral"
+Updating Launch Configurations ...
+Calling "make eclipse" ...
+command 'C:/Users/andriansyah/ModusToolbox/tools_3.9/modus-shell/bin/bash --norc --noprofile -c make eclipse'
+  directory 'C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral'
+  child process exited with error code 2
+cat: /platforms/208XX_MESH_OCF.btp: No such file or directory
+../mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-213043-EVAL/release-v4.6.2/CYBT-213043-EVAL.mk:144: *** Failed to parse BTP variables from file: /platforms/208XX_MESH_OCF.btp.  Stop.
+ERROR:"make eclipse" failed
+
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+
+Summary:
+Successfully updated application "ch06_ex01_peripheral"
+Successfully refreshed dependencies.
+Done.
+Requested to add the BSP asset 'CYW920819M2EVB-01'.
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+Requested to change the active target to 'CYW920819M2EVB-01'.
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+
+Changelog for project "ch06_ex01_peripheral":
+Active BSP changed to CYW920819M2EVB-01
+CYW920819M2EVB-01 version release-v4.6.2 added (CYW920819M2EVB-01)
+CYW20819A1 version release-v4.8.0 added
+20820A1 version release-v4.8.0 removed
+
+Click "Update" to commit the changesUpdating application "ch06_ex01_peripheral" ...
+Starting to commit changes to the filesystem and project 'app'.
+Removed the file 'C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral/libs/20820A1.mtb'.
+Writing mtb file for asset 'CYW920819M2EVB-01' to the folder 'C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral/deps'.
+Writing mtb file for asset 'CYW20819A1' to the folder 'C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral/libs'.
+Git#26>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-213043-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Git#27>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-243053-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Git#28>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYW920819M2EVB-01/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Git#29>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/libraries/btsdk-common/release-v4.7.0 -c advice.detachedHead=false checkout --progress release-v4.7.0
+Git#26>HEAD is now at 2b52765 Upload TARGET_CYBT-213043-EVAL 4.6.2.10810 [2256]
+Git#26>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-213043-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Finished processing TARGET_CYBT-213043-EVAL
+Git#30>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-include/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Git#29>HEAD is now at a53dc6f Upload btsdk-common 4.7.0.23736 [2546]
+Git#29>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/libraries/btsdk-common/release-v4.7.0 -c advice.detachedHead=false checkout --progress release-v4.7.0
+Finished processing btsdk-common
+Git#31>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-tools/release-v3.3.0 -c advice.detachedHead=false checkout --progress release-v3.3.0
+Git#28>HEAD is now at 0119705 Upload TARGET_CYW920819M2EVB-01 4.6.2.10810 [2256]
+M	COMPONENT_bsp_design_modus/design.modus
+Git#28>
+Git#28>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYW920819M2EVB-01/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Finished processing TARGET_CYW920819M2EVB-01
+Git#32>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/tools/btsdk-utils/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Git#27>HEAD is now at 692e37d Upload TARGET_CYBT-243053-EVAL 4.6.2.10810 [2256]
+Git#27>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-243053-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Finished processing TARGET_CYBT-243053-EVAL
+Git#33>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/core-make/release-v1.9.1 -c advice.detachedHead=false checkout --progress release-v1.9.1
+Git#30>HEAD is now at 839d847 Upload btsdk-include 4.9.3.9720 [3662]
+Git#30>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-include/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Finished processing btsdk-include
+Git#34>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20819A1/release-v4.8.0 -c advice.detachedHead=false checkout --progress release-v4.8.0
+Git#31>HEAD is now at 0943e94 Upload btsdk-tools 3.3.0.23146
+D	Linux64/CGS/cgs
+D	Linux64/ChipLoad/ChipLoad
+D	Linux64/DetectAndId/DetAndId
+D	Linux64/IntelHexToBin/AlterIntelHex
+D	Linux64/IntelHexToBin/AppendToIntelHex
+D	Linux64/IntelHexToBin/ConcatIntelHex
+D	Linux64/IntelHexToBin/HeadOrTail
+D	Linux64/IntelHexToBin/IntelHexMerge
+D	Linux64/IntelHexToBin/IntelHexToBin
+D	Linux64/IntelHexToBin/IntelHexToHCD
+D	Linux64/IntelHexToBin/ShiftIntelHex
+D	Linux64/MbtP/MbtP
+D	Linux64/hexgen/hexgen2
+D	Linux64/lzss/lzss
+D	OSX/CGS/cgs
+D	OSX/CGS/libboost_program_options.dylib
+D	OSX/CGS/libboost_system.dylib
+D	OSX/CGS/libcgs.so
+D	OSX/ChipLoad/ChipLoad
+D	OSX/DetectAndId/DetAndId
+D	OSX/IntelHexToBin/AlterIntelHex
+D	OSX/IntelHexToBin/AppendToIntelHex
+D	OSX/IntelHexToBin/ConcatIntelHex
+D	OSX/IntelHexToBin/HeadOrTail
+D	OSX/IntelHexToBin/IntelHexMerge
+D	OSX/IntelHexToBin/IntelHexToBin
+D	OSX/IntelHexToBin/IntelHexToHCD
+D	OSX/IntelHexToBin/ShiftIntelHex
+D	OSX/MbtP/MbtP
+D	OSX/hexgen/hexgen2
+D	OSX/lzss/lzss
+D	factory_config/README.txt
+D	factory_config/factory_config.py
+D	get_com_port/get_com_port.pl
+Git#31>
+Git#31>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-tools/release-v3.3.0 -c advice.detachedHead=false checkout --progress release-v3.3.0
+Finished processing btsdk-tools
+Git#32>HEAD is now at 16ffdf9 Upload btsdk-utils 4.9.3.9720 [3662]
+Git#32>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/tools/btsdk-utils/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Finished processing btsdk-utils
+Git#33>HEAD is now at 251ade9 Upload core-make 1.9.1.3159
+Git#33>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/core-make/release-v1.9.1 -c advice.detachedHead=false checkout --progress release-v1.9.1
+Finished processing core-make
+Git#34>HEAD is now at d52b57c Upload 20819A1 4.8.0.5022 [2750]
+Git#34>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20819A1/release-v4.8.0 -c advice.detachedHead=false checkout --progress release-v4.8.0
+Finished processing 20819A1
+Failed to commit changes to the project 'app'.
+ERROR:makefile:164: *** TARGET CYW920819M2EVB-01 not supported for this code example.  Stop.
+
+
+1 error(s), 0 warning(s)
+ERROR:Failed to update application "ch06_ex01_peripheral"
+
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+
+Summary:
+ERROR:Failed to update application "ch06_ex01_peripheral"
+Successfully refreshed dependencies.
+WARNING: Not done.
+Requested to change the active target to 'CYBT-213043-EVAL'.
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+Requested to remove the asset 'TARGET_CYBT-243053-EVAL'.
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+Requested to remove the asset 'CYW920819M2EVB-01'.
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+
+Changelog for project "ch06_ex01_peripheral":
+Active BSP changed to CYBT-213043-EVAL
+CYW20819A1 version release-v4.8.0 added
+20820A1 version release-v4.8.0 removed
+TARGET_CYBT-243053-EVAL version release-v4.6.2 removed
+
+Click "Update" to commit the changesUpdating application "ch06_ex01_peripheral" ...
+Starting to commit changes to the filesystem and project 'app'.
+Removed the file 'C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral/deps/TARGET_CYBT-243053-EVAL.mtb'.
+Writing mtb file for asset 'CYW20819A1' to the folder 'C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral/libs'.
+Git#35>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-213043-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Git#36>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/libraries/btsdk-common/release-v4.7.0 -c advice.detachedHead=false checkout --progress release-v4.7.0
+Git#37>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-include/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Git#38>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-tools/release-v3.3.0 -c advice.detachedHead=false checkout --progress release-v3.3.0
+Git#35>HEAD is now at 2b52765 Upload TARGET_CYBT-213043-EVAL 4.6.2.10810 [2256]
+Git#35>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-213043-EVAL/release-v4.6.2 -c advice.detachedHead=false checkout --progress release-v4.6.2
+Finished processing TARGET_CYBT-213043-EVAL
+Git#39>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/tools/btsdk-utils/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Git#36>HEAD is now at a53dc6f Upload btsdk-common 4.7.0.23736 [2546]
+Git#37>HEAD is now at 839d847 Upload btsdk-include 4.9.3.9720 [3662]
+Git#38>HEAD is now at 0943e94 Upload btsdk-tools 3.3.0.23146
+D	Linux64/CGS/cgs
+D	Linux64/ChipLoad/ChipLoad
+D	Linux64/DetectAndId/DetAndId
+D	Linux64/IntelHexToBin/AlterIntelHex
+D	Linux64/IntelHexToBin/AppendToIntelHex
+D	Linux64/IntelHexToBin/ConcatIntelHex
+D	Linux64/IntelHexToBin/HeadOrTail
+D	Linux64/IntelHexToBin/IntelHexMerge
+D	Linux64/IntelHexToBin/IntelHexToBin
+D	Linux64/IntelHexToBin/IntelHexToHCD
+D	Linux64/IntelHexToBin/ShiftIntelHex
+D	Linux64/MbtP/MbtP
+D	Linux64/hexgen/hexgen2
+D	Linux64/lzss/lzss
+D	OSX/CGS/cgs
+D	OSX/CGS/libboost_program_options.dylib
+D	OSX/CGS/libboost_system.dylib
+D	OSX/CGS/libcgs.so
+D	OSX/ChipLoad/ChipLoad
+D	OSX/DetectAndId/DetAndId
+D	OSX/IntelHexToBin/AlterIntelHex
+D	OSX/IntelHexToBin/AppendToIntelHex
+D	OSX/IntelHexToBin/ConcatIntelHex
+D	OSX/IntelHexToBin/HeadOrTail
+D	OSX/IntelHexToBin/IntelHexMerge
+D	OSX/IntelHexToBin/IntelHexToBin
+D	OSX/IntelHexToBin/IntelHexToHCD
+D	OSX/IntelHexToBin/ShiftIntelHex
+D	OSX/MbtP/MbtP
+D	OSX/hexgen/hexgen2
+D	OSX/lzss/lzss
+D	factory_config/README.txt
+D	factory_config/factory_config.py
+D	get_com_port/get_com_port.pl
+Git#38>
+Git#36>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/libraries/btsdk-common/release-v4.7.0 -c advice.detachedHead=false checkout --progress release-v4.7.0
+Finished processing btsdk-common
+Git#40>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/core-make/release-v1.9.1 -c advice.detachedHead=false checkout --progress release-v1.9.1
+Git#37>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-include/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Finished processing btsdk-include
+Git#41>Starting: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20819A1/release-v4.8.0 -c advice.detachedHead=false checkout --progress release-v4.8.0
+Git#38>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/btsdk-tools/release-v3.3.0 -c advice.detachedHead=false checkout --progress release-v3.3.0
+Finished processing btsdk-tools
+Git#39>HEAD is now at 16ffdf9 Upload btsdk-utils 4.9.3.9720 [3662]
+Git#39>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/tools/btsdk-utils/release-v4.9.3 -c advice.detachedHead=false checkout --progress release-v4.9.3
+Finished processing btsdk-utils
+Git#40>HEAD is now at 251ade9 Upload core-make 1.9.1.3159
+Git#40>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/core-make/release-v1.9.1 -c advice.detachedHead=false checkout --progress release-v1.9.1
+Finished processing core-make
+Git#41>HEAD is now at d52b57c Upload 20819A1 4.8.0.5022 [2750]
+Git#41>Success: git -C C:/Users/andriansyah/Documents/Lev3/Type2/mtb_shared/wiced_btsdk/dev-kit/baselib/20819A1/release-v4.8.0 -c advice.detachedHead=false checkout --progress release-v4.8.0
+Finished processing 20819A1
+Successfully committed changes to the project 'app'.
+0 error(s), 0 warning(s)
+Successfully updated application "ch06_ex01_peripheral"
+Updating Launch Configurations ...
+Calling "make eclipse" ...
+Searching installed tools in progress...
+Searching installed tools complete
+Searching installed tools in progress...
+Searching installed tools complete
+CYBT-213043-EVAL.mk: ../mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-213043-EVAL/release-v4.6.2/CYBT-213043-EVAL.mk
+INFO: The build support (base-library such as psoc6make) is referencing a deprecated tools variable. Tools update/patch feature will not work with this version. Update it to a newer version to use this feature.
+C:/Users/andriansyah/Documents/Lev3/Type2/ch06_ex01_peripheral/build/CYBT-213043-EVAL/Debug/app.ld already present, use clean if it needs updating
+Prebuild operations complete
+Commencing build operations...
+CYBT-213043-EVAL.mk: ../mtb_shared/wiced_btsdk/dev-kit/bsp/TARGET_CYBT-213043-EVAL/release-v4.6.2/CYBT-213043-EVAL.mk
+Initializing build: app Debug CYBT-213043-EVAL GCC_ARM
+Auto-discovery in progress...
+-> Found 10 .c file(s)
+-> Found 0 .S file(s)
+-> Found 0 .s file(s)
+-> Found 0 .cpp file(s)
+-> Found 0 .o file(s)
+-> Found 32 .a file(s)
+-> Found 145 .h file(s)
+-> Found 0 .hpp file(s)
+-> Found 0 resource file(s)
+Applying filters...
+Auto-discovery complete
+Constructing build rules...
+Build rules construction complete
+INFO: Eclipse project files ".cproject" and ".project" already exist. Skipping project generation...
+INFO: The build support (base-library such as psoc6make) is referencing a deprecated tools variable. Tools update/patch feature will not work with this version. Update it to a newer version to use this feature.
+==============================================================================
+= Generating IDE files =
+==============================================================================
+Generated Eclipse launch config files:  "ch06_ex01_peripheral Attach_JLink.launch" "ch06_ex01_peripheral Attach_KitProg3_MiniProg4.launch" "ch06_ex01_peripheral Program.launch"
+============================================================================== 
+= INFO message(s) = 
+============================================================================== 
+ INFO: Eclipse project files ".cproject" and ".project" already exist. Skipping project generation... 
+ 
+"make eclipse" succeeded
+
+Starting to refresh dependencies for project 'app'.
+Refreshed all dependencies for project 'app'.
+
+Summary:
+Successfully updated application "ch06_ex01_peripheral"
+Successfully refreshed dependencies.
+Done.
