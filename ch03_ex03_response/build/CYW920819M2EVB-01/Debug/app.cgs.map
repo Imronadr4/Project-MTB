@@ -1,0 +1,1149 @@
+   NAME                                                                   ADDRESS                         VALUE                              BYTESIZE         BYTES STORED
+Local Name/self.ID                                                       0x00501400  
+Local Name/self.LENGTH                                                   0x00501402  
+Name                                                                     0x00501406  
+Config Data Version/self.ID                                              0x0050140F  
+Config Data Version/self.LENGTH                                          0x00501411  
+Config data version                                                      0x00501415  
+Data/self.ID                                                             0x00501417  
+Data/self.LENGTH                                                         0x00501419  
+Address                                                                  0x0050141D  
+Data                                                                     0x00501421  
+Function Call/self.ID                                                    0x00501465  
+Function Call/self.LENGTH                                                0x00501467  
+Address                                                                  0x0050146B  
+Skip Block/self.ID                                                       0x0050146F  
+Skip Block/self.LENGTH                                                   0x00501471  
+Data                                                                     0x00501475  
+Init BB Register Bit Fields/self.ID                                      0x005094D3  
+Init BB Register Bit Fields/self.LENGTH                                  0x005094D5  
+Register address[0]                                                      0x005094D9  
+Bit field mask[0]                                                        0x005094DD  
+Value[0]                                                                 0x005094E1  
+Register address[1]                                                      0x005094E5  
+Bit field mask[1]                                                        0x005094E9  
+Value[1]                                                                 0x005094ED  
+Register address[2]                                                      0x005094F1  
+Bit field mask[2]                                                        0x005094F5  
+Value[2]                                                                 0x005094F9  
+Register address[3]                                                      0x005094FD  
+Bit field mask[3]                                                        0x00509501  
+Value[3]                                                                 0x00509505  
+Register address[4]                                                      0x00509509  
+Bit field mask[4]                                                        0x0050950D  
+Value[4]                                                                 0x00509511  
+Register address[5]                                                      0x00509515  
+Bit field mask[5]                                                        0x00509519  
+Value[5]                                                                 0x0050951D  
+Register address[6]                                                      0x00509521  
+Bit field mask[6]                                                        0x00509525  
+Value[6]                                                                 0x00509529  
+Register address[7]                                                      0x0050952D  
+Bit field mask[7]                                                        0x00509531  
+Value[7]                                                                 0x00509535  
+Register address[8]                                                      0x00509539  
+Bit field mask[8]                                                        0x0050953D  
+Value[8]                                                                 0x00509541  
+Register address[9]                                                      0x00509545  
+Bit field mask[9]                                                        0x00509549  
+Value[9]                                                                 0x0050954D  
+Register address[10]                                                     0x00509551  
+Bit field mask[10]                                                       0x00509555  
+Value[10]                                                                0x00509559  
+Register address[11]                                                     0x0050955D  
+Bit field mask[11]                                                       0x00509561  
+Value[11]                                                                0x00509565  
+Register address[12]                                                     0x00509569  
+Bit field mask[12]                                                       0x0050956D  
+Value[12]                                                                0x00509571  
+Register address[13]                                                     0x00509575  
+Bit field mask[13]                                                       0x00509579  
+Value[13]                                                                0x0050957D  
+Register address[14]                                                     0x00509581  
+Bit field mask[14]                                                       0x00509585  
+Value[14]                                                                0x00509589  
+Register address[15]                                                     0x0050958D  
+Bit field mask[15]                                                       0x00509591  
+Value[15]                                                                0x00509595  
+Register address[16]                                                     0x00509599  
+Bit field mask[16]                                                       0x0050959D  
+Value[16]                                                                0x005095A1  
+Register address[17]                                                     0x005095A5  
+Bit field mask[17]                                                       0x005095A9  
+Value[17]                                                                0x005095AD  
+Register address[18]                                                     0x005095B1  
+Bit field mask[18]                                                       0x005095B5  
+Value[18]                                                                0x005095B9  
+Register address[19]                                                     0x005095BD  
+Bit field mask[19]                                                       0x005095C1  
+Value[19]                                                                0x005095C5  
+Register address[20]                                                     0x005095C9  
+Bit field mask[20]                                                       0x005095CD  
+Value[20]                                                                0x005095D1  
+Register address[21]                                                     0x005095D5  
+Bit field mask[21]                                                       0x005095D9  
+Value[21]                                                                0x005095DD  
+Register address[22]                                                     0x005095E1  
+Bit field mask[22]                                                       0x005095E5  
+Value[22]                                                                0x005095E9  
+Register address[23]                                                     0x005095ED  
+Bit field mask[23]                                                       0x005095F1  
+Value[23]                                                                0x005095F5  
+Register address[24]                                                     0x005095F9  
+Bit field mask[24]                                                       0x005095FD  
+Value[24]                                                                0x00509601  
+Register address[25]                                                     0x00509605  
+Bit field mask[25]                                                       0x00509609  
+Value[25]                                                                0x0050960D  
+PMU Config Flags/self.ID                                                 0x00509611  
+PMU Config Flags/self.LENGTH                                             0x00509613  
+PMU config flags                                                         0x00509617  
+TCA Table/self.ID                                                        0x0050961B  
+TCA Table/self.LENGTH                                                    0x0050961D  
+FAB ID                                                                   0x00509621  
+Num TSteps                                                               0x00509622  
+Tmin[0]                                                                  0x00509623  
+Tmin[1]                                                                  0x00509624  
+Tmin[2]                                                                  0x00509625  
+Tmin[3]                                                                  0x00509626  
+Tmin[4]                                                                  0x00509627  
+Tmin[5]                                                                  0x00509628  
+Num TssiTargets                                                          0x00509629  
+TssiTarget[0][0]                                                         0x0050962A  
+TssiTarget[0][1]                                                         0x0050962C  
+TssiTarget[0][2]                                                         0x0050962E  
+TssiTarget[0][3]                                                         0x00509630  
+TssiTarget[0][4]                                                         0x00509632  
+TssiTarget[1][0]                                                         0x00509634  
+TssiTarget[1][1]                                                         0x00509636  
+TssiTarget[1][2]                                                         0x00509638  
+TssiTarget[1][3]                                                         0x0050963A  
+TssiTarget[1][4]                                                         0x0050963C  
+TssiTarget[2][0]                                                         0x0050963E  
+TssiTarget[2][1]                                                         0x00509640  
+TssiTarget[2][2]                                                         0x00509642  
+TssiTarget[2][3]                                                         0x00509644  
+TssiTarget[2][4]                                                         0x00509646  
+TssiTarget[3][0]                                                         0x00509648  
+TssiTarget[3][1]                                                         0x0050964A  
+TssiTarget[3][2]                                                         0x0050964C  
+TssiTarget[3][3]                                                         0x0050964E  
+TssiTarget[3][4]                                                         0x00509650  
+TssiTarget[4][0]                                                         0x00509652  
+TssiTarget[4][1]                                                         0x00509654  
+TssiTarget[4][2]                                                         0x00509656  
+TssiTarget[4][3]                                                         0x00509658  
+TssiTarget[4][4]                                                         0x0050965A  
+TssiTarget[5][0]                                                         0x0050965C  
+TssiTarget[5][1]                                                         0x0050965E  
+TssiTarget[5][2]                                                         0x00509660  
+TssiTarget[5][3]                                                         0x00509662  
+TssiTarget[5][4]                                                         0x00509664  
+TssiRangeLow[0]                                                          0x00509666  
+TssiRangeHigh[0]                                                         0x00509667  
+TssiRangeLow[1]                                                          0x00509668  
+TssiRangeHigh[1]                                                         0x00509669  
+TssiRangeLow[2]                                                          0x0050966A  
+TssiRangeHigh[2]                                                         0x0050966B  
+TssiRangeLow[3]                                                          0x0050966C  
+TssiRangeHigh[3]                                                         0x0050966D  
+TssiRangeLow[4]                                                          0x0050966E  
+TssiRangeHigh[4]                                                         0x0050966F  
+TssiRangeLow[5]                                                          0x00509670  
+TssiRangeHigh[5]                                                         0x00509671  
+TssiTargetEDR[0][0]                                                      0x00509672  
+TssiTargetEDR[0][1]                                                      0x00509674  
+TssiTargetEDR[0][2]                                                      0x00509676  
+TssiTargetEDR[0][3]                                                      0x00509678  
+TssiTargetEDR[0][4]                                                      0x0050967A  
+TssiTargetEDR[1][0]                                                      0x0050967C  
+TssiTargetEDR[1][1]                                                      0x0050967E  
+TssiTargetEDR[1][2]                                                      0x00509680  
+TssiTargetEDR[1][3]                                                      0x00509682  
+TssiTargetEDR[1][4]                                                      0x00509684  
+TssiTargetEDR[2][0]                                                      0x00509686  
+TssiTargetEDR[2][1]                                                      0x00509688  
+TssiTargetEDR[2][2]                                                      0x0050968A  
+TssiTargetEDR[2][3]                                                      0x0050968C  
+TssiTargetEDR[2][4]                                                      0x0050968E  
+TssiTargetEDR[3][0]                                                      0x00509690  
+TssiTargetEDR[3][1]                                                      0x00509692  
+TssiTargetEDR[3][2]                                                      0x00509694  
+TssiTargetEDR[3][3]                                                      0x00509696  
+TssiTargetEDR[3][4]                                                      0x00509698  
+TssiTargetEDR[4][0]                                                      0x0050969A  
+TssiTargetEDR[4][1]                                                      0x0050969C  
+TssiTargetEDR[4][2]                                                      0x0050969E  
+TssiTargetEDR[4][3]                                                      0x005096A0  
+TssiTargetEDR[4][4]                                                      0x005096A2  
+TssiTargetEDR[5][0]                                                      0x005096A4  
+TssiTargetEDR[5][1]                                                      0x005096A6  
+TssiTargetEDR[5][2]                                                      0x005096A8  
+TssiTargetEDR[5][3]                                                      0x005096AA  
+TssiTargetEDR[5][4]                                                      0x005096AC  
+TssiRangeLowEDR[0]                                                       0x005096AE  
+TssiRangeHighEDR[0]                                                      0x005096AF  
+TssiRangeLowEDR[1]                                                       0x005096B0  
+TssiRangeHighEDR[1]                                                      0x005096B1  
+TssiRangeLowEDR[2]                                                       0x005096B2  
+TssiRangeHighEDR[2]                                                      0x005096B3  
+TssiRangeLowEDR[3]                                                       0x005096B4  
+TssiRangeHighEDR[3]                                                      0x005096B5  
+TssiRangeLowEDR[4]                                                       0x005096B6  
+TssiRangeHighEDR[4]                                                      0x005096B7  
+TssiRangeLowEDR[5]                                                       0x005096B8  
+TssiRangeHighEDR[5]                                                      0x005096B9  
+Num Pages8                                                               0x005096BA  
+Num Pages16                                                              0x005096BB  
+BaseAddress8[0]                                                          0x005096BC  
+NumRegs8[0]                                                              0x005096C0  
+AdrOffset8[0][0]                                                         0x005096C1  
+Bitmask8[0][0]                                                           0x005096C3  
+AdrOffset8[0][1]                                                         0x005096C4  
+Bitmask8[0][1]                                                           0x005096C6  
+AdrOffset8[0][2]                                                         0x005096C7  
+Bitmask8[0][2]                                                           0x005096C9  
+AdrOffset8[0][3]                                                         0x005096CA  
+Bitmask8[0][3]                                                           0x005096CC  
+AdrOffset8[0][4]                                                         0x005096CD  
+Bitmask8[0][4]                                                           0x005096CF  
+BaseAddress8[1]                                                          0x005096D0  
+NumRegs8[1]                                                              0x005096D4  
+AdrOffset8[1][0]                                                         0x005096D5  
+Bitmask8[1][0]                                                           0x005096D7  
+AdrOffset8[1][1]                                                         0x005096D8  
+Bitmask8[1][1]                                                           0x005096DA  
+AdrOffset8[1][2]                                                         0x005096DB  
+Bitmask8[1][2]                                                           0x005096DD  
+AdrOffset8[1][3]                                                         0x005096DE  
+Bitmask8[1][3]                                                           0x005096E0  
+AdrOffset8[1][4]                                                         0x005096E1  
+Bitmask8[1][4]                                                           0x005096E3  
+BaseAddress8[2]                                                          0x005096E4  
+NumRegs8[2]                                                              0x005096E8  
+AdrOffset8[2][0]                                                         0x005096E9  
+Bitmask8[2][0]                                                           0x005096EB  
+AdrOffset8[2][1]                                                         0x005096EC  
+Bitmask8[2][1]                                                           0x005096EE  
+AdrOffset8[2][2]                                                         0x005096EF  
+Bitmask8[2][2]                                                           0x005096F1  
+AdrOffset8[2][3]                                                         0x005096F2  
+Bitmask8[2][3]                                                           0x005096F4  
+AdrOffset8[2][4]                                                         0x005096F5  
+Bitmask8[2][4]                                                           0x005096F7  
+BaseAddress8[3]                                                          0x005096F8  
+NumRegs8[3]                                                              0x005096FC  
+AdrOffset8[3][0]                                                         0x005096FD  
+Bitmask8[3][0]                                                           0x005096FF  
+AdrOffset8[3][1]                                                         0x00509700  
+Bitmask8[3][1]                                                           0x00509702  
+AdrOffset8[3][2]                                                         0x00509703  
+Bitmask8[3][2]                                                           0x00509705  
+BaseAddress16[0]                                                         0x00509706  
+NumRegs16[0]                                                             0x0050970A  
+AdrOffset16[0][0]                                                        0x0050970B  
+Bitmask16[0][0]                                                          0x0050970D  
+AdrOffset16[0][1]                                                        0x0050970F  
+Bitmask16[0][1]                                                          0x00509711  
+AdrOffset16[0][2]                                                        0x00509713  
+Bitmask16[0][2]                                                          0x00509715  
+AdrOffset16[0][3]                                                        0x00509717  
+Bitmask16[0][3]                                                          0x00509719  
+Data8[0][0][0]                                                           0x0050971B  
+Data8[0][0][1]                                                           0x0050971C  
+Data8[0][0][2]                                                           0x0050971D  
+Data8[0][0][3]                                                           0x0050971E  
+Data8[0][0][4]                                                           0x0050971F  
+Data8[0][1][0]                                                           0x00509720  
+Data8[0][1][1]                                                           0x00509721  
+Data8[0][1][2]                                                           0x00509722  
+Data8[0][1][3]                                                           0x00509723  
+Data8[0][1][4]                                                           0x00509724  
+Data8[0][2][0]                                                           0x00509725  
+Data8[0][2][1]                                                           0x00509726  
+Data8[0][2][2]                                                           0x00509727  
+Data8[0][2][3]                                                           0x00509728  
+Data8[0][2][4]                                                           0x00509729  
+Data8[0][3][0]                                                           0x0050972A  
+Data8[0][3][1]                                                           0x0050972B  
+Data8[0][3][2]                                                           0x0050972C  
+Data8[1][0][0]                                                           0x0050972D  
+Data8[1][0][1]                                                           0x0050972E  
+Data8[1][0][2]                                                           0x0050972F  
+Data8[1][0][3]                                                           0x00509730  
+Data8[1][0][4]                                                           0x00509731  
+Data8[1][1][0]                                                           0x00509732  
+Data8[1][1][1]                                                           0x00509733  
+Data8[1][1][2]                                                           0x00509734  
+Data8[1][1][3]                                                           0x00509735  
+Data8[1][1][4]                                                           0x00509736  
+Data8[1][2][0]                                                           0x00509737  
+Data8[1][2][1]                                                           0x00509738  
+Data8[1][2][2]                                                           0x00509739  
+Data8[1][2][3]                                                           0x0050973A  
+Data8[1][2][4]                                                           0x0050973B  
+Data8[1][3][0]                                                           0x0050973C  
+Data8[1][3][1]                                                           0x0050973D  
+Data8[1][3][2]                                                           0x0050973E  
+Data8[2][0][0]                                                           0x0050973F  
+Data8[2][0][1]                                                           0x00509740  
+Data8[2][0][2]                                                           0x00509741  
+Data8[2][0][3]                                                           0x00509742  
+Data8[2][0][4]                                                           0x00509743  
+Data8[2][1][0]                                                           0x00509744  
+Data8[2][1][1]                                                           0x00509745  
+Data8[2][1][2]                                                           0x00509746  
+Data8[2][1][3]                                                           0x00509747  
+Data8[2][1][4]                                                           0x00509748  
+Data8[2][2][0]                                                           0x00509749  
+Data8[2][2][1]                                                           0x0050974A  
+Data8[2][2][2]                                                           0x0050974B  
+Data8[2][2][3]                                                           0x0050974C  
+Data8[2][2][4]                                                           0x0050974D  
+Data8[2][3][0]                                                           0x0050974E  
+Data8[2][3][1]                                                           0x0050974F  
+Data8[2][3][2]                                                           0x00509750  
+Data8[3][0][0]                                                           0x00509751  
+Data8[3][0][1]                                                           0x00509752  
+Data8[3][0][2]                                                           0x00509753  
+Data8[3][0][3]                                                           0x00509754  
+Data8[3][0][4]                                                           0x00509755  
+Data8[3][1][0]                                                           0x00509756  
+Data8[3][1][1]                                                           0x00509757  
+Data8[3][1][2]                                                           0x00509758  
+Data8[3][1][3]                                                           0x00509759  
+Data8[3][1][4]                                                           0x0050975A  
+Data8[3][2][0]                                                           0x0050975B  
+Data8[3][2][1]                                                           0x0050975C  
+Data8[3][2][2]                                                           0x0050975D  
+Data8[3][2][3]                                                           0x0050975E  
+Data8[3][2][4]                                                           0x0050975F  
+Data8[3][3][0]                                                           0x00509760  
+Data8[3][3][1]                                                           0x00509761  
+Data8[3][3][2]                                                           0x00509762  
+Data8[4][0][0]                                                           0x00509763  
+Data8[4][0][1]                                                           0x00509764  
+Data8[4][0][2]                                                           0x00509765  
+Data8[4][0][3]                                                           0x00509766  
+Data8[4][0][4]                                                           0x00509767  
+Data8[4][1][0]                                                           0x00509768  
+Data8[4][1][1]                                                           0x00509769  
+Data8[4][1][2]                                                           0x0050976A  
+Data8[4][1][3]                                                           0x0050976B  
+Data8[4][1][4]                                                           0x0050976C  
+Data8[4][2][0]                                                           0x0050976D  
+Data8[4][2][1]                                                           0x0050976E  
+Data8[4][2][2]                                                           0x0050976F  
+Data8[4][2][3]                                                           0x00509770  
+Data8[4][2][4]                                                           0x00509771  
+Data8[4][3][0]                                                           0x00509772  
+Data8[4][3][1]                                                           0x00509773  
+Data8[4][3][2]                                                           0x00509774  
+Data8[5][0][0]                                                           0x00509775  
+Data8[5][0][1]                                                           0x00509776  
+Data8[5][0][2]                                                           0x00509777  
+Data8[5][0][3]                                                           0x00509778  
+Data8[5][0][4]                                                           0x00509779  
+Data8[5][1][0]                                                           0x0050977A  
+Data8[5][1][1]                                                           0x0050977B  
+Data8[5][1][2]                                                           0x0050977C  
+Data8[5][1][3]                                                           0x0050977D  
+Data8[5][1][4]                                                           0x0050977E  
+Data8[5][2][0]                                                           0x0050977F  
+Data8[5][2][1]                                                           0x00509780  
+Data8[5][2][2]                                                           0x00509781  
+Data8[5][2][3]                                                           0x00509782  
+Data8[5][2][4]                                                           0x00509783  
+Data8[5][3][0]                                                           0x00509784  
+Data8[5][3][1]                                                           0x00509785  
+Data8[5][3][2]                                                           0x00509786  
+Data16[0][0][0]                                                          0x00509787  
+Data16[0][0][1]                                                          0x00509789  
+Data16[0][0][2]                                                          0x0050978B  
+Data16[0][0][3]                                                          0x0050978D  
+Data16[1][0][0]                                                          0x0050978F  
+Data16[1][0][1]                                                          0x00509791  
+Data16[1][0][2]                                                          0x00509793  
+Data16[1][0][3]                                                          0x00509795  
+Data16[2][0][0]                                                          0x00509797  
+Data16[2][0][1]                                                          0x00509799  
+Data16[2][0][2]                                                          0x0050979B  
+Data16[2][0][3]                                                          0x0050979D  
+Data16[3][0][0]                                                          0x0050979F  
+Data16[3][0][1]                                                          0x005097A1  
+Data16[3][0][2]                                                          0x005097A3  
+Data16[3][0][3]                                                          0x005097A5  
+Data16[4][0][0]                                                          0x005097A7  
+Data16[4][0][1]                                                          0x005097A9  
+Data16[4][0][2]                                                          0x005097AB  
+Data16[4][0][3]                                                          0x005097AD  
+Data16[5][0][0]                                                          0x005097AF  
+Data16[5][0][1]                                                          0x005097B1  
+Data16[5][0][2]                                                          0x005097B3  
+Data16[5][0][3]                                                          0x005097B5  
+LE TCA Table/self.ID                                                     0x005097B7  
+LE TCA Table/self.LENGTH                                                 0x005097B9  
+FAB ID                                                                   0x005097BD  
+Num TSteps                                                               0x005097BE  
+Num TssiTargets                                                          0x005097BF  
+TssiTarget[0][0]                                                         0x005097C0  
+TssiTarget[0][1]                                                         0x005097C2  
+TssiTarget[0][2]                                                         0x005097C4  
+TssiTarget[0][3]                                                         0x005097C6  
+TssiTarget[0][4]                                                         0x005097C8  
+TssiTarget[1][0]                                                         0x005097CA  
+TssiTarget[1][1]                                                         0x005097CC  
+TssiTarget[1][2]                                                         0x005097CE  
+TssiTarget[1][3]                                                         0x005097D0  
+TssiTarget[1][4]                                                         0x005097D2  
+TssiTarget[2][0]                                                         0x005097D4  
+TssiTarget[2][1]                                                         0x005097D6  
+TssiTarget[2][2]                                                         0x005097D8  
+TssiTarget[2][3]                                                         0x005097DA  
+TssiTarget[2][4]                                                         0x005097DC  
+TssiTarget[3][0]                                                         0x005097DE  
+TssiTarget[3][1]                                                         0x005097E0  
+TssiTarget[3][2]                                                         0x005097E2  
+TssiTarget[3][3]                                                         0x005097E4  
+TssiTarget[3][4]                                                         0x005097E6  
+TssiTarget[4][0]                                                         0x005097E8  
+TssiTarget[4][1]                                                         0x005097EA  
+TssiTarget[4][2]                                                         0x005097EC  
+TssiTarget[4][3]                                                         0x005097EE  
+TssiTarget[4][4]                                                         0x005097F0  
+TssiTarget[5][0]                                                         0x005097F2  
+TssiTarget[5][1]                                                         0x005097F4  
+TssiTarget[5][2]                                                         0x005097F6  
+TssiTarget[5][3]                                                         0x005097F8  
+TssiTarget[5][4]                                                         0x005097FA  
+TssiRangeLow[0]                                                          0x005097FC  
+TssiRangeHigh[0]                                                         0x005097FD  
+TssiRangeLow[1]                                                          0x005097FE  
+TssiRangeHigh[1]                                                         0x005097FF  
+TssiRangeLow[2]                                                          0x00509800  
+TssiRangeHigh[2]                                                         0x00509801  
+TssiRangeLow[3]                                                          0x00509802  
+TssiRangeHigh[3]                                                         0x00509803  
+TssiRangeLow[4]                                                          0x00509804  
+TssiRangeHigh[4]                                                         0x00509805  
+TssiRangeLow[5]                                                          0x00509806  
+TssiRangeHigh[5]                                                         0x00509807  
+Num Pages8                                                               0x00509808  
+Num Pages16                                                              0x00509809  
+BaseAddress8[0]                                                          0x0050980A  
+NumRegs8[0]                                                              0x0050980E  
+AdrOffset8[0][0]                                                         0x0050980F  
+Bitmask8[0][0]                                                           0x00509811  
+AdrOffset8[0][1]                                                         0x00509812  
+Bitmask8[0][1]                                                           0x00509814  
+AdrOffset8[0][2]                                                         0x00509815  
+Bitmask8[0][2]                                                           0x00509817  
+AdrOffset8[0][3]                                                         0x00509818  
+Bitmask8[0][3]                                                           0x0050981A  
+AdrOffset8[0][4]                                                         0x0050981B  
+Bitmask8[0][4]                                                           0x0050981D  
+BaseAddress8[1]                                                          0x0050981E  
+NumRegs8[1]                                                              0x00509822  
+AdrOffset8[1][0]                                                         0x00509823  
+Bitmask8[1][0]                                                           0x00509825  
+AdrOffset8[1][1]                                                         0x00509826  
+Bitmask8[1][1]                                                           0x00509828  
+AdrOffset8[1][2]                                                         0x00509829  
+Bitmask8[1][2]                                                           0x0050982B  
+AdrOffset8[1][3]                                                         0x0050982C  
+Bitmask8[1][3]                                                           0x0050982E  
+AdrOffset8[1][4]                                                         0x0050982F  
+Bitmask8[1][4]                                                           0x00509831  
+BaseAddress8[2]                                                          0x00509832  
+NumRegs8[2]                                                              0x00509836  
+AdrOffset8[2][0]                                                         0x00509837  
+Bitmask8[2][0]                                                           0x00509839  
+AdrOffset8[2][1]                                                         0x0050983A  
+Bitmask8[2][1]                                                           0x0050983C  
+AdrOffset8[2][2]                                                         0x0050983D  
+Bitmask8[2][2]                                                           0x0050983F  
+BaseAddress16[0]                                                         0x00509840  
+NumRegs16[0]                                                             0x00509844  
+AdrOffset16[0][0]                                                        0x00509845  
+Bitmask16[0][0]                                                          0x00509847  
+AdrOffset16[0][1]                                                        0x00509849  
+Bitmask16[0][1]                                                          0x0050984B  
+AdrOffset16[0][2]                                                        0x0050984D  
+Bitmask16[0][2]                                                          0x0050984F  
+Data8[0][0][0]                                                           0x00509851  
+Data8[0][0][1]                                                           0x00509852  
+Data8[0][0][2]                                                           0x00509853  
+Data8[0][0][3]                                                           0x00509854  
+Data8[0][0][4]                                                           0x00509855  
+Data8[0][1][0]                                                           0x00509856  
+Data8[0][1][1]                                                           0x00509857  
+Data8[0][1][2]                                                           0x00509858  
+Data8[0][1][3]                                                           0x00509859  
+Data8[0][1][4]                                                           0x0050985A  
+Data8[0][2][0]                                                           0x0050985B  
+Data8[0][2][1]                                                           0x0050985C  
+Data8[0][2][2]                                                           0x0050985D  
+Data8[1][0][0]                                                           0x0050985E  
+Data8[1][0][1]                                                           0x0050985F  
+Data8[1][0][2]                                                           0x00509860  
+Data8[1][0][3]                                                           0x00509861  
+Data8[1][0][4]                                                           0x00509862  
+Data8[1][1][0]                                                           0x00509863  
+Data8[1][1][1]                                                           0x00509864  
+Data8[1][1][2]                                                           0x00509865  
+Data8[1][1][3]                                                           0x00509866  
+Data8[1][1][4]                                                           0x00509867  
+Data8[1][2][0]                                                           0x00509868  
+Data8[1][2][1]                                                           0x00509869  
+Data8[1][2][2]                                                           0x0050986A  
+Data8[2][0][0]                                                           0x0050986B  
+Data8[2][0][1]                                                           0x0050986C  
+Data8[2][0][2]                                                           0x0050986D  
+Data8[2][0][3]                                                           0x0050986E  
+Data8[2][0][4]                                                           0x0050986F  
+Data8[2][1][0]                                                           0x00509870  
+Data8[2][1][1]                                                           0x00509871  
+Data8[2][1][2]                                                           0x00509872  
+Data8[2][1][3]                                                           0x00509873  
+Data8[2][1][4]                                                           0x00509874  
+Data8[2][2][0]                                                           0x00509875  
+Data8[2][2][1]                                                           0x00509876  
+Data8[2][2][2]                                                           0x00509877  
+Data8[3][0][0]                                                           0x00509878  
+Data8[3][0][1]                                                           0x00509879  
+Data8[3][0][2]                                                           0x0050987A  
+Data8[3][0][3]                                                           0x0050987B  
+Data8[3][0][4]                                                           0x0050987C  
+Data8[3][1][0]                                                           0x0050987D  
+Data8[3][1][1]                                                           0x0050987E  
+Data8[3][1][2]                                                           0x0050987F  
+Data8[3][1][3]                                                           0x00509880  
+Data8[3][1][4]                                                           0x00509881  
+Data8[3][2][0]                                                           0x00509882  
+Data8[3][2][1]                                                           0x00509883  
+Data8[3][2][2]                                                           0x00509884  
+Data8[4][0][0]                                                           0x00509885  
+Data8[4][0][1]                                                           0x00509886  
+Data8[4][0][2]                                                           0x00509887  
+Data8[4][0][3]                                                           0x00509888  
+Data8[4][0][4]                                                           0x00509889  
+Data8[4][1][0]                                                           0x0050988A  
+Data8[4][1][1]                                                           0x0050988B  
+Data8[4][1][2]                                                           0x0050988C  
+Data8[4][1][3]                                                           0x0050988D  
+Data8[4][1][4]                                                           0x0050988E  
+Data8[4][2][0]                                                           0x0050988F  
+Data8[4][2][1]                                                           0x00509890  
+Data8[4][2][2]                                                           0x00509891  
+Data8[5][0][0]                                                           0x00509892  
+Data8[5][0][1]                                                           0x00509893  
+Data8[5][0][2]                                                           0x00509894  
+Data8[5][0][3]                                                           0x00509895  
+Data8[5][0][4]                                                           0x00509896  
+Data8[5][1][0]                                                           0x00509897  
+Data8[5][1][1]                                                           0x00509898  
+Data8[5][1][2]                                                           0x00509899  
+Data8[5][1][3]                                                           0x0050989A  
+Data8[5][1][4]                                                           0x0050989B  
+Data8[5][2][0]                                                           0x0050989C  
+Data8[5][2][1]                                                           0x0050989D  
+Data8[5][2][2]                                                           0x0050989E  
+Data16[0][0][0]                                                          0x0050989F  
+Data16[0][0][1]                                                          0x005098A1  
+Data16[0][0][2]                                                          0x005098A3  
+Data16[1][0][0]                                                          0x005098A5  
+Data16[1][0][1]                                                          0x005098A7  
+Data16[1][0][2]                                                          0x005098A9  
+Data16[2][0][0]                                                          0x005098AB  
+Data16[2][0][1]                                                          0x005098AD  
+Data16[2][0][2]                                                          0x005098AF  
+Data16[3][0][0]                                                          0x005098B1  
+Data16[3][0][1]                                                          0x005098B3  
+Data16[3][0][2]                                                          0x005098B5  
+Data16[4][0][0]                                                          0x005098B7  
+Data16[4][0][1]                                                          0x005098B9  
+Data16[4][0][2]                                                          0x005098BB  
+Data16[5][0][0]                                                          0x005098BD  
+Data16[5][0][1]                                                          0x005098BF  
+Data16[5][0][2]                                                          0x005098C1  
+LE2 TCA Table/self.ID                                                    0x005098C3  
+LE2 TCA Table/self.LENGTH                                                0x005098C5  
+FAB ID                                                                   0x005098C9  
+Num TSteps                                                               0x005098CA  
+Num TssiTargets                                                          0x005098CB  
+TssiTarget[0][0]                                                         0x005098CC  
+TssiTarget[0][1]                                                         0x005098CE  
+TssiTarget[0][2]                                                         0x005098D0  
+TssiTarget[0][3]                                                         0x005098D2  
+TssiTarget[0][4]                                                         0x005098D4  
+TssiTarget[1][0]                                                         0x005098D6  
+TssiTarget[1][1]                                                         0x005098D8  
+TssiTarget[1][2]                                                         0x005098DA  
+TssiTarget[1][3]                                                         0x005098DC  
+TssiTarget[1][4]                                                         0x005098DE  
+TssiTarget[2][0]                                                         0x005098E0  
+TssiTarget[2][1]                                                         0x005098E2  
+TssiTarget[2][2]                                                         0x005098E4  
+TssiTarget[2][3]                                                         0x005098E6  
+TssiTarget[2][4]                                                         0x005098E8  
+TssiTarget[3][0]                                                         0x005098EA  
+TssiTarget[3][1]                                                         0x005098EC  
+TssiTarget[3][2]                                                         0x005098EE  
+TssiTarget[3][3]                                                         0x005098F0  
+TssiTarget[3][4]                                                         0x005098F2  
+TssiTarget[4][0]                                                         0x005098F4  
+TssiTarget[4][1]                                                         0x005098F6  
+TssiTarget[4][2]                                                         0x005098F8  
+TssiTarget[4][3]                                                         0x005098FA  
+TssiTarget[4][4]                                                         0x005098FC  
+TssiTarget[5][0]                                                         0x005098FE  
+TssiTarget[5][1]                                                         0x00509900  
+TssiTarget[5][2]                                                         0x00509902  
+TssiTarget[5][3]                                                         0x00509904  
+TssiTarget[5][4]                                                         0x00509906  
+TssiRangeLow[0]                                                          0x00509908  
+TssiRangeHigh[0]                                                         0x00509909  
+TssiRangeLow[1]                                                          0x0050990A  
+TssiRangeHigh[1]                                                         0x0050990B  
+TssiRangeLow[2]                                                          0x0050990C  
+TssiRangeHigh[2]                                                         0x0050990D  
+TssiRangeLow[3]                                                          0x0050990E  
+TssiRangeHigh[3]                                                         0x0050990F  
+TssiRangeLow[4]                                                          0x00509910  
+TssiRangeHigh[4]                                                         0x00509911  
+TssiRangeLow[5]                                                          0x00509912  
+TssiRangeHigh[5]                                                         0x00509913  
+Num Pages8                                                               0x00509914  
+Num Pages16                                                              0x00509915  
+BaseAddress8[0]                                                          0x00509916  
+NumRegs8[0]                                                              0x0050991A  
+AdrOffset8[0][0]                                                         0x0050991B  
+Bitmask8[0][0]                                                           0x0050991D  
+AdrOffset8[0][1]                                                         0x0050991E  
+Bitmask8[0][1]                                                           0x00509920  
+AdrOffset8[0][2]                                                         0x00509921  
+Bitmask8[0][2]                                                           0x00509923  
+AdrOffset8[0][3]                                                         0x00509924  
+Bitmask8[0][3]                                                           0x00509926  
+AdrOffset8[0][4]                                                         0x00509927  
+Bitmask8[0][4]                                                           0x00509929  
+BaseAddress8[1]                                                          0x0050992A  
+NumRegs8[1]                                                              0x0050992E  
+AdrOffset8[1][0]                                                         0x0050992F  
+Bitmask8[1][0]                                                           0x00509931  
+AdrOffset8[1][1]                                                         0x00509932  
+Bitmask8[1][1]                                                           0x00509934  
+AdrOffset8[1][2]                                                         0x00509935  
+Bitmask8[1][2]                                                           0x00509937  
+AdrOffset8[1][3]                                                         0x00509938  
+Bitmask8[1][3]                                                           0x0050993A  
+AdrOffset8[1][4]                                                         0x0050993B  
+Bitmask8[1][4]                                                           0x0050993D  
+BaseAddress8[2]                                                          0x0050993E  
+NumRegs8[2]                                                              0x00509942  
+AdrOffset8[2][0]                                                         0x00509943  
+Bitmask8[2][0]                                                           0x00509945  
+AdrOffset8[2][1]                                                         0x00509946  
+Bitmask8[2][1]                                                           0x00509948  
+AdrOffset8[2][2]                                                         0x00509949  
+Bitmask8[2][2]                                                           0x0050994B  
+BaseAddress16[0]                                                         0x0050994C  
+NumRegs16[0]                                                             0x00509950  
+AdrOffset16[0][0]                                                        0x00509951  
+Bitmask16[0][0]                                                          0x00509953  
+AdrOffset16[0][1]                                                        0x00509955  
+Bitmask16[0][1]                                                          0x00509957  
+AdrOffset16[0][2]                                                        0x00509959  
+Bitmask16[0][2]                                                          0x0050995B  
+Data8[0][0][0]                                                           0x0050995D  
+Data8[0][0][1]                                                           0x0050995E  
+Data8[0][0][2]                                                           0x0050995F  
+Data8[0][0][3]                                                           0x00509960  
+Data8[0][0][4]                                                           0x00509961  
+Data8[0][1][0]                                                           0x00509962  
+Data8[0][1][1]                                                           0x00509963  
+Data8[0][1][2]                                                           0x00509964  
+Data8[0][1][3]                                                           0x00509965  
+Data8[0][1][4]                                                           0x00509966  
+Data8[0][2][0]                                                           0x00509967  
+Data8[0][2][1]                                                           0x00509968  
+Data8[0][2][2]                                                           0x00509969  
+Data8[1][0][0]                                                           0x0050996A  
+Data8[1][0][1]                                                           0x0050996B  
+Data8[1][0][2]                                                           0x0050996C  
+Data8[1][0][3]                                                           0x0050996D  
+Data8[1][0][4]                                                           0x0050996E  
+Data8[1][1][0]                                                           0x0050996F  
+Data8[1][1][1]                                                           0x00509970  
+Data8[1][1][2]                                                           0x00509971  
+Data8[1][1][3]                                                           0x00509972  
+Data8[1][1][4]                                                           0x00509973  
+Data8[1][2][0]                                                           0x00509974  
+Data8[1][2][1]                                                           0x00509975  
+Data8[1][2][2]                                                           0x00509976  
+Data8[2][0][0]                                                           0x00509977  
+Data8[2][0][1]                                                           0x00509978  
+Data8[2][0][2]                                                           0x00509979  
+Data8[2][0][3]                                                           0x0050997A  
+Data8[2][0][4]                                                           0x0050997B  
+Data8[2][1][0]                                                           0x0050997C  
+Data8[2][1][1]                                                           0x0050997D  
+Data8[2][1][2]                                                           0x0050997E  
+Data8[2][1][3]                                                           0x0050997F  
+Data8[2][1][4]                                                           0x00509980  
+Data8[2][2][0]                                                           0x00509981  
+Data8[2][2][1]                                                           0x00509982  
+Data8[2][2][2]                                                           0x00509983  
+Data8[3][0][0]                                                           0x00509984  
+Data8[3][0][1]                                                           0x00509985  
+Data8[3][0][2]                                                           0x00509986  
+Data8[3][0][3]                                                           0x00509987  
+Data8[3][0][4]                                                           0x00509988  
+Data8[3][1][0]                                                           0x00509989  
+Data8[3][1][1]                                                           0x0050998A  
+Data8[3][1][2]                                                           0x0050998B  
+Data8[3][1][3]                                                           0x0050998C  
+Data8[3][1][4]                                                           0x0050998D  
+Data8[3][2][0]                                                           0x0050998E  
+Data8[3][2][1]                                                           0x0050998F  
+Data8[3][2][2]                                                           0x00509990  
+Data8[4][0][0]                                                           0x00509991  
+Data8[4][0][1]                                                           0x00509992  
+Data8[4][0][2]                                                           0x00509993  
+Data8[4][0][3]                                                           0x00509994  
+Data8[4][0][4]                                                           0x00509995  
+Data8[4][1][0]                                                           0x00509996  
+Data8[4][1][1]                                                           0x00509997  
+Data8[4][1][2]                                                           0x00509998  
+Data8[4][1][3]                                                           0x00509999  
+Data8[4][1][4]                                                           0x0050999A  
+Data8[4][2][0]                                                           0x0050999B  
+Data8[4][2][1]                                                           0x0050999C  
+Data8[4][2][2]                                                           0x0050999D  
+Data8[5][0][0]                                                           0x0050999E  
+Data8[5][0][1]                                                           0x0050999F  
+Data8[5][0][2]                                                           0x005099A0  
+Data8[5][0][3]                                                           0x005099A1  
+Data8[5][0][4]                                                           0x005099A2  
+Data8[5][1][0]                                                           0x005099A3  
+Data8[5][1][1]                                                           0x005099A4  
+Data8[5][1][2]                                                           0x005099A5  
+Data8[5][1][3]                                                           0x005099A6  
+Data8[5][1][4]                                                           0x005099A7  
+Data8[5][2][0]                                                           0x005099A8  
+Data8[5][2][1]                                                           0x005099A9  
+Data8[5][2][2]                                                           0x005099AA  
+Data16[0][0][0]                                                          0x005099AB  
+Data16[0][0][1]                                                          0x005099AD  
+Data16[0][0][2]                                                          0x005099AF  
+Data16[1][0][0]                                                          0x005099B1  
+Data16[1][0][1]                                                          0x005099B3  
+Data16[1][0][2]                                                          0x005099B5  
+Data16[2][0][0]                                                          0x005099B7  
+Data16[2][0][1]                                                          0x005099B9  
+Data16[2][0][2]                                                          0x005099BB  
+Data16[3][0][0]                                                          0x005099BD  
+Data16[3][0][1]                                                          0x005099BF  
+Data16[3][0][2]                                                          0x005099C1  
+Data16[4][0][0]                                                          0x005099C3  
+Data16[4][0][1]                                                          0x005099C5  
+Data16[4][0][2]                                                          0x005099C7  
+Data16[5][0][0]                                                          0x005099C9  
+Data16[5][0][1]                                                          0x005099CB  
+Data16[5][0][2]                                                          0x005099CD  
+Temperature Correction Algorithm Config/self.ID                          0x005099CF  
+Temperature Correction Algorithm Config/self.LENGTH                      0x005099D1  
+Enable                                                                   0x005099D5  
+HW Power LUT Table/self.ID                                               0x005099D9  
+HW Power LUT Table/self.LENGTH                                           0x005099DB  
+FAB ID                                                                   0x005099DF  
+Num of Operational Steps                                                 0x005099E0  
+Operational Power Step[0].byte0                                          0x005099E1  
+Operational Power Step[0].byte1                                          0x005099E2  
+Operational Power Step[0].byte2                                          0x005099E3  
+Operational Power Step[1].byte0                                          0x005099E4  
+Operational Power Step[1].byte1                                          0x005099E5  
+Operational Power Step[1].byte2                                          0x005099E6  
+Operational Power Step[2].byte0                                          0x005099E7  
+Operational Power Step[2].byte1                                          0x005099E8  
+Operational Power Step[2].byte2                                          0x005099E9  
+Operational Power Step[3].byte0                                          0x005099EA  
+Operational Power Step[3].byte1                                          0x005099EB  
+Operational Power Step[3].byte2                                          0x005099EC  
+Operational Power Step[4].byte0                                          0x005099ED  
+Operational Power Step[4].byte1                                          0x005099EE  
+Operational Power Step[4].byte2                                          0x005099EF  
+Operational Power Step[5].byte0                                          0x005099F0  
+Operational Power Step[5].byte1                                          0x005099F1  
+Operational Power Step[5].byte2                                          0x005099F2  
+Operational Power Step[6].byte0                                          0x005099F3  
+Operational Power Step[6].byte1                                          0x005099F4  
+Operational Power Step[6].byte2                                          0x005099F5  
+Operational Power Step[7].byte0                                          0x005099F6  
+Operational Power Step[7].byte1                                          0x005099F7  
+Operational Power Step[7].byte2                                          0x005099F8  
+Operational Power Step[8].byte0                                          0x005099F9  
+Operational Power Step[8].byte1                                          0x005099FA  
+Operational Power Step[8].byte2                                          0x005099FB  
+Operational Power Step[9].byte0                                          0x005099FC  
+Operational Power Step[9].byte1                                          0x005099FD  
+Operational Power Step[9].byte2                                          0x005099FE  
+Operational Power Step[10].byte0                                         0x005099FF  
+Operational Power Step[10].byte1                                         0x00509A00  
+Operational Power Step[10].byte2                                         0x00509A01  
+Operational Power Step[11].byte0                                         0x00509A02  
+Operational Power Step[11].byte1                                         0x00509A03  
+Operational Power Step[11].byte2                                         0x00509A04  
+Operational Power Step[12].byte0                                         0x00509A05  
+Operational Power Step[12].byte1                                         0x00509A06  
+Operational Power Step[12].byte2                                         0x00509A07  
+Operational Power Step[13].byte0                                         0x00509A08  
+Operational Power Step[13].byte1                                         0x00509A09  
+Operational Power Step[13].byte2                                         0x00509A0A  
+Operational Power Step[14].byte0                                         0x00509A0B  
+Operational Power Step[14].byte1                                         0x00509A0C  
+Operational Power Step[14].byte2                                         0x00509A0D  
+Operational Power Step[15].byte0                                         0x00509A0E  
+Operational Power Step[15].byte1                                         0x00509A0F  
+Operational Power Step[15].byte2                                         0x00509A10  
+Operational Power Step[16].byte0                                         0x00509A11  
+Operational Power Step[16].byte1                                         0x00509A12  
+Operational Power Step[16].byte2                                         0x00509A13  
+Operational Power Step[17].byte0                                         0x00509A14  
+Operational Power Step[17].byte1                                         0x00509A15  
+Operational Power Step[17].byte2                                         0x00509A16  
+Operational Power Step[18].byte0                                         0x00509A17  
+Operational Power Step[18].byte1                                         0x00509A18  
+Operational Power Step[18].byte2                                         0x00509A19  
+Operational Power Step[19].byte0                                         0x00509A1A  
+Operational Power Step[19].byte1                                         0x00509A1B  
+Operational Power Step[19].byte2                                         0x00509A1C  
+Operational Power Step[20].byte0                                         0x00509A1D  
+Operational Power Step[20].byte1                                         0x00509A1E  
+Operational Power Step[20].byte2                                         0x00509A1F  
+Operational Power Step[21].byte0                                         0x00509A20  
+Operational Power Step[21].byte1                                         0x00509A21  
+Operational Power Step[21].byte2                                         0x00509A22  
+Operational Power Step[22].byte0                                         0x00509A23  
+Operational Power Step[22].byte1                                         0x00509A24  
+Operational Power Step[22].byte2                                         0x00509A25  
+Operational Power Step[23].byte0                                         0x00509A26  
+Operational Power Step[23].byte1                                         0x00509A27  
+Operational Power Step[23].byte2                                         0x00509A28  
+Operational Power Step[24].byte0                                         0x00509A29  
+Operational Power Step[24].byte1                                         0x00509A2A  
+Operational Power Step[24].byte2                                         0x00509A2B  
+Operational Power Step[25].byte0                                         0x00509A2C  
+Operational Power Step[25].byte1                                         0x00509A2D  
+Operational Power Step[25].byte2                                         0x00509A2E  
+Operational Power Step[26].byte0                                         0x00509A2F  
+Operational Power Step[26].byte1                                         0x00509A30  
+Operational Power Step[26].byte2                                         0x00509A31  
+Operational Power Step[27].byte0                                         0x00509A32  
+Operational Power Step[27].byte1                                         0x00509A33  
+Operational Power Step[27].byte2                                         0x00509A34  
+Operational Power Step[28].byte0                                         0x00509A35  
+Operational Power Step[28].byte1                                         0x00509A36  
+Operational Power Step[28].byte2                                         0x00509A37  
+Operational Power Step[29].byte0                                         0x00509A38  
+Operational Power Step[29].byte1                                         0x00509A39  
+Operational Power Step[29].byte2                                         0x00509A3A  
+Operational Power Step[30].byte0                                         0x00509A3B  
+Operational Power Step[30].byte1                                         0x00509A3C  
+Operational Power Step[30].byte2                                         0x00509A3D  
+Operational Power Step[31].byte0                                         0x00509A3E  
+Operational Power Step[31].byte1                                         0x00509A3F  
+Operational Power Step[31].byte2                                         0x00509A40  
+Operational Power Step[32].byte0                                         0x00509A41  
+Operational Power Step[32].byte1                                         0x00509A42  
+Operational Power Step[32].byte2                                         0x00509A43  
+Operational Power Step[33].byte0                                         0x00509A44  
+Operational Power Step[33].byte1                                         0x00509A45  
+Operational Power Step[33].byte2                                         0x00509A46  
+Operational Power Step[34].byte0                                         0x00509A47  
+Operational Power Step[34].byte1                                         0x00509A48  
+Operational Power Step[34].byte2                                         0x00509A49  
+Operational Power Step[35].byte0                                         0x00509A4A  
+Operational Power Step[35].byte1                                         0x00509A4B  
+Operational Power Step[35].byte2                                         0x00509A4C  
+Operational Power Step[36].byte0                                         0x00509A4D  
+Operational Power Step[36].byte1                                         0x00509A4E  
+Operational Power Step[36].byte2                                         0x00509A4F  
+Operational Power Step[37].byte0                                         0x00509A50  
+Operational Power Step[37].byte1                                         0x00509A51  
+Operational Power Step[37].byte2                                         0x00509A52  
+Operational Power Step[38].byte0                                         0x00509A53  
+Operational Power Step[38].byte1                                         0x00509A54  
+Operational Power Step[38].byte2                                         0x00509A55  
+Operational Power Step[39].byte0                                         0x00509A56  
+Operational Power Step[39].byte1                                         0x00509A57  
+Operational Power Step[39].byte2                                         0x00509A58  
+Operational Power Step[40].byte0                                         0x00509A59  
+Operational Power Step[40].byte1                                         0x00509A5A  
+Operational Power Step[40].byte2                                         0x00509A5B  
+Operational Power Step[41].byte0                                         0x00509A5C  
+Operational Power Step[41].byte1                                         0x00509A5D  
+Operational Power Step[41].byte2                                         0x00509A5E  
+Operational Power Step[42].byte0                                         0x00509A5F  
+Operational Power Step[42].byte1                                         0x00509A60  
+Operational Power Step[42].byte2                                         0x00509A61  
+Operational Power Step[43].byte0                                         0x00509A62  
+Operational Power Step[43].byte1                                         0x00509A63  
+Operational Power Step[43].byte2                                         0x00509A64  
+Operational Power Step[44].byte0                                         0x00509A65  
+Operational Power Step[44].byte1                                         0x00509A66  
+Operational Power Step[44].byte2                                         0x00509A67  
+Operational Power Step[45].byte0                                         0x00509A68  
+Operational Power Step[45].byte1                                         0x00509A69  
+Operational Power Step[45].byte2                                         0x00509A6A  
+Operational Power Step[46].byte0                                         0x00509A6B  
+Operational Power Step[46].byte1                                         0x00509A6C  
+Operational Power Step[46].byte2                                         0x00509A6D  
+Operational Power Step[47].byte0                                         0x00509A6E  
+Operational Power Step[47].byte1                                         0x00509A6F  
+Operational Power Step[47].byte2                                         0x00509A70  
+Operational Power Step[48].byte0                                         0x00509A71  
+Operational Power Step[48].byte1                                         0x00509A72  
+Operational Power Step[48].byte2                                         0x00509A73  
+Operational Power Step[49].byte0                                         0x00509A74  
+Operational Power Step[49].byte1                                         0x00509A75  
+Operational Power Step[49].byte2                                         0x00509A76  
+RFP Tuning Configuration/self.ID                                         0x00509A77  
+RFP Tuning Configuration/self.LENGTH                                     0x00509A79  
+TSSI Config                                                              0x00509A7D  
+LO IQ Cal Config                                                         0x00509A81  
+TSSI Cal Maximum number of iterations                                    0x00509A85  
+Tssi Cal Search Threshold                                                0x00509A86  
+Tssi Cal External Factor                                                 0x00509A87  
+Tssi Cal Correction Factor                                               0x00509A8B  
+LO IQ Cal Max Iterations                                                 0x00509A8F  
+LO IQ calibration RSSI threshold                                         0x00509A90  
+LO calibration RSSI invalid                                              0x00509A91  
+LO calibration for I initial LOW                                         0x00509A93  
+LO calibration for I initial HIGH                                        0x00509A95  
+LO calibration for Q initial LOW                                         0x00509A97  
+LO calibration for Q initial HIGH                                        0x00509A99  
+IQ Kappa Theta calibration for max iterations                            0x00509A9B  
+IQ Kappa Theta acceptable final search threshold                         0x00509A9C  
+IQ Kappa Theta Max RssiValue                                             0x00509A9D  
+IQ calibration for Kappa initial LOW                                     0x00509A9F  
+IQ calibration for Kappa initial HIGH                                    0x00509AA1  
+IQ calibration for Theta initial LOW                                     0x00509AA3  
+IQ calibration for Theta initial HIGH                                    0x00509AA5  
+R and RC Calibration/self.ID                                             0x00509AA7  
+R and RC Calibration/self.LENGTH                                         0x00509AA9  
+Rx filter RC scale                                                       0x00509AAD  
+Rx filter RC offset                                                      0x00509AAF  
+ADC RC scale                                                             0x00509AB1  
+ADC RC offset                                                            0x00509AB3  
+Mixer RC scale                                                           0x00509AB5  
+Mixer RC offset                                                          0x00509AB7  
+BG R scale                                                               0x00509AB9  
+BG R offset                                                              0x00509ABB  
+BGVCOLO R scale                                                          0x00509ABD  
+BGVCOLO R offset                                                         0x00509ABF  
+FM R scale                                                               0x00509AC1  
+FM R offset                                                              0x00509AC3  
+FM RC scale                                                              0x00509AC5  
+FM RC offset                                                             0x00509AC7  
+Coexistence Config/self.ID                                               0x00509AC9  
+Coexistence Config/self.LENGTH                                           0x00509ACB  
+Type                                                                     0x00509ACF  
+T1 time 3 wire                                                           0x00509AD0  
+T2 time 3 wire                                                           0x00509AD1  
+T3 time 3 wire                                                           0x00509AD2  
+T5 time 3 wire                                                           0x00509AD3  
+T7 time 3 wire                                                           0x00509AD4  
+T9 time 3 wire                                                           0x00509AD5  
+T1 time 3 wire for BLE                                                   0x00509AD6  
+T2 time 3 wire for BLE                                                   0x00509AD7  
+T5 time 3 wire for BLE                                                   0x00509AD8  
+T7 time 3 wire for BLE                                                   0x00509AD9  
+4TH_WIRE                                                                 0x00509ADA  
+5TH_WIRE                                                                 0x00509ADB  
+GPIO_5WIRE_TYPE                                                          0x00509ADC  
+SCOThreshold                                                             0x00509ADD  
+ACL Priority inverse threshold                                           0x00509ADE  
+Priorities                                                               0x00509ADF  
+Configuration flags 1                                                    0x00509AE3  
+Configuration flags 2                                                    0x00509AE7  
+ECSI Config                                                              0x00509AEB  
+ECSI Config 1                                                            0x00509AEF  
+ECSI Config 2                                                            0x00509AF3  
+Data/self.ID                                                             0x00509AF7  
+Data/self.LENGTH                                                         0x00509AF9  
+Address                                                                  0x00509AFD  
+Data                                                                     0x00509B01  
+Data/self.ID                                                             0x0050A771  
+Data/self.LENGTH                                                         0x0050A773  
+Address                                                                  0x0050A777  
+Data                                                                     0x0050A77B  
+Data/self.ID                                                             0x0050AA13  
+Data/self.LENGTH                                                         0x0050AA15  
+Address                                                                  0x0050AA19  
+Data                                                                     0x0050AA1D  
+Data/self.ID                                                             0x0050AF29  
+Data/self.LENGTH                                                         0x0050AF2B  
+Address                                                                  0x0050AF2F  
+Data                                                                     0x0050AF33  
+Data/self.ID                                                             0x0050AF83  
+Data/self.LENGTH                                                         0x0050AF85  
+Address                                                                  0x0050AF89  
+Data                                                                     0x0050AF8D  
+AON Data/self.ID                                                         0x0050B085  
+AON Data/self.LENGTH                                                     0x0050B087  
+Address                                                                  0x0050B08B  
+Data                                                                     0x0050B08F  
+AON Data/self.ID                                                         0x0050B0A3  
+AON Data/self.LENGTH                                                     0x0050B0A5  
+Address                                                                  0x0050B0A9  
+Data                                                                     0x0050B0AD  
+Slimboot Patch Loader/self.ID                                            0x0050B0B5  
+Slimboot Patch Loader/self.LENGTH                                        0x0050B0B7  
+Launch Address                                                           0x0050B0BB  
+Destination                                                              0x0050B0BF  
+Data                                                                     0x0050B0C3  
+Function Call/self.ID                                                    0x0050B0C7  
+Function Call/self.LENGTH                                                0x0050B0C9  
+Address                                                                  0x0050B0CD  
+PMU register w/r/self.ID                                                 0x0050B0D1  
+PMU register w/r/self.LENGTH                                             0x0050B0D3  
+Record Subtype                                                           0x0050B0D7  
+Register address[0]                                                      0x0050B0DB  
+Bit field mask[0]                                                        0x0050B0DF  
+Value[0]                                                                 0x0050B0E3  
+PMU register w/r/self.ID                                                 0x0050B0E7  
+PMU register w/r/self.LENGTH                                             0x0050B0E9  
+Record Subtype                                                           0x0050B0ED  
+PMU register w/r/self.ID                                                 0x0050B0F1  
+PMU register w/r/self.LENGTH                                             0x0050B0F3  
+Record Subtype                                                           0x0050B0F7  
+Register address[0]                                                      0x0050B0FB  
+Bit field mask[0]                                                        0x0050B0FF  
+Value[0]                                                                 0x0050B103  
+PMU register w/r/self.ID                                                 0x0050B107  
+PMU register w/r/self.LENGTH                                             0x0050B109  
+Record Subtype                                                           0x0050B10D  
+Register address[0]                                                      0x0050B111  
+Bit field mask[0]                                                        0x0050B115  
+Value[0]                                                                 0x0050B119  
+Register address[1]                                                      0x0050B11D  
+Bit field mask[1]                                                        0x0050B121  
+Value[1]                                                                 0x0050B125  
+Register address[2]                                                      0x0050B129  
+Bit field mask[2]                                                        0x0050B12D  
+Value[2]                                                                 0x0050B131  
+Register address[3]                                                      0x0050B135  
+Bit field mask[3]                                                        0x0050B139  
+Value[3]                                                                 0x0050B13D  
+Register address[4]                                                      0x0050B141  
+Bit field mask[4]                                                        0x0050B145  
+Value[4]                                                                 0x0050B149  
+Register address[5]                                                      0x0050B14D  
+Bit field mask[5]                                                        0x0050B151  
+Value[5]                                                                 0x0050B155  
+Register address[6]                                                      0x0050B159  
+Bit field mask[6]                                                        0x0050B15D  
+Value[6]                                                                 0x0050B161  
+Register address[7]                                                      0x0050B165  
+Bit field mask[7]                                                        0x0050B169  
+Value[7]                                                                 0x0050B16D  
+Register address[8]                                                      0x0050B171  
+Bit field mask[8]                                                        0x0050B175  
+Value[8]                                                                 0x0050B179  
+Register address[9]                                                      0x0050B17D  
+Bit field mask[9]                                                        0x0050B181  
+Value[9]                                                                 0x0050B185  
+Register address[10]                                                     0x0050B189  
+Bit field mask[10]                                                       0x0050B18D  
+Value[10]                                                                0x0050B191  
+Register address[11]                                                     0x0050B195  
+Bit field mask[11]                                                       0x0050B199  
+Value[11]                                                                0x0050B19D  
+Register address[12]                                                     0x0050B1A1  
+Bit field mask[12]                                                       0x0050B1A5  
+Value[12]                                                                0x0050B1A9  
+Register address[13]                                                     0x0050B1AD  
+Bit field mask[13]                                                       0x0050B1B1  
+Value[13]                                                                0x0050B1B5  
+Register address[14]                                                     0x0050B1B9  
+Bit field mask[14]                                                       0x0050B1BD  
+Value[14]                                                                0x0050B1C1  
+Register address[15]                                                     0x0050B1C5  
+Bit field mask[15]                                                       0x0050B1C9  
+Value[15]                                                                0x0050B1CD  
+Register address[16]                                                     0x0050B1D1  
+Bit field mask[16]                                                       0x0050B1D5  
+Value[16]                                                                0x0050B1D9  
+Register address[17]                                                     0x0050B1DD  
+Bit field mask[17]                                                       0x0050B1E1  
+Value[17]                                                                0x0050B1E5  
+Register address[18]                                                     0x0050B1E9  
+Bit field mask[18]                                                       0x0050B1ED  
+Value[18]                                                                0x0050B1F1  
+Register address[19]                                                     0x0050B1F5  
+Bit field mask[19]                                                       0x0050B1F9  
+Value[19]                                                                0x0050B1FD  
+Register address[20]                                                     0x0050B201  
+Bit field mask[20]                                                       0x0050B205  
+Value[20]                                                                0x0050B209  
+Register address[21]                                                     0x0050B20D  
+Bit field mask[21]                                                       0x0050B211  
+Value[21]                                                                0x0050B215  
+Register address[22]                                                     0x0050B219  
+Bit field mask[22]                                                       0x0050B21D  
+Value[22]                                                                0x0050B221  
+PMU register w/r/self.ID                                                 0x0050B225  
+PMU register w/r/self.LENGTH                                             0x0050B227  
+Record Subtype                                                           0x0050B22B  
+PMU register w/r/self.ID                                                 0x0050B22F  
+PMU register w/r/self.LENGTH                                             0x0050B231  
+Record Subtype                                                           0x0050B235  
+PMU register w/r/self.ID                                                 0x0050B239  
+PMU register w/r/self.LENGTH                                             0x0050B23B  
+Record Subtype                                                           0x0050B23F  
+BT MPAF FRAMEWORK/self.ID                                                0x0050B243  
+BT MPAF FRAMEWORK/self.LENGTH                                            0x0050B245  
+MPAF appEnableBitMask                                                    0x0050B249  
+feature map                                                              0x0050B24D  
+MPAF NV max devinfo                                                      0x0050B251  
+MPAF TRANS MODE                                                          0x0050B252  
+MPAF PKT TYPE                                                            0x0050B253  
+mm_Sbrk_Limit                                                            0x0050B254  
+ACL Pool Configuration/self.ID                                           0x0050B258  
+ACL Pool Configuration/self.LENGTH                                       0x0050B25A  
+Host claim ACL Host to device size                                       0x0050B25E  
+ACL Host to device size                                                  0x0050B260  
+Unemployed entry                                                         0x0050B262  
+ACL Device to host size                                                  0x0050B264  
+Host Claim ACL Host to device count                                      0x0050B266  
+ACL Host to device count                                                 0x0050B267  
+ACL Device to host count                                                 0x0050B268  
+BLE ACL Pool Configuration/self.ID                                       0x0050B269  
+BLE ACL Pool Configuration/self.LENGTH                                   0x0050B26B  
+BLE Host claim ACL Host to device size                                   0x0050B26F  
+BLE ACL Host to device size                                              0x0050B271  
+BLE device claim ACL device to host size                                 0x0050B273  
+BLE ACL Device to host size                                              0x0050B275  
+BLE Host Claim ACL Host to device count                                  0x0050B277  
+BLE ACL Host to device count                                             0x0050B278  
+BLE ACL Device to host count                                             0x0050B279  
+Data/self.ID                                                             0x0050B27A  
+Data/self.LENGTH                                                         0x0050B27C  
+Address                                                                  0x0050B280  
+Data                                                                     0x0050B284  
+Data/self.ID                                                             0x0050B3A4  
+Data/self.LENGTH                                                         0x0050B3A6  
+Address                                                                  0x0050B3AA  
+Data                                                                     0x0050B3AE  
+Data/self.ID                                                             0x0050BB6E  
+Data/self.LENGTH                                                         0x0050BB70  
+Address                                                                  0x0050BB74  
+Data                                                                     0x0050BB78  
+Data/self.ID                                                             0x0050C504  
+Data/self.LENGTH                                                         0x0050C506  
+Address                                                                  0x0050C50A  
+Data                                                                     0x0050C50E  
+Function Call/self.ID                                                    0x0050C510  
+Function Call/self.LENGTH                                                0x0050C512  
+Address                                                                  0x0050C516  
