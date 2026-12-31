@@ -1,0 +1,310 @@
+  11:09:26.310    D🠈     11:09:26.310    D🠈     11:09:26.310    D🠈     11:09:26.310    D🠈     11:09:26.310    D🠈     11:09:26.310    D🠈     11:09:26.310    D🠈     11:09:26.310    D🠈     11:09:26.310    D🠈     11:09:26.310    D🠈     11:09:26.310    D🠈     11:09:26.310    D🠈     11:09:26.310    D🠈     11:09:26.310    D🠈     11:09:26.310    D🠈     11:09:26.312    D🠊     11:09:26.312    D🠊     11:09:26.312    D🠊     11:09:26.312    D🠊     11:09:26.313    D🠈     11:09:26.313    D🠈     11:09:26.313    D🠈     11:09:26.313    D🠈     11:09:26.313    D🠈     11:09:26.313    D🠈     11:09:26.313    D🠈     11:09:26.313    D🠈     11:09:26.313    D🠈     11:09:26.314    D🠈     11:09:26.314    D🠈     11:09:26.314    D🠈     11:09:26.314    D🠈     11:09:26.314    D🠈     11:09:26.314    D🠈     11:09:26.315    D🠊     11:09:26.315    D🠊     11:09:26.315    D🠊     11:09:26.315    D🠊     11:09:26.316    D🠈     11:09:26.316    D🠈     11:09:26.316    D🠈     11:09:26.316    D🠈     11:09:26.316    D🠈     11:09:26.316    D🠈     11:09:26.483    D🠈     11:09:26.483    D🠈     11:09:26.483    D🠈     11:09:26.483    D🠈     11:09:26.483    D🠈     11:09:26.483    D🠈     11:09:26.630    D🠈     11:09:26.630    D🠈     11:09:26.630    D🠈     11:09:26.630    D🠈     11:09:26.630    D🠈     11:09:26.630    D🠈     11:09:26.630    D🠈     11:09:26.632    D🠊     11:09:26.632    D🠊     11:09:26.632    D🠊     11:09:26.632    D🠊     11:09:26.632    D🠊     11:09:26.632    D🠊     11:09:26.632    D🠊     11:09:26.727    D🠈     11:09:26.727    D🠈     11:09:26.727    D🠈     11:09:26.727    D🠈     11:09:26.727    D🠈     11:09:26.727    D🠈     11:09:26.727    D🠈     11:09:26.728    D🠊     11:09:26.728    D🠊     11:09:26.728    D🠊     11:09:26.728    D🠊     11:09:26.728    D🠊     11:09:26.728    D🠊     11:09:26.728    D🠊     11:09:26.825    D🠈     11:09:26.825    D🠈     11:09:26.825    D🠈     11:09:26.825    D🠈     11:09:26.825    D🠈     11:09:26.825    D🠈     11:09:26.825    D🠈     11:09:26.825    D🠊     11:09:26.825    D🠊     11:09:26.825    D🠊     11:09:26.825    D🠊     11:09:26.825    D🠊     11:09:26.825    D🠊     11:09:26.825    D🠊     11:09:26.825    D🠊     11:09:26.825    D🠊     11:09:26.825    D🠊     11:09:26.827    D🠈     11:09:26.827    D🠈     11:09:26.827    D🠈     11:09:26.827    D🠈     11:09:26.922    D🠈     11:09:26.922    D🠈     11:09:26.922    D🠈     11:09:26.922    D🠈     11:09:26.922    D🠈     11:09:26.922    D🠈     11:09:26.922    D🠈     11:09:26.924    D🠊     11:09:26.924    D🠊     11:09:26.924    D🠊     11:09:26.924    D🠊     11:09:26.924    D🠊     11:09:26.924    D🠊     11:09:26.924    D🠊     11:09:26.924    D🠊     11:09:26.924    D🠊     11:09:27.019    D🠈     11:09:27.019    D🠈     11:09:27.019    D🠈     11:09:27.019    D🠈     11:09:27.019    D🠈     11:09:27.019    D🠈     11:09:27.019    D🠈     11:09:27.021    D🠊     11:09:27.021    D🠊     11:09:27.021    D🠊     11:09:27.021    D🠊     11:09:27.021    D🠊     11:09:27.021    D🠊     11:09:27.021    D🠊     11:09:27.022    D🠈     11:09:27.022    D🠈     11:09:27.022    D🠈     11:09:27.022    D🠈     11:09:27.117    D🠈     11:09:27.117    D🠈     11:09:27.117    D🠈     11:09:27.117    D🠈     11:09:27.117    D🠈     11:09:27.117    D🠈     11:09:27.117    D🠈     11:09:27.118    D🠊     11:09:27.118    D🠊     11:09:27.118    D🠊     11:09:27.118    D🠊     11:09:27.118    D🠊     11:09:27.118    D🠊     11:09:27.118    D🠊     11:09:27.214    D🠈     11:09:27.214    D🠈     11:09:27.214    D🠈     11:09:27.214    D🠈     11:09:27.216    D🠈     11:09:27.216    D🠈     11:09:27.216    D🠈     11:09:27.216    D🠈     11:09:27.216    D🠈     11:09:27.216    D🠈     11:09:27.216    D🠈     11:09:27.219    D🠊     11:09:27.219    D🠊     11:09:27.219    D🠊     11:09:27.219    D🠊     11:09:27.219    D🠊     11:09:27.219    D🠊     11:09:27.219    D🠊     11:09:27.219    D🠊     11:09:27.219    D🠊     11:09:27.219    D🠊     11:09:27.312    D🠈     11:09:27.312    D🠈     11:09:27.312    D🠈     11:09:27.312    D🠈     11:09:27.312    D🠈     11:09:27.312    D🠈     11:09:27.312    D🠈     11:09:27.313    D🠊     11:09:27.313    D🠊     11:09:27.313    D🠊     11:09:27.313    D🠊     11:09:27.313    D🠊     11:09:27.313    D🠊     11:09:27.313    D🠊     11:09:27.410    D🠈     11:09:27.410    D🠈     11:09:27.410    D🠈     11:09:27.410    D🠈     11:09:27.410    D🠈     11:09:27.410    D🠈     11:09:27.410    D🠈     11:09:27.411    D🠊     11:09:27.411    D🠊     11:09:27.411    D🠊     11:09:27.411    D🠊     11:09:27.411    D🠊     11:09:27.411    D🠊     11:09:27.411    D🠊     11:09:27.412    D🠈     11:09:27.412    D🠈     11:09:27.412    D🠈     11:09:27.412    D🠈     11:09:27.511    D🠈     11:09:27.511    D🠈     11:09:27.511    D🠈     11:09:27.511    D🠈     11:09:27.511    D🠈     11:09:27.511    D🠈     11:09:27.511    D🠈     11:09:27.514    D🠊     11:09:27.514    D🠊     11:09:27.514    D🠊     11:09:27.514    D🠊     11:09:27.514    D🠊     11:09:27.514    D🠊     11:09:27.514    D🠊     11:09:27.514    D🠊     11:09:27.514    D🠊     11:09:27.514    D🠊     11:09:27.515    D🠈     11:09:27.515    D🠈     11:09:27.515    D🠈     11:09:27.516    D🠈     11:09:27.516    D🠈     11:09:27.516    D🠈     11:09:27.516    D🠈     11:09:27.516    D🠈     11:09:27.525    D🠈     11:09:27.525    D🠈     11:09:27.525    D🠈     11:09:27.525    D🠈     11:09:27.525    D🠈     11:09:27.525    D🠈     11:09:27.525    D🠈     11:09:27.528    D🠊     11:09:27.528    D🠊     11:09:27.528    D🠊     11:09:27.528    D🠊     11:09:27.528    D🠊     11:09:27.528    D🠊     11:09:27.528    D🠊     11:09:27.528    D🠊     11:09:27.528    D🠊     11:09:27.528    D🠊     11:09:27.528    D🠈     11:09:27.531    D🠈     11:09:27.531    D🠈     11:09:27.531    D🠈     11:09:27.541    D🠈     11:09:27.541    D🠈     11:09:27.541    D🠈     11:09:27.541    D🠈     11:09:27.542    D🠈     11:09:27.542    D🠈     11:09:27.542    D🠈     11:09:27.543    D🠊     11:09:27.543    D🠊     11:09:27.543    D🠊     11:09:27.543    D🠊     11:09:27.543    D🠊     11:09:27.543    D🠊     11:09:27.543    D🠊     11:09:27.555    D🠈     11:09:27.555    D🠈     11:09:27.555    D🠈     11:09:27.555    D🠈     11:09:27.555    D🠈     11:09:27.555    D🠈     11:09:27.558    D🠊     11:09:27.558    D🠊     11:09:27.558    D🠊     11:09:27.558    D🠊     11:09:27.558    D🠊     11:09:27.558    D🠊     11:09:27.558    D🠈     11:09:27.558    D🠈     11:09:27.558    D🠈     11:09:27.558    D🠈     11:09:27.654    D🠈     11:09:27.654    D🠈     11:09:27.654    D🠈     11:09:27.654    D🠈     11:09:27.654    D🠈     11:09:27.654    D🠈     11:09:27.654    D🠈     11:09:27.654    D🠈     11:09:27.702    D🠈     11:09:27.702    D🠈     11:09:27.702    D🠈     11:09:27.702    D🠈     11:09:27.702    D🠈     11:09:27.703    D🠊     11:09:27.703    D🠊     11:09:27.704    D🠊     11:09:27.704    D🠊     11:09:27.704    D🠊     11:09:27.741    D🠈     11:09:27.741    D🠈     11:09:27.741    D🠈     11:09:27.741    D🠈     11:09:27.800    D🠈     11:09:27.800    D🠈     11:09:27.800    D🠈     11:09:27.800    D🠈     11:09:27.800    D🠈     11:09:27.800    D🠈     11:09:27.800    D🠈     11:09:27.800    D🠈     11:09:27.991    D🠈     11:09:27.991    D🠈     11:09:27.991    D🠈     11:09:27.991    D🠈   HCI_RAW Event Data: 
+    0000: 0a 00 40 00 01 01 93 aa ae 7b 9f 75 00 00 00 00   ..@........u.... 
+    0010: 00 00 00 00 00 00 00 00 27 00 00 00 f4 01 01      ........'......  
+RCVD [5] Event from HCI. HCI_BLE_Event: HCI_BLE_Enhanced_Conn_Complete_Event (Code: 0x3e Len: 31) 
+                                  Status : 0 (0x00) 
+                       Connection Handle : 64 (0x0040) 
+      Role (0 = central, 1 = peripheral) : 1 (0x01) 
+                       Peer Address Type : Random (01) 
+                            Peer Address : 75-9f-7b-ae-aa-93 
+        Local_Resolvable_Private_Address : 00-00-00-00-00-00 
+         Peer_Resolvable_Private_Address : 00-00-00-00-00-00 
+                           Conn Interval : 39 (0x0027) 
+                            Conn Latency : 0 (0x0000) 
+                     Supervision Timeout : 500 (0x01f4) 
+                          Clock Accuracy : 1 (0x01) 
+HCI_RAW Command Data: 
+    0000: 40 00                                             @.               
+SENT [5] Command to HCI.  Name: HCI_LE_Read_Remote_Feature_Support (Code: 0x2016 Len: 2) 
+                       Connection Handle : 64 (0x0040) 
+HCI_RAW Event Data: 
+    0000: 14 40 00 01                                       .@..             
+RCVD [5] Event from HCI. HCI_BLE_Event: HCI_BLE_Channel_Selection_Algorithm_Event (Code: 0x3e Len: 4) 
+                       Connection Handle : 64 (0x0040) 
+                   Channel Sel Algorithm : 1 (0x01) 
+HCI_RAW Event Data: 
+    0000: 55 00 00 40 00                                    U..@.            
+RCVD [5] Event from HCI. HCI_Vendor_Specific (Code: 0xff  Len: 5) 
+                              Parameters : 55 00 00 40 00  
+HCI_RAW Event Data: 
+    0000: 00 01 16 20                                       ...              
+RCVD [5] Event from HCI. HCI_Command_Status (Code: 0x0f  Len: 4) 
+                                  Status : Success (0x00) 
+                     Num HCI Cmd Packets : 1 (0x01) 
+                                Cmd Code : 0x2016  (HCI_LE_Read_Remote_Feature_Support) 
+HCI_RAW Command Data: 
+    0000: 00                                                .                
+SENT [5] Command to HCI.  Name: HCI_LE_Set_Address_Resolution_Enable_Command (Code: 0x202d Len: 1) 
+               Address Resolution Enable : Disabled (00) 
+HCI_RAW Event Data: 
+    0000: 01 2d 20 00                                       .- .             
+RCVD [5] Event from HCI. HCI_Command_Complete (Code: 0x0e  Len: 4) 
+                     Num HCI Cmd Packets : 1 (0x01) 
+                                Cmd Code : 0x202d  (HCI_LE_Set_Address_Resolution_Enable_Command) 
+                                  Status : Success (0x00) 
+HCI_RAW Event Data: 
+    0000: 04 00 40 00 7d fd ff f7 ff 05 00 82               ..@.........     
+RCVD [5] Event from HCI. HCI_BLE_Event: HCI_BLE_Read_Remote_Feature_Support_Complete_Event (Code: 0x3e Len: 12) 
+                                  Status : 0 (0x00) 
+                       Connection Handle : 64 (0x0040) 
+                             Featrue Set : 7d fd ff f7 ff 05 00 82  
+RCVD - HCI_RAW ACL Data : 
+    0000: 07 00 04 00 08 01 00 ff ff 01 2a                  ..........*      
+RCVD [5] ACL Data from HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 11  Data: 0x07 0x00 0x04 ... 
+ATT RECV REQUEST. len:6  Name: Read By Type Request (0x08) 
+                         Starting Handle : 1 (0x0001) 
+                           Ending Handle : 65535 (0xffff) 
+                                    UUID : 10753 (0x2a01) 
+SENT - HCI_RAW ACL Data : 
+    0000: 06 00 04 00 09 04 05 00 00 00                     ..........       
+SENT [5] ACL Data to HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 10  Data: 0x06 0x00 0x04 ... 
+ATT SEND RESPONSE. len:5  Name: Read By Type Response (0x09) 
+                            Value Length : 4 (0x04) 
+                             Attr Handle : 5 (0x0005) 
+                              Attr Value : 00 00  
+RCVD - HCI_RAW ACL Data : 
+    0000: 07 00 04 00 08 01 00 ff ff 2a 2b                  .........*+      
+RCVD [5] ACL Data from HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 11  Data: 0x07 0x00 0x04 ... 
+ATT RECV REQUEST. len:6  Name: Read By Type Request (0x08) 
+                         Starting Handle : 1 (0x0001) 
+                           Ending Handle : 65535 (0xffff) 
+                                    UUID : 11050 (0x2b2a) 
+SENT - HCI_RAW ACL Data : 
+    0000: 05 00 04 00 01 08 01 00 0a                        .........        
+SENT [5] ACL Data to HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 9  Data: 0x05 0x00 0x04 ... 
+ATT SEND RESPONSE. len:4  Name: Error Response (0x01) 
+                 Request Opcode in Error : Read By Type Request (0x08)  
+                        Attribute Handle : 1 (0x0001) 
+                             Status Code : Attribute Not Found (0x0a) 
+RCVD - HCI_RAW ACL Data : 
+    0000: 07 00 04 00 10 01 00 ff ff 00 28                  ..........(      
+RCVD [5] ACL Data from HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 11  Data: 0x07 0x00 0x04 ... 
+ATT RECV REQUEST. len:6  Name: Read By Group Type Request (0x10) 
+                         Starting Handle : 1 (0x0001) 
+                           Ending Handle : 65535 (0xffff) 
+                                    UUID : 10240 (0x2800) 
+SENT - HCI_RAW ACL Data : 
+    0000: 0e 00 04 00 11 06 01 00 05 00 00 18 06 00 06 00   ................ 
+    0010: 01 18                                             ..               
+SENT [5] ACL Data to HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 18  Data: 0x0e 0x00 0x04 ... 
+ATT SEND RESPONSE. len:13  Name: Read By Group Type Response (0x11) 
+                   Handle Value Pair Len :6 
+                             Group Range : [0x0001 ~ 0x0005] 
+                                   Value : 00 18  
+                             Group Range : [0x0006 ~ 0x0006] 
+                                   Value : 01 18  
+HCI_RAW Event Data: 
+    0000: 01 40 00 02 00                                    .@...            
+RCVD [5] Event from HCI. HCI_Number_Of_Completed_Packets (Code: 0x13  Len: 5) 
+                                       0 : 64 (0x0040) - 2 
+RCVD - HCI_RAW ACL Data : 
+    0000: 07 00 04 00 10 07 00 ff ff 00 28                  ..........(      
+RCVD [5] ACL Data from HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 11  Data: 0x07 0x00 0x04 ... 
+ATT RECV REQUEST. len:6  Name: Read By Group Type Request (0x10) 
+                         Starting Handle : 7 (0x0007) 
+                           Ending Handle : 65535 (0xffff) 
+                                    UUID : 10240 (0x2800) 
+SENT - HCI_RAW ACL Data : 
+    0000: 16 00 04 00 11 14 07 00 0c 00 83 c3 54 15 c7 55   ............T..U 
+    0010: 38 89 2b 4d 46 a2 ab 8c 2b 87                     8.+MF...+.       
+SENT [5] ACL Data to HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 26  Data: 0x16 0x00 0x04 ... 
+ATT SEND RESPONSE. len:21  Name: Read By Group Type Response (0x11) 
+                   Handle Value Pair Len :20 
+                             Group Range : [0x0007 ~ 0x000c] 
+                                   Value : 83 c3 54 15 c7 55 38 89  
+                                         : 2b 4d 46 a2 ab 8c 2b 87  
+RCVD - HCI_RAW ACL Data : 
+    0000: 07 00 04 00 10 0d 00 ff ff 00 28                  ..........(      
+RCVD [5] ACL Data from HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 11  Data: 0x07 0x00 0x04 ... 
+ATT RECV REQUEST. len:6  Name: Read By Group Type Request (0x10) 
+                         Starting Handle : 13 (0x000d) 
+                           Ending Handle : 65535 (0xffff) 
+                                    UUID : 10240 (0x2800) 
+SENT - HCI_RAW ACL Data : 
+    0000: 05 00 04 00 01 10 0d 00 0a                        .........        
+SENT [5] ACL Data to HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 9  Data: 0x05 0x00 0x04 ... 
+ATT SEND RESPONSE. len:4  Name: Error Response (0x01) 
+                 Request Opcode in Error : Read By Group Type Request (0x10)  
+                        Attribute Handle : 13 (0x000d) 
+                             Status Code : Attribute Not Found (0x0a) 
+HCI_RAW Event Data: 
+    0000: 01 40 00 02 00                                    .@...            
+RCVD [5] Event from HCI. HCI_Number_Of_Completed_Packets (Code: 0x13  Len: 5) 
+                                       0 : 64 (0x0040) - 2 
+RCVD - HCI_RAW ACL Data : 
+    0000: 07 00 04 00 08 01 00 05 00 02 28                  ..........(      
+RCVD [5] ACL Data from HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 11  Data: 0x07 0x00 0x04 ... 
+ATT RECV REQUEST. len:6  Name: Read By Type Request (0x08) 
+                         Starting Handle : 1 (0x0001) 
+                           Ending Handle : 5 (0x0005) 
+                                    UUID : 10242 (0x2802) 
+SENT - HCI_RAW ACL Data : 
+    0000: 05 00 04 00 01 08 01 00 0a                        .........        
+SENT [5] ACL Data to HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 9  Data: 0x05 0x00 0x04 ... 
+ATT SEND RESPONSE. len:4  Name: Error Response (0x01) 
+                 Request Opcode in Error : Read By Type Request (0x08)  
+                        Attribute Handle : 1 (0x0001) 
+                             Status Code : Attribute Not Found (0x0a) 
+HCI_RAW Event Data: 
+    0000: 01 40 00 02 00                                    .@...            
+RCVD [5] Event from HCI. HCI_Number_Of_Completed_Packets (Code: 0x13  Len: 5) 
+                                       0 : 64 (0x0040) - 2 
+RCVD - HCI_RAW ACL Data : 
+    0000: 07 00 04 00 08 01 00 05 00 03 28                  ..........(      
+RCVD [5] ACL Data from HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 11  Data: 0x07 0x00 0x04 ... 
+ATT RECV REQUEST. len:6  Name: Read By Type Request (0x08) 
+                         Starting Handle : 1 (0x0001) 
+                           Ending Handle : 5 (0x0005) 
+                                    UUID : 10243 (0x2803) 
+SENT - HCI_RAW ACL Data : 
+    0000: 10 00 04 00 09 07 02 00 02 03 00 00 2a 04 00 02   ............*... 
+    0010: 05 00 01 2a                                       ...*             
+SENT [5] ACL Data to HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 20  Data: 0x10 0x00 0x04 ... 
+ATT SEND RESPONSE. len:15  Name: Read By Type Response (0x09) 
+                            Value Length : 7 (0x07) 
+                             Attr Handle : 2 (0x0002) 
+                              Attr Value : 02 03 00 00 2a  
+                             Attr Handle : 4 (0x0004) 
+                              Attr Value : 02 05 00 01 2a  
+RCVD - HCI_RAW ACL Data : 
+    0000: 07 00 04 00 08 05 00 05 00 03 28                  ..........(      
+RCVD [5] ACL Data from HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 11  Data: 0x07 0x00 0x04 ... 
+ATT RECV REQUEST. len:6  Name: Read By Type Request (0x08) 
+                         Starting Handle : 5 (0x0005) 
+                           Ending Handle : 5 (0x0005) 
+                                    UUID : 10243 (0x2803) 
+SENT - HCI_RAW ACL Data : 
+    0000: 05 00 04 00 01 08 05 00 0a                        .........        
+SENT [5] ACL Data to HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 9  Data: 0x05 0x00 0x04 ... 
+ATT SEND RESPONSE. len:4  Name: Error Response (0x01) 
+                 Request Opcode in Error : Read By Type Request (0x08)  
+                        Attribute Handle : 5 (0x0005) 
+                             Status Code : Attribute Not Found (0x0a) 
+RCVD - HCI_RAW ACL Data : 
+    0000: 07 00 04 00 08 07 00 0c 00 02 28                  ..........(      
+RCVD [5] ACL Data from HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 11  Data: 0x07 0x00 0x04 ... 
+ATT RECV REQUEST. len:6  Name: Read By Type Request (0x08) 
+                         Starting Handle : 7 (0x0007) 
+                           Ending Handle : 12 (0x000c) 
+                                    UUID : 10242 (0x2802) 
+SENT - HCI_RAW ACL Data : 
+    0000: 05 00 04 00 01 08 07 00 0a                        .........        
+SENT [5] ACL Data to HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 9  Data: 0x05 0x00 0x04 ... 
+ATT SEND RESPONSE. len:4  Name: Error Response (0x01) 
+                 Request Opcode in Error : Read By Type Request (0x08)  
+                        Attribute Handle : 7 (0x0007) 
+                             Status Code : Attribute Not Found (0x0a) 
+HCI_RAW Event Data: 
+    0000: 01 40 00 02 00                                    .@...            
+RCVD [5] Event from HCI. HCI_Number_Of_Completed_Packets (Code: 0x13  Len: 5) 
+                                       0 : 64 (0x0040) - 2 
+RCVD - HCI_RAW ACL Data : 
+    0000: 07 00 04 00 08 07 00 0c 00 03 28                  ..........(      
+RCVD [5] ACL Data from HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 11  Data: 0x07 0x00 0x04 ... 
+ATT RECV REQUEST. len:6  Name: Read By Type Request (0x08) 
+                         Starting Handle : 7 (0x0007) 
+                           Ending Handle : 12 (0x000c) 
+                                    UUID : 10243 (0x2803) 
+SENT - HCI_RAW ACL Data : 
+    0000: 17 00 04 00 09 15 08 00 0e 09 00 64 8a e5 4c 1f   ...........d..L. 
+    0010: e8 f5 ac bb 4a 44 92 e0 49 1d 98                  ....JD..I..      
+SENT [5] ACL Data to HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 27  Data: 0x17 0x00 0x04 ... 
+ATT SEND RESPONSE. len:22  Name: Read By Type Response (0x09) 
+                            Value Length : 21 (0x15) 
+                             Attr Handle : 8 (0x0008) 
+                              Attr Value : 0e 09 00 64 8a e5 4c 1f  
+                                         : e8 f5 ac bb 4a 44 92 e0  
+                                         : 49 1d 98  
+HCI_RAW Event Data: 
+    0000: 03 00 40 00 06 00 00 00 f4 01                     ..@.......       
+RCVD [5] Event from HCI. HCI_BLE_Event: HCI_BLE_LL_Connection_Update_Complete_Event (Code: 0x3e Len: 10) 
+                                  Status : 0 (0x00) 
+                       Connection Handle : 64 (0x0040) 
+                           Conn Interval : 6 (0x0006) 
+                            Conn Latency : 0 (0x0000) 
+                            Conn Timeout : 500 (0x01f4) 
+RCVD - HCI_RAW ACL Data : 
+    0000: 07 00 04 00 08 09 00 0c 00 03 28                  ..........(      
+RCVD [5] ACL Data from HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 11  Data: 0x07 0x00 0x04 ... 
+ATT RECV REQUEST. len:6  Name: Read By Type Request (0x08) 
+                         Starting Handle : 9 (0x0009) 
+                           Ending Handle : 12 (0x000c) 
+                                    UUID : 10243 (0x2803) 
+SENT - HCI_RAW ACL Data : 
+    0000: 17 00 04 00 09 15 0a 00 12 0b 00 ec 03 92 5c bc   ..............\. 
+    0010: 20 01 a6 3b 41 6f 28 fb 7b 02 26                   ..;Ao(...&      
+SENT [5] ACL Data to HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 27  Data: 0x17 0x00 0x04 ... 
+ATT SEND RESPONSE. len:22  Name: Read By Type Response (0x09) 
+                            Value Length : 21 (0x15) 
+                             Attr Handle : 10 (0x000a) 
+                              Attr Value : 12 0b 00 ec 03 92 5c bc  
+                                         : 20 01 a6 3b 41 6f 28 fb  
+                                         : 7b 02 26  
+HCI_RAW Event Data: 
+    0000: 01 40 00 02 00                                    .@...            
+RCVD [5] Event from HCI. HCI_Number_Of_Completed_Packets (Code: 0x13  Len: 5) 
+                                       0 : 64 (0x0040) - 2 
+RCVD - HCI_RAW ACL Data : 
+    0000: 07 00 04 00 08 0b 00 0c 00 03 28                  ..........(      
+RCVD [5] ACL Data from HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 11  Data: 0x07 0x00 0x04 ... 
+ATT RECV REQUEST. len:6  Name: Read By Type Request (0x08) 
+                         Starting Handle : 11 (0x000b) 
+                           Ending Handle : 12 (0x000c) 
+                                    UUID : 10243 (0x2803) 
+SENT - HCI_RAW ACL Data : 
+    0000: 05 00 04 00 01 08 0b 00 0a                        .........        
+SENT [5] ACL Data to HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 9  Data: 0x05 0x00 0x04 ... 
+ATT SEND RESPONSE. len:4  Name: Error Response (0x01) 
+                 Request Opcode in Error : Read By Type Request (0x08)  
+                        Attribute Handle : 11 (0x000b) 
+                             Status Code : Attribute Not Found (0x0a) 
+RCVD - HCI_RAW ACL Data : 
+    0000: 05 00 04 00 04 0c 00 0c 00                        .........        
+RCVD [5] ACL Data from HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 9  Data: 0x05 0x00 0x04 ... 
+ATT RECV REQUEST. len:4  Name: Find Information Request (0x04) 
+                         Starting Handle : 12 (0x000c) 
+                           Ending Handle : 12 (0x000c) 
+SENT - HCI_RAW ACL Data : 
+    0000: 06 00 04 00 05 01 0c 00 02 29                     .........)       
+SENT [5] ACL Data to HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 10  Data: 0x06 0x00 0x04 ... 
+ATT SEND RESPONSE. len:5  Name: Read Information Response (0x05) 
+                                   Flags : 16 bits UUID (0x01) 
+                        Information Data : [handle: 0x000c, UUID: 0x2902 ] 
+HCI_RAW Event Data: 
+    0000: 01 40 00 02 00                                    .@...            
+RCVD [5] Event from HCI. HCI_Number_Of_Completed_Packets (Code: 0x13  Len: 5) 
+                                       0 : 64 (0x0040) - 2 
+HCI_RAW Event Data: 
+    0000: 03 00 40 00 27 00 00 00 f4 01                     ..@.'.....       
+RCVD [5] Event from HCI. HCI_BLE_Event: HCI_BLE_LL_Connection_Update_Complete_Event (Code: 0x3e Len: 10) 
+                                  Status : 0 (0x00) 
+                       Connection Handle : 64 (0x0040) 
+                           Conn Interval : 39 (0x0027) 
+                            Conn Latency : 0 (0x0000) 
+                            Conn Timeout : 500 (0x01f4) 
+RCVD - HCI_RAW ACL Data : 
+    0000: 03 00 04 00 02 05 02                              .......          
+RCVD [5] ACL Data from HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 7  Data: 0x03 0x00 0x04 ... 
+ATT RECV REQUEST. len:2  Name: MTU Exchange Request (0x02) 
+                                  RX MTU : 517 (0x0205) 
+SENT - HCI_RAW ACL Data : 
+    0000: 03 00 04 00 03 05 02                              .......          
+SENT [5] ACL Data to HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 7  Data: 0x03 0x00 0x04 ... 
+ATT SEND RESPONSE. len:2  Name: MTU Exchange Response (0x03) 
+                                  RX MTU : 517 (0x0205) 
+HCI_RAW Event Data: 
+    0000: 01 40 00 01 00                                    .@...            
+RCVD [5] Event from HCI. HCI_Number_Of_Completed_Packets (Code: 0x13  Len: 5) 
+                                       0 : 64 (0x0040) - 1 
+HCI_RAW Event Data: 
+    0000: 07 40 00 fb 00 48 08 fb 00 48 08                  .@...H...H.      
+RCVD [5] Event from HCI. HCI_BLE_Event: HCI_BLE_Data_Length_Change_Event (Code: 0x3e Len: 11) 
+                       Connection Handle : 64 (0x0040) 
+                           Max TX Octets : 251 (0x00fb) 
+                             Max TX Time : 2120 (0x0848) 
+                           Max RX Octets : 251 (0x00fb) 
+                             Max RX Time : 2120 (0x0848) 
+HCI_RAW Event Data: 
+    0000: 01 40 00 01 00                                    .@...            
+RCVD [5] Event from HCI. HCI_Number_Of_Completed_Packets (Code: 0x13  Len: 5) 
+                                       0 : 64 (0x0040) - 1 

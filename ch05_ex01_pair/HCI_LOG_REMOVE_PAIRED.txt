@@ -1,0 +1,10 @@
+0   11:15:43.836    D🠊   HCI CMD   HCI_RAW Command Data: 
+1   11:15:43.836    D🠊   HCI CMD       0000: 00                                                .                
+2   11:15:43.836    D🠊   HCI CMD   SENT [5] Command to HCI.  Name: HCI_LE_Write_Advertising_Enable (Code: 0x200a Len: 1) 
+3   11:15:43.836    D🠊   HCI CMD                         Advertising Enable : Disabled (00) 
+4   11:15:43.846    D🠈   HCI EVT   HCI_RAW Event Data: 
+5   11:15:43.846    D🠈   HCI EVT       0000: 01 0a 20 00                                       .. .             
+6   11:15:43.846    D🠈   HCI EVT   RCVD [5] Event from HCI. HCI_Command_Complete (Code: 0x0e  Len: 4) 
+7   11:15:43.846    D🠈   HCI EVT                        Num HCI Cmd Packets : 1 (0x01) 
+8   11:15:43.846    D🠈   HCI EVT                                   Cmd Code : 0x200a  (HCI_LE_Write_Advertising_Enable) 
+9   11:15:43.846    D🠈   HCI EVT                                     Status : Success (0x00) 

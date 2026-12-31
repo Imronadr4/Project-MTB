@@ -1,0 +1,81 @@
+0   11:14:57.891    D🠈   HCI ACL   RCVD - HCI_RAW ACL Data : 
+1   11:14:57.891    D🠈   HCI ACL       0000: 07 00 04 00 10 01 00 ff ff 00 28                  ..........(      
+2   11:14:57.891    D🠈   HCI ACL   RCVD [5] ACL Data from HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 11  Data: 0x07 0x00 0x04 ... 
+3   11:14:57.891    D🠈   HCI ACL   ATT RECV REQUEST. len:6  Name: Read By Group Type Request (0x10) 
+4   11:14:57.891    D🠈   HCI ACL                            Starting Handle : 1 (0x0001) 
+5   11:14:57.891    D🠈   HCI ACL                              Ending Handle : 65535 (0xffff) 
+6   11:14:57.891    D🠈   HCI ACL                                       UUID : 10240 (0x2800) 
+7   11:14:57.893    D🠊   HCI ACL   SENT - HCI_RAW ACL Data : 
+8   11:14:57.893    D🠊   HCI ACL       0000: 0e 00 04 00 11 06 01 00 05 00 00 18 06 00 06 00   ................ 
+9   11:14:57.893    D🠊   HCI ACL       0010: 01 18                                             ..               
+10   11:14:57.893    D🠊   HCI ACL   SENT [5] ACL Data to HCI. Handle: 0x040  Boundary: 2  Brdcst: 0  Len: 18  Data: 0x0e 0x00 0x04 ... 
+11   11:14:57.893    D🠊   HCI EVT   ATT SEND RESPONSE. len:13  Name: Read By Group Type Response (0x11) 
+12   11:14:57.893    D🠊   HCI EVT                      Handle Value Pair Len :6 
+13   11:14:57.893    D🠊   HCI EVT                                Group Range : [0x0001 ~ 0x0005] 
+14   11:14:57.893    D🠊   HCI EVT                                      Value : 00 18  
+15   11:14:57.893    D🠊   HCI EVT                                Group Range : [0x0006 ~ 0x0006] 
+16   11:14:57.894    D🠊   HCI EVT                                      Value : 01 18  
+17   11:14:58.116    D🠈   HCI EVT   HCI_RAW Event Data: 
+18   11:14:58.117    D🠈   HCI EVT       0000: 01 40 00 01 00                                    .@...            
+19   11:14:58.117    D🠈   HCI EVT   RCVD [5] Event from HCI. HCI_Number_Of_Completed_Packets (Code: 0x13  Len: 5) 
+20   11:14:58.117    D🠈   HCI EVT                                          0 : 64 (0x0040) - 1 
+21   11:14:58.189    D🠈   HCI EVT   HCI_RAW Event Data: 
+22   11:14:58.189    D🠈   HCI EVT       0000: 03 00 40 00 06 00 00 00 f4 01                     ..@.......       
+23   11:14:58.189    D🠈   HCI EVT   RCVD [5] Event from HCI. HCI_BLE_Event: HCI_BLE_LL_Connection_Update_Complete_Event (Code: 0x3e Len: 10) 
+24   11:14:58.189    D🠈   HCI EVT                                     Status : 0 (0x00) 
+25   11:14:58.189    D🠈   HCI EVT                          Connection Handle : 64 (0x0040) 
+26   11:14:58.189    D🠈   HCI EVT                              Conn Interval : 6 (0x0006) 
+27   11:14:58.189    D🠈   HCI EVT                               Conn Latency : 0 (0x0000) 
+28   11:14:58.189    D🠈   HCI EVT                               Conn Timeout : 500 (0x01f4) 
+29   11:14:58.278    D🠈   HCI EVT   HCI_RAW Event Data: 
+30   11:14:58.278    D🠈   HCI EVT       0000: 03 00 40 00 27 00 00 00 f4 01                     ..@.'.....       
+31   11:14:58.278    D🠈   HCI EVT   RCVD [5] Event from HCI. HCI_BLE_Event: HCI_BLE_LL_Connection_Update_Complete_Event (Code: 0x3e Len: 10) 
+32   11:14:58.278    D🠈   HCI EVT                                     Status : 0 (0x00) 
+33   11:14:58.278    D🠈   HCI EVT                          Connection Handle : 64 (0x0040) 
+34   11:14:58.278    D🠈   HCI EVT                              Conn Interval : 39 (0x0027) 
+35   11:14:58.278    D🠈   HCI EVT                               Conn Latency : 0 (0x0000) 
+36   11:14:58.278    D🠈   HCI EVT                               Conn Timeout : 500 (0x01f4) 
+37   11:14:58.864    D🠈   HCI EVT   HCI_RAW Event Data: 
+38   11:14:58.864    D🠈   HCI EVT       0000: 00 40 00 13                                       .@..             
+39   11:14:58.864    D🠈   HCI EVT   RCVD [5] Event from HCI. HCI_Disconnection_Complete (Code: 0x05  Len: 4) 
+40   11:14:58.864    D🠈   HCI EVT                                     Status : Success (0x00) 
+41   11:14:58.864    D🠈   HCI EVT                          Connection Handle : 64 (0x0040) 
+42   11:14:58.864    D🠈   HCI EVT                                     Reason : 19 (0x13) 
+43   11:14:58.864    D🠈   HCI EVT                                              Remote User Terminated Connection 
+44   11:14:58.873    D🠊   HCI CMD   HCI_RAW Command Data: 
+45   11:14:58.873    D🠊   HCI CMD       0000: 30 00 30 00 00 01 00 00 00 00 00 00 00 07 00      0.0............  
+46   11:14:58.873    D🠊   HCI CMD   SENT [5] Command to HCI.  Name: HCI_LE_Write_Advertising_Parameters (Code: 0x2006 Len: 15) 
+47   11:14:58.873    D🠊   HCI CMD                           Adv Interval Min : 48 (0x0030) 
+48   11:14:58.873    D🠊   HCI CMD                           Adv Interval Max : 48 (0x0030) 
+49   11:14:58.873    D🠊   HCI CMD                           Advertising Type : Connectable Undirected (00) 
+50   11:14:58.873    D🠊   HCI CMD                           Address Type Own : Random (01) 
+51   11:14:58.873    D🠊   HCI CMD                          Peer Address Type : Public (00) 
+52   11:14:58.873    D🠊   HCI CMD                              Peer Address  : 00-00-00-00-00-00 
+53   11:14:58.873    D🠊   HCI CMD                    Advertising Channel Map : Channel 37 |Channel 38 | Channel 39  (0x07) 
+54   11:14:58.873    D🠊   HCI CMD                  Advertising Filter Policy : Scan Request All, Connect Request All (0x00) 
+55   11:14:58.885    D🠈   HCI EVT   HCI_RAW Event Data: 
+56   11:14:58.885    D🠈   HCI EVT       0000: 01 06 20 00                                       .. .             
+57   11:14:58.885    D🠈   HCI EVT   RCVD [5] Event from HCI. HCI_Command_Complete (Code: 0x0e  Len: 4) 
+58   11:14:58.885    D🠈   HCI EVT                        Num HCI Cmd Packets : 1 (0x01) 
+59   11:14:58.885    D🠈   HCI EVT                                   Cmd Code : 0x2006  (HCI_LE_Write_Advertising_Parameters) 
+60   11:14:58.885    D🠈   HCI EVT                                     Status : Success (0x00) 
+61   11:14:58.885    D🠊   HCI CMD   HCI_RAW Command Data: 
+62   11:14:58.885    D🠊   HCI CMD       0000: 01                                                .                
+63   11:14:58.885    D🠊   HCI CMD   SENT [5] Command to HCI.  Name: HCI_LE_Set_Address_Resolution_Enable_Command (Code: 0x202d Len: 1) 
+64   11:14:58.885    D🠊   HCI CMD                  Address Resolution Enable : Enabled (01) 
+65   11:14:58.887    D🠈   HCI EVT   HCI_RAW Event Data: 
+66   11:14:58.887    D🠈   HCI EVT       0000: 01 2d 20 00                                       .- .             
+67   11:14:58.887    D🠈   HCI EVT   RCVD [5] Event from HCI. HCI_Command_Complete (Code: 0x0e  Len: 4) 
+68   11:14:58.887    D🠈   HCI EVT                        Num HCI Cmd Packets : 1 (0x01) 
+69   11:14:58.887    D🠈   HCI EVT                                   Cmd Code : 0x202d  (HCI_LE_Set_Address_Resolution_Enable_Command) 
+70   11:14:58.887    D🠈   HCI EVT                                     Status : Success (0x00) 
+71   11:14:58.888    D🠊   HCI CMD   HCI_RAW Command Data: 
+72   11:14:58.888    D🠊   HCI CMD       0000: 01                                                .                
+73   11:14:58.888    D🠊   HCI CMD   SENT [5] Command to HCI.  Name: HCI_LE_Write_Advertising_Enable (Code: 0x200a Len: 1) 
+74   11:14:58.888    D🠊   HCI CMD                         Advertising Enable : Enabled (01) 
+75   11:14:58.889    D🠈   HCI EVT   HCI_RAW Event Data: 
+76   11:14:58.889    D🠈   HCI EVT       0000: 01 0a 20 00                                       .. .             
+77   11:14:58.889    D🠈   HCI EVT   RCVD [5] Event from HCI. HCI_Command_Complete (Code: 0x0e  Len: 4) 
+78   11:14:58.889    D🠈   HCI EVT                        Num HCI Cmd Packets : 1 (0x01) 
+79   11:14:58.889    D🠈   HCI EVT                                   Cmd Code : 0x200a  (HCI_LE_Write_Advertising_Enable) 
+80   11:14:58.889    D🠈   HCI EVT                                     Status : Success (0x00) 
