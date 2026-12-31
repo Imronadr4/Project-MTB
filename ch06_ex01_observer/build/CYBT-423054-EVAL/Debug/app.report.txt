@@ -1,0 +1,19 @@
+
+Patch code starts at    0x270400 (RAM address)
+Patch code ends at      0x279B98 (RAM address)
+Patch ram starts at     0x2129AC (RAM address)
+Patch ram ends at       0x212EEC (RAM address)
+
+Application memory usage:
+               .text     SRAM start 0x212EEC, end 0x213224, size 824
+             .rodata     SRAM start 0x213224, end 0x21433D, size 4377
+               .data     SRAM start 0x214340, end 0x214348, size 8
+                .bss     SRAM start 0x214348, end 0x21434A, size 2
+              .setup     SRAM start 0x21434C, end 0x2143D8, size 140
+  ram (SRAM): used 0x212EEC - 0x2143D8 size (5356)
+  ram (SRAM): free 0x2143D8 - 0x26FC00 size (374824) (not including dynamic allocations)
+  Total application footprint 5356 (0x14EC)
+
+Flash mapping: start 0x500000 end 0x600000 length 1048576 (0x100000)
+DS available 1036288 (0x0FD000) start 0x00503000 end 0x00600000
+
