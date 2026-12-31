@@ -1,0 +1,192 @@
+PENJELASAN PROGRAM app.c
+Contoh: Type2/ch03_ex01_ble
+
+GAMBARAN UMUM
+Program ini menginisialisasi Bluetooth Low Energy (BLE), membuat perangkat dapat ditemukan melalui advertising, lalu menangani koneksi dan permintaan baca/tulis GATT. Nilai characteristic GATT digunakan untuk mengendalikan LED.
+
+1. HEADER FILE
+
+Baris #include memasukkan deklarasi dari header agar fungsi, tipe data, macro, dan variabel yang digunakan dikenali compiler.
+
+- app_bt_cfg.h: konfigurasi Bluetooth yang diberikan saat Bluetooth stack dimulai.
+- sparcommon.h: definisi umum platform dan SDK.
+- wiced_bt_dev.h, wiced_bt_stack.h, dan header Bluetooth lainnya: API pengelolaan perangkat dan Bluetooth stack.
+- wiced_bt_trace.h: macro untuk mencetak log debug.
+- wiced_platform.h, wiced_rtos.h, wiced_transport.h: API platform, RTOS, dan transport.
+- cycfg.h dan cycfg_gatt_db.h: konfigurasi perangkat serta database GATT yang dibuat oleh alat konfigurasi proyek.
+- app_bt_utils.h: deklarasi fungsi bantuan untuk menampilkan nama event dan status Bluetooth.
+
+2. MACRO DAN KONSTANTA
+
+#define membuat nama pengganti untuk nilai tetap. Contoh:
+
+#define SLEEP_100MS (100)
+#define PWM_FREQUENCY (1000)
+
+Saat kompilasi, penggunaan SLEEP_100MS diganti dengan nilai 100. Konstanta SLEEP_* dan PWM disiapkan untuk latihan berikutnya. Dalam file ini beberapa konstanta belum digunakan karena bagian konfigurasi PWM masih TODO Ex 02.
+
+3. FUNCTION PROTOTYPES
+
+Prototype adalah deklarasi bentuk fungsi sebelum definisi fungsi ditulis. Prototype memberi tahu compiler nama fungsi, tipe nilai yang dikembalikan, dan parameter yang diterima.
+
+Contoh:
+
+static wiced_bt_gatt_status_t app_gatt_callback(...);
+
+Fungsi app_gatt_callback mengembalikan status GATT. Kata static membatasi fungsi agar hanya dapat digunakan dari file app.c ini.
+
+Fungsi penting yang dideklarasikan:
+- app_bt_management_callback: menangani event pengelolaan Bluetooth.
+- app_gatt_callback: menangani event koneksi serta baca/tulis GATT.
+- app_gatt_get_value: membaca nilai attribute GATT.
+- app_gatt_set_value: menulis nilai attribute GATT.
+- app_set_advertisement_data: menyiapkan isi advertising.
+
+4. application_start()
+
+void application_start(void)
+
+void berarti fungsi ini tidak mengembalikan nilai. application_start dipanggil oleh kerangka aplikasi saat perangkat mulai.
+
+Urutannya:
+1. #if memeriksa saat kompilasi apakah fitur trace aktif.
+2. Jika trace aktif, wiced_set_debug_uart mengarahkan log debug ke UART yang sesuai.
+3. WICED_BT_TRACE mencetak pesan bahwa aplikasi mulai.
+4. wiced_bt_stack_init memulai Bluetooth stack.
+
+Argumen wiced_bt_stack_init adalah callback event, alamat konfigurasi Bluetooth, dan kumpulan buffer. Callback diberikan kepada SDK agar SDK dapat memanggil aplikasi ketika event Bluetooth terjadi. Karena itu, app_bt_management_callback nantinya dipanggil oleh SDK, bukan oleh pemanggilan langsung di baris tersebut.
+
+5. app_bt_management_callback()
+
+Fungsi ini menerima event Bluetooth dan pointer ke data event:
+- event: jenis event yang terjadi.
+- p_event_data: data tambahan milik event.
+
+Variabel status dimulai dengan WICED_BT_SUCCESS dan dikembalikan di akhir fungsi. WICED_BT_TRACE mencetak kode event dan nama yang diperoleh dari get_bt_event_name.
+
+switch(event) memilih tindakan menurut jenis event.
+
+BTM_ENABLED_EVT:
+Event ini menunjukkan Bluetooth controller dan host stack sudah aktif. Jika statusnya sukses, program:
+1. Membaca alamat Bluetooth lokal memakai wiced_bt_dev_read_local_addr.
+2. Mencetak alamat perangkat. Format %B adalah format khusus trace SDK untuk alamat Bluetooth.
+3. Mendaftarkan app_gatt_callback melalui wiced_bt_gatt_register agar aplikasi menerima event GATT.
+4. Menginisialisasi database GATT melalui wiced_bt_gatt_db_init.
+5. Menonaktifkan mode pairing melalui wiced_bt_set_pairable_mode.
+6. Menyiapkan data advertising dengan app_set_advertisement_data.
+7. Memulai advertising dengan wiced_bt_start_advertisements agar perangkat lain dapat menemukan perangkat ini.
+
+Pengaturan PWM pada bagian TODO Ex 02 belum diimplementasikan.
+
+Event lainnya:
+- Beberapa event pairing dan keamanan memiliki case kosong. Event dikenali, tetapi belum ada tindakan khusus.
+- BTM_PAIRED_DEVICE_LINK_KEYS_REQUEST_EVT dan BTM_LOCAL_IDENTITY_KEYS_REQUEST_EVT mengubah status menjadi WICED_BT_ERROR karena aplikasi belum menyediakan data kunci yang diminta.
+- BTM_BLE_ADVERT_STATE_CHANGED_EVT mencetak perubahan status advertising. Komentar tentang LED masih TODO dan belum melakukan apa pun.
+- break keluar dari case agar eksekusi tidak berlanjut ke case berikutnya.
+
+6. app_gatt_callback()
+
+Fungsi ini didaftarkan ke Bluetooth stack dan dipanggil SDK ketika ada event GATT. Variabel result dimulai sebagai sukses.
+
+Baris berikut mengambil alamat struktur data dari event:
+
+wiced_bt_gatt_connection_status_t *p_conn = &p_data->connection_status;
+wiced_bt_gatt_attribute_request_t *p_attr = &p_data->attribute_request;
+
+Tanda * menyatakan pointer. Tanda & mengambil alamat suatu variabel. Operator -> mengakses field struktur melalui pointer.
+
+Untuk GATT_CONNECTION_STATUS_EVT:
+- Jika p_conn->connected bernilai benar, perangkat remote baru terhubung. Program mencetak alamat perangkat dan ID koneksi. Penanganan tambahan masih TODO.
+- Jika tidak terhubung, koneksi terputus. Program mencetak alasan putus, lalu memulai advertising kembali agar perangkat bisa ditemukan dan dihubungkan lagi.
+
+Untuk GATT_ATTRIBUTE_REQUEST_EVT, switch memeriksa tipe request:
+- GATTS_REQ_TYPE_READ: memanggil app_gatt_get_value untuk melayani pembacaan.
+- GATTS_REQ_TYPE_WRITE: memanggil app_gatt_set_value untuk melayani penulisan.
+
+Operator & pada argumen, misalnya &(p_attr->data.read_req), memberikan alamat data request ke fungsi. Status yang dikembalikan fungsi disimpan di result dan dikembalikan ke stack.
+
+7. app_gatt_get_value()
+
+Fungsi ini dipanggil ketika perangkat lain meminta membaca attribute GATT.
+
+Data request disalin ke variabel lokal:
+- attr_handle: identitas attribute yang diminta.
+- p_val: pointer ke buffer tujuan untuk data hasil baca.
+- p_len: pointer ke kapasitas buffer; nilainya juga diubah menjadi jumlah byte yang benar-benar disalin.
+- offset: posisi awal pembacaan.
+
+Variabel res dimulai dengan WICED_BT_GATT_INVALID_HANDLE. Jika handle tidak ditemukan, status tersebut dikembalikan.
+
+Loop for mencari handle pada app_gatt_db_ext_attr_tbl. Jika ditemukan:
+1. len_to_copy diisi panjang data yang tersedia, yaitu cur_len.
+2. Jika offset sama dengan atau lebih besar dari panjang data, fungsi mengembalikan WICED_BT_GATT_INVALID_OFFSET.
+3. Panjang data dikurangi offset.
+4. Jumlah salinan dibatasi agar tidak melebihi kapasitas buffer *p_len.
+5. *p_len diperbarui dengan jumlah byte yang akan disalin.
+6. memcpy menyalin data dari tabel attribute ke buffer p_val.
+7. res diubah menjadi WICED_BT_GATT_SUCCESS.
+
+switch(attr_handle) memeriksa apakah attribute memerlukan tindakan khusus. Untuk HDLC_MYSVC_LED_VALUE, program hanya mencetak status LED yang tersimpan. Pembacaan ini tidak mengubah keadaan LED.
+
+8. app_gatt_set_value()
+
+Fungsi ini dipanggil ketika perangkat lain menulis nilai ke attribute GATT.
+
+Variabel lokal mengambil handle, pointer ke data baru, dan panjang data:
+- attr_handle: attribute tujuan.
+- p_val: data yang ditulis.
+- len: panjang data dalam byte.
+
+Loop mencari handle yang cocok. Jika ditemukan, program membandingkan len dengan max_len. Jika panjang valid:
+1. cur_len diperbarui dengan panjang data baru.
+2. memcpy menyalin data baru ke penyimpanan attribute.
+3. Status hasil menjadi sukses.
+4. Jika handle adalah HDLC_MYSVC_LED_VALUE, pin LED2 diatur.
+
+Ekspresi !(app_mysvc_led[0]) membalik nilai logika byte pertama. Ini dapat digunakan untuk LED aktif-rendah, yaitu LED menyala ketika output pin rendah. Kebenaran logika tersebut bergantung pada rangkaian board dan arti nilai characteristic yang dikirim.
+
+Jika len melebihi max_len, fungsi mengembalikan WICED_BT_GATT_INVALID_ATTR_LEN. Jika handle tidak ditemukan, nilai awal WICED_BT_GATT_INVALID_HANDLE tetap dikembalikan.
+
+CATATAN TYPO:
+Pada loop fungsi ini tertulis app_gatt_db_ext_attr_tbl_sizey. Di fungsi baca dan generated header, nama yang terlihat adalah app_gatt_db_ext_attr_tbl_size tanpa huruf y di akhir. Jika tidak ada deklarasi lain, nama dengan y akan menyebabkan error saat kompilasi.
+
+9. app_set_advertisement_data()
+
+Fungsi ini membangun dua elemen advertising:
+
+wiced_bt_ble_advert_elem_t adv_elem[2] = { 0 };
+
+Baris ini membuat array berisi dua elemen dan menginisialisasi elemennya ke nol.
+
+adv_flag berisi flag bahwa perangkat dapat ditemukan secara umum dan tidak mendukung BR/EDR. num_elem menghitung jumlah elemen yang sudah ditambahkan.
+
+Elemen pertama berisi flag:
+- advert_type: jenis data adalah flag.
+- len: panjang data.
+- p_data: alamat data flag.
+
+Elemen kedua berisi nama lengkap perangkat dari app_gap_device_name dan panjang app_gap_device_name_len.
+
+Terakhir, wiced_bt_ble_set_raw_advertisement_data menyerahkan data tersebut ke stack. Fungsi ini dipanggil sebelum advertising dimulai agar nama dan flag disiarkan.
+
+10. SINTAKS C YANG SERING DIPAKAI
+
+- type nama; mendeklarasikan variabel, misalnya uint16_t len;
+- type *nama; mendeklarasikan pointer ke data bertipe type;
+- &variabel mengambil alamat variabel;
+- pointer->field mengakses field struktur melalui pointer;
+- array[index] mengakses elemen array;
+- if dan switch memilih jalur eksekusi;
+- break keluar dari case atau loop;
+- return nilai mengakhiri fungsi dan mengembalikan nilai;
+- memcpy(tujuan, sumber, panjang) menyalin sejumlah byte;
+- static membatasi fungsi atau variabel agar hanya terlihat di file tersebut;
+- #if dan #define adalah instruksi preprocessor yang diproses sebelum kompilasi.
+
+URUTAN PROGRAM
+application_start memulai Bluetooth stack.
+Stack memanggil app_bt_management_callback ketika Bluetooth aktif.
+Callback mendaftarkan GATT, menginisialisasi database, dan memulai advertising.
+Perangkat remote dapat terhubung dan meminta baca/tulis characteristic.
+app_gatt_callback mengarahkan request baca ke app_gatt_get_value dan request tulis ke app_gatt_set_value.
+Jika koneksi terputus, program memulai advertising kembali.
