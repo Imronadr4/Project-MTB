@@ -1,0 +1,23 @@
+
+Patch code starts at    0x270400 (RAM address)
+Patch code ends at      0x271070 (RAM address)
+Patch ram starts at     0x20F79C (RAM address)
+Patch ram ends at       0x20FF40 (RAM address)
+
+Application memory usage:
+       .app_xip_area    Flash start 0x501480, end 0x50C406, size 44934
+   patch_ram_regions     SRAM start 0x20FF40, end 0x210060, size 288
+               .data     SRAM start 0x210060, end 0x2108C0, size 2144
+ overflow_patch_code     SRAM start 0x2108C0, end 0x21124C, size 2444
+          config_var     SRAM start 0x21124C, end 0x21124E, size 2
+                .bss     SRAM start 0x211250, end 0x211578, size 808
+  xip_section (Flash): used 0x501480 - 0x50C406 size (44934)
+  xip_section (Flash): free 0x50C406 - 0x53F000 size (207866)
+  ram (SRAM): used 0x20FF40 - 0x211578 size (5688)
+  ram (SRAM): free 0x211578 - 0x227C00 size (91784) (not including dynamic allocations)
+  Total application footprint 50622 (0xC5BE)
+
+Flash mapping: start 0x500000 end 0x540000 length 262144 (0x40000)
+Upgrade storage location: external_sflash
+DS available 252928 (0x03DC00) start 0x00501400 end 0x0053F000
+

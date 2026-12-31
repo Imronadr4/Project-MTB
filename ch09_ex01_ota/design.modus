@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration app="BACKEND" formatVersion="15" lastSavedWith="Configurator Backend" lastSavedWithVersion="3.90.0" toolsPackage="ModusToolbox 3.9.0" xmlns="http://cypress.com/xsd/cydesignfile_v7">
+    <Devices>
+        <Device mpn="CYW20819A1KFBG">
+            <BlockConfig>
+                <Block location="ioss[0].pin[2]">
+                    <Aliases>
+                        <Alias value="CYBSP_D4"/>
+                        <Alias value="SWDCLK"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].pin[3]">
+                    <Aliases>
+                        <Alias value="CYBSP_D5"/>
+                        <Alias value="SWDIO"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].pin[4]">
+                    <Aliases>
+                        <Alias value="CYBSP_D6"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].pin[5]">
+                    <Aliases>
+                        <Alias value="CYBSP_D7"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].pin[6]">
+                    <Aliases>
+                        <Alias value="CYBSP_RSVD_6"/>
+                        <Alias value="SPI2_MOSI"/>
+                        <Alias value="CYBSP_D11"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].pin[8]">
+                    <Aliases>
+                        <Alias value="CYBSP_A0"/>
+                        <Alias value="CYBSP_THERM_TEMP_SENSE"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].pin[9]">
+                    <Aliases>
+                        <Alias value="CYBSP_RSVD_10"/>
+                        <Alias value="SPI2_CLK"/>
+                        <Alias value="CYBSP_D13"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].pin[10]">
+                    <Aliases>
+                        <Alias value="CYBSP_A2"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].pin[11]">
+                    <Aliases>
+                        <Alias value="CYBSP_RSVD_9"/>
+                        <Alias value="SPI2_CS"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].pin[12]">
+                    <Aliases>
+                        <Alias value="CYBSP_A4"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].pin[13]">
+                    <Aliases>
+                        <Alias value="CYBSP_A5"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].pin[14]">
+                    <Aliases>
+                        <Alias value="CYBSP_D8"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].pin[15]">
+                    <Aliases>
+                        <Alias value="CYBSP_D10"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].pin[17]">
+                    <Aliases>
+                        <Alias value="CYBSP_RSVD_7"/>
+                        <Alias value="SPI2_MISO"/>
+                        <Alias value="CYBSP_D12"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].pin[26]">
+                    <Aliases>
+                        <Alias value="I2C_SCL"/>
+                    </Aliases>
+                </Block>
+                <Block location="ioss[0].pin[27]">
+                    <Aliases>
+                        <Alias value="I2C_SDA"/>
+                    </Aliases>
+                </Block>
+                <Personality template="20x19_bluetooth" version="1.0" instance="E4WtX1fYL4E">
+                    <Block location="bluetooth[0]" locked="true"/>
+                </Personality>
+                <Personality template="20x19_ioss" version="1.0" instance="aAEQqzxSQi0">
+                    <Block location="ioss[0]" locked="true"/>
+                </Personality>
+                <Personality template="20x19_pin" version="1.0" instance="ZD0eGAi_P2c">
+                    <Block location="ioss[0].pin[0]" locked="true">
+                        <Aliases>
+                            <Alias value="CYBSP_D2"/>
+                            <Alias value="SW3"/>
+                            <Alias value="USER_BUTTON1"/>
+                        </Aliases>
+                    </Block>
+                    <Parameters>
+                        <Param id="Control" value="GPIO_INPUT_ENABLE"/>
+                        <Param id="DefaultState" value="GPIO_PIN_OUTPUT_HIGH"/>
+                        <Param id="Index" value="1"/>
+                        <Param id="InterruptEnable" value="false"/>
+                        <Param id="InterruptTrigger" value="GPIO_EN_INT_RISING_EDGE"/>
+                        <Param id="PressedValue" value="GPIO_PIN_OUTPUT_LOW"/>
+                        <Param id="PullMode" value="GPIO_PULL_UP"/>
+                        <Param id="Type" value="BUTTON"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="20x19_pin" version="1.0" instance="ShZsvmfxjWs">
+                    <Block location="ioss[0].pin[1]" locked="true">
+                        <Aliases>
+                            <Alias value="CYBSP_RST"/>
+                            <Alias value="CYBSP_D3"/>
+                        </Aliases>
+                    </Block>
+                    <Parameters>
+                        <Param id="Control" value="GPIO_INPUT_ENABLE"/>
+                        <Param id="DefaultState" value="GPIO_PIN_OUTPUT_LOW"/>
+                        <Param id="Index" value="1"/>
+                        <Param id="InterruptEnable" value="false"/>
+                        <Param id="InterruptTrigger" value="GPIO_EN_INT_RISING_EDGE"/>
+                        <Param id="PullMode" value="GPIO_PULL_UP_DOWN_NONE"/>
+                        <Param id="Type" value="GPIO"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="20x19_pin" version="1.0" instance="0hETN7S81CE">
+                    <Block location="ioss[0].pin[28]" locked="true">
+                        <Aliases>
+                            <Alias value="LED2"/>
+                        </Aliases>
+                    </Block>
+                    <Parameters>
+                        <Param id="Control" value="GPIO_INPUT_ENABLE"/>
+                        <Param id="DefaultState" value="GPIO_PIN_OUTPUT_LOW"/>
+                        <Param id="Index" value="0"/>
+                        <Param id="InterruptEnable" value="false"/>
+                        <Param id="InterruptTrigger" value="GPIO_EN_INT_RISING_EDGE"/>
+                        <Param id="PullMode" value="GPIO_PULL_UP_DOWN_NONE"/>
+                        <Param id="Type" value="PERIPHERAL"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="20x19_pin" version="1.0" instance="vMzACw9iVu0">
+                    <Block location="ioss[0].pin[29]" locked="true">
+                        <Aliases>
+                            <Alias value="LED1"/>
+                            <Alias value="CYBSP_A3"/>
+                        </Aliases>
+                    </Block>
+                    <Parameters>
+                        <Param id="Control" value="GPIO_INPUT_ENABLE"/>
+                        <Param id="DefaultState" value="GPIO_PIN_OUTPUT_LOW"/>
+                        <Param id="Index" value="0"/>
+                        <Param id="InterruptEnable" value="false"/>
+                        <Param id="InterruptTrigger" value="GPIO_EN_INT_RISING_EDGE"/>
+                        <Param id="PullMode" value="GPIO_PULL_UP_DOWN_NONE"/>
+                        <Param id="Type" value="PERIPHERAL"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="20x19_pin" version="1.0" instance="s4uZ5Nz7Zkw">
+                    <Block location="ioss[0].pin[32]" locked="true">
+                        <Aliases>
+                            <Alias value="CYBSP_D1"/>
+                            <Alias value="PUART_TX"/>
+                        </Aliases>
+                    </Block>
+                    <Parameters>
+                        <Param id="Control" value="GPIO_INPUT_ENABLE"/>
+                        <Param id="DefaultState" value="GPIO_PIN_OUTPUT_LOW"/>
+                        <Param id="Index" value="1"/>
+                        <Param id="InterruptEnable" value="false"/>
+                        <Param id="InterruptTrigger" value="GPIO_EN_INT_RISING_EDGE"/>
+                        <Param id="PullMode" value="GPIO_PULL_UP_DOWN_NONE"/>
+                        <Param id="Type" value="PERIPHERAL"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="20x19_pin" version="1.0" instance="fZP5epTGK60">
+                    <Block location="ioss[0].pin[37]" locked="true">
+                        <Aliases>
+                            <Alias value="CYBSP_D0"/>
+                            <Alias value="PUART_RX"/>
+                        </Aliases>
+                    </Block>
+                    <Parameters>
+                        <Param id="Control" value="GPIO_INPUT_ENABLE"/>
+                        <Param id="DefaultState" value="GPIO_PIN_OUTPUT_LOW"/>
+                        <Param id="Index" value="1"/>
+                        <Param id="InterruptEnable" value="false"/>
+                        <Param id="InterruptTrigger" value="GPIO_EN_INT_RISING_EDGE"/>
+                        <Param id="PullMode" value="GPIO_PULL_UP_DOWN_NONE"/>
+                        <Param id="Type" value="PERIPHERAL"/>
+                    </Parameters>
+                </Personality>
+                <Personality template="20x19_uart" version="1.0" instance="9MhdAYAq7M0">
+                    <Block location="uart[1]" locked="true"/>
+                </Personality>
+            </BlockConfig>
+            <Netlist>
+                <Net>
+                    <Port name="ioss[0].pin[32].aux[0]"/>
+                    <Port name="uart[1].txd[0]"/>
+                </Net>
+                <Net>
+                    <Port name="ioss[0].pin[37].aux[0]"/>
+                    <Port name="uart[1].rxd[0]"/>
+                </Net>
+            </Netlist>
+        </Device>
+    </Devices>
+</Configuration>

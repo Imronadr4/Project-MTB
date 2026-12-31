@@ -1,0 +1,9 @@
+{
+    "modusToolbox-ai.suppressStartupChecks": true,
+    "clangd.arguments": [
+        "--query-driver=${config:modustoolbox.toolsPath}/gcc/bin/arm-none-eabi-gcc",
+        "--log=verbose",
+        "--background-index",
+        "--compile-commands-dir=${workspaceFolder}/build"
+    ]
+}
